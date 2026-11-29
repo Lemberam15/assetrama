@@ -785,7 +785,29 @@ def beat_card(spec, out, show_header=True):
         d.text((x0, _cy - (_sb[1] + _sb[3]) / 2.0), sign, font=f_sign, fill=acc + (255,))
     if word:
         d.text((x0 + tw_sg, val_top + 90), word, font=f_small, fill=(255, 255, 255, 255))
-    d.text((x0 + tw_sg + tw_wd, val_top), digits or val, font=f_big, fill=acc + (255,))
+    # v2.3 (29/11/2026): the hero figure gets depth. It used to be one flat
+    # accent fill, which on a dark plate reads as a sticker rather than a lit
+    # figure (2026 dashboard practice: gradient numerals + a faint glow). The
+    # digits are now drawn through a mask in a tone gradient - accent at the
+    # top down to a 45 % blend toward the tone's deep shade at the baseline -
+    # with a very soft accent halo behind them. The blend stops at 45 % because
+    # a full accent->deep ramp drops the bearish card to 4.3:1 against the
+    # plate; 45 % keeps every tone >= 5.2:1 (measured 29/11/2026). Size, bbox,
+    # auto-fit and the sign/unit placement are untouched.
+    _fgl = lerp(acc, pal["deep"], 0.45)
+    _mask = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(_mask).text((x0 + tw_sg + tw_wd, val_top), digits or val, font=f_big, fill=255)
+    _halo = Image.new("RGBA", (W, H), acc + (255,))
+    _halo.putalpha(_mask.filter(ImageFilter.GaussianBlur(30)).point(lambda v: int(v * 0.32)))
+    img.alpha_composite(_halo)
+    _grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    _gd = ImageDraw.Draw(_grad)
+    _gy0, _gy1 = max(0, _db[1] + val_top), min(H - 1, _db[3] + val_top)
+    for _y in range(_gy0, _gy1 + 1):
+        _gd.line([(0, _y), (W, _y)], fill=lerp(acc, _fgl, (_y - _gy0) / max(1, _gy1 - _gy0)) + (255,))
+    _grad.putalpha(_mask)
+    img.alpha_composite(_grad)
+    d = ImageDraw.Draw(img)
     if suffix:
         d.text((x0 + tw_sg + tw_wd + tw_b + 12, val_top + 90), suffix, font=f_small,
                fill=(255, 255, 255, 255))
