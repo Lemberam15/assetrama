@@ -1,11 +1,6 @@
 [
  {
   "date": "16/11/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: gold -4.5% last week to $3,888/oz and silver -5.3% to $49 even as Iran hit a US base in Bahrain on 15/11; dollar at a 19-month high, US 10-yr above 5%, ~85% odds of a Dec Fed hike; India: gold ~Rs 1.36 lakh/10g (Rs 4,700 cheaper than 11/11), silver ~Rs 1.70 lakh/kg"
- },
- {
-  "date": "16/11/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 82,104.79 (+0.63%), Nifty 25,291.10 (+0.58%) on 16/11/2026; FIIs net bought Rs 4,864.68 crore in cash (11th straight session), DIIs net sold Rs 3,519.05 crore; November FPI inflow a record ~$9.6 bn. Tone bullish, mood uplifting. LinkedIn urn:li:ugcPost:7528108231823343617, IG reel https://www.instagram.com/reel/DfzoD_RCM4F/"
  },
@@ -248,5 +243,10 @@
   "date": "30/11/2026",
   "series": "event",
   "topic": "MARKET ALERT (6:30 PM monitor): Nifty's best month in over six years - Nifty +543.35 pts (+2.12%) to 26,150.55 and Sensex +1,681.76 pts (+2.02%) to 85,021.02 on 30/11/2026, with Nifty +13.44% and Sensex +14.18% for November, its best November in 21 years and Sensex's best month since April 2020; a record ~$16.7 bn (Rs 1.54 trillion) of FPI money came in during November and the Nifty turned marginally positive for 2026 (+0.1%, Sensex -0.2%); Bank Nifty +2.77% to 64,787.15, Nifty Realty +2.73%, PSU Bank +2.70%, MSCI November review buying in the closing auction session. Tone bullish, mood uplifting (clip20-driving-ambition). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533156416019197952, IG reel https://www.instagram.com/reel/DgXffU2MkUf/ + story https://www.instagram.com/stories/_assetrama/4041838203272291895"
+ },
+ {
+  "date": "30/11/2026",
+  "series": "finance101",
+  "topic": "MARKET WRAP: Sensex 85,021.02 (+1,681.76 pts, +2.02%) and Nifty 26,150.55 (+543.35 pts, +2.12%) on 30/11/2026, best close in 11 months; FIIs net bought Rs 6,305.37 crore in cash and DIIs net sold Rs 2,305.55 crore (NSE provisional); Bank Nifty +2.77% to 64,787.15, ICICI Bank +4.39% top Sensex gainer"
  }
 ]
