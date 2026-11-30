@@ -263,6 +263,24 @@ def chart_panel(img, chart, pal, top, height=188):
     mx = max(vals)
     y = top + 56
     row = max(22, int((height - 74) / max(1, len(bars))))
+    # v2.4 (30/11/2026): the bars now sit on a scale you can see. Each bar used
+    # to be a lone accent slab floating in the glass, so three near-equal values
+    # read as three equally heavy bricks and the eye had no rail to judge a
+    # length against. Every row now carries a faint full-width track behind its
+    # bar plus one hairline origin rule, and the bar itself is filled in a tone
+    # gradient (accent -> 45 % toward the tone's deep shade, the same ramp the
+    # beat figure already uses) so it reads as data, not a highlight block.
+    # Purely additive: no bar width, bar origin, label or value position moved.
+    track_w = W - M - 300
+    if bars:
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(lay)
+        ld.line([(M + 119, y), (M + 119, y + row * len(bars) - 8)], fill=(255, 255, 255, 44), width=2)
+        for _i in range(len(bars)):
+            _yy = y + _i * row
+            ld.rounded_rectangle([M + 120, _yy, M + 120 + track_w, _yy + row - 10], 6,
+                                 fill=(255, 255, 255, 13))
+        img.alpha_composite(lay); d = ImageDraw.Draw(img)
     for b in bars:
         v = float(b.get("value", 0))
         raw = abs(v - (float(base) if base is not None else 0))
@@ -280,7 +298,17 @@ def chart_panel(img, chart, pal, top, height=188):
                 lab = lab[:-1]
             lab = lab.rstrip(" .,-") + "\u2026"
         d.text((M + 26, y + 2), lab, font=lf, fill=(210, 216, 228, 255))
-        d.rounded_rectangle([M + 120, y, M + 120 + bw, y + row - 10], 6, fill=col + (235,))
+        _deep = pal["deep"] if v >= 0 else (176, 28, 28)
+        _bm = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(_bm).rounded_rectangle([M + 120, y, M + 120 + bw, y + row - 10], 6, fill=255)
+        _g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        _gd = ImageDraw.Draw(_g)
+        _y1 = y + row - 10
+        for _yy in range(y, _y1 + 1):
+            _t = (_yy - y) / max(1, _y1 - y)
+            _gd.line([(0, _yy), (W, _yy)], fill=lerp(col, _deep, 0.45 * _t) + (235,))
+        _g.putalpha(_bm)
+        img.alpha_composite(_g); d = ImageDraw.Draw(img)
         d.text((M + 132 + bw, y + 2), str(b.get("display", "")), font=F("SemiBold", 20),
                fill=col + (255,))
         y += row
