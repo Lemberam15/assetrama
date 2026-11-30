@@ -1,10 +1,5 @@
 [
  {
-  "date": "15/11/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: RBI's net short forward dollar book hit a record $239.2 bn at end-September 2026 (vs $200.06 bn a month earlier) and $40 bn of it falls due within a year; forex reserves $719.547 bn in the week to 06/11/2026, $66.16 bn below the 04/09/2026 record of $785.706 bn, and that week's $2.49 bn rise was 88.5% gold revaluation (gold +$2.205 bn) while foreign currency assets rose just $232 mn; rupee closed 94.24 on 13/11/2026, so imported gold, fuel and phones stay costly for Indian buyers"
- },
- {
   "date": "16/11/2026",
   "series": "finance101",
   "topic": "FINANCE 101: WPI vs CPI - wholesale vs retail inflation. WPI 11.39% in September 2026 (up from 9.92% in August; fuel and power 25.85%, crude petroleum and natural gas 57.32%, manufactured products 9.76%, primary articles 8.67%; base 2022-23; released 14/10/2026) versus CPI 6.09% in October 2026 (two-year high, above RBI's 6% ceiling, food 8.94%, September 5.54%; base 2024=100; released 12/11/2026); October WPI prints Monday 16/11/2026 at 12:00 noon; WPI has no services, rent or retail margin, so wholesale leads retail. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7527912820542365697, IG reel https://www.instagram.com/reel/DfyO_vtDiTI/"
@@ -248,5 +243,10 @@
   "date": "30/11/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: modified duration - the number that decides what an RBI hike does to a debt fund's NAV. NAV % change ~ -modified duration x yield change; duration 4 = about -4% for a 1% yield rise. SEBI: long duration fund = portfolio Macaulay duration above 7 years, short duration 1-3 years; a duration-7 fund loses an estimated 1.75% on a 25 bps move, a short fund about 0.5%. Context: RBI MPC 2-4 Dec 2026, decision Fri 4 Dec 10:00 AM IST, consensus +25 bps to 5.75% (Reuters poll 56/61; BusinessLine 9/11), Nomura and SBI Research argue 50 bps to 6.00%; repo 5.50% after the 7/10/2026 hike. Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, mood finance101 (atlasaudio-motivation-corporate). LinkedIn urn:li:ugcPost:7532985763999911936, IG reel https://www.instagram.com/reel/DgWRvPRAVPi/ + story https://www.instagram.com/stories/_assetrama/4041495996700943632"
+ },
+ {
+  "date": "30/11/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET (8:45 AM): overnight global cues - Dow +591.99 pts (+1.18%) to 50,774.94, S&P 500 +1.60% to 7,297.49, Nasdaq +2.31% to 24,129.50 in Friday 27/11/2026's half session, the S&P's best week since April 2025 (+5.6%); Asia Monday: Nikkei +1% (opened 59,289.52), Kospi +2.4%, Hang Seng flat at 22,715; GIFT Nifty ~25,826-25,885, about 219 points (0.85%) above Friday's Nifty close of 25,607.20 (Sensex 83,339.26, -1.17%), pointing to a gap-up open. Levels: support 25,400-25,330, resistance 25,650-25,700, 25,900-26,100 the overhead cap; Brent near $95 and Friday's RBI MPC decision the swing factors. Tone bullish, mood uplifting (clip20-driving-ambition). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533003629033570304, IG story https://www.instagram.com/stories/_assetrama/4041531589866578528 (story only, no reel)"
  }
 ]
