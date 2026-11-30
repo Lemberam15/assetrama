@@ -53,3 +53,5 @@ removed on 30/11/2026.
 - [28/09] news cron: pre-commit guard on payload size (~100 KB) and presence of "Market snapshot".
 - [30/11/2026] articles: state the audit order explicitly in a repo note (alphabetical, first 8 vs remaining) so the hourly "area 4 / area 5" split is reproducible and not re-derived each run.
 - [30/11/2026] articles: add a pre-commit check that every article's internal href resolves to a real file; the area-5 slice of 34 articles is clean today but nothing enforces it.
+- [30/11/2026] calculators: the ₹ formatting and input-clamping code is copy-pasted across sip, cagr, swp, lumpsum, emi, fd and ppf pages. Move it into one shared JS file so a rounding or validation fix lands in one place instead of seven.
+- [30/11/2026] calculators: sip-calculator.html and cagr-calculator.html each ship an inline FAQPage JSON-LD block alongside a visible FAQ. Add a build check that the two stay in sync, so an edited on-page answer cannot leave stale structured data behind.
