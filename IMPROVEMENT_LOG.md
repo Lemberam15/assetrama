@@ -51,3 +51,5 @@ removed on 30/11/2026.
 - [27/10] news: derive the visible "N stories" count from the rendered card count and assert `count == cards` before commit.
 - [03/11] news: add a build-time check that no card's headline figure contradicts the snapshot row for the same instrument.
 - [28/09] news cron: pre-commit guard on payload size (~100 KB) and presence of "Market snapshot".
+- [30/11/2026] articles: state the audit order explicitly in a repo note (alphabetical, first 8 vs remaining) so the hourly "area 4 / area 5" split is reproducible and not re-derived each run.
+- [30/11/2026] articles: add a pre-commit check that every article's internal href resolves to a real file; the area-5 slice of 34 articles is clean today but nothing enforces it.
