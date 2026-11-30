@@ -2,11 +2,6 @@
  {
   "date": "16/11/2026",
   "series": "finance101",
-  "topic": "FINANCE 101: WPI vs CPI - wholesale vs retail inflation. WPI 11.39% in September 2026 (up from 9.92% in August; fuel and power 25.85%, crude petroleum and natural gas 57.32%, manufactured products 9.76%, primary articles 8.67%; base 2022-23; released 14/10/2026) versus CPI 6.09% in October 2026 (two-year high, above RBI's 6% ceiling, food 8.94%, September 5.54%; base 2024=100; released 12/11/2026); October WPI prints Monday 16/11/2026 at 12:00 noon; WPI has no services, rent or retail margin, so wholesale leads retail. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7527912820542365697, IG reel https://www.instagram.com/reel/DfyO_vtDiTI/"
- },
- {
-  "date": "16/11/2026",
-  "series": "finance101",
   "topic": "PRE-MARKET: global overnight cues - GIFT Nifty +115 at 25,260 gapping up into 25,400 resistance (capped Nifty all last week), support 25,000 then 24,800; Nifty Friday close 25,144.30 (-0.61%), Sensex 81,592.45 (-0.39%); US Friday Dow +0.10% at 52,347.55, S&P 500 -0.40% at 7,561.67, Nasdaq -0.91% at 25,136.27 but all three up for the week; Asia Monday Nikkei -1.5% after Japan Q3 GDP shrank 0.1% annualised, KOSPI -2.9%, Hang Seng +1.0%; Brent $95.02, rupee 94.24, October WPI due 12:00 IST today. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7527932596635443200, IG story 17966712978230324"
  },
  {
@@ -248,5 +243,10 @@
   "date": "30/11/2026",
   "series": "finance101",
   "topic": "PRE-MARKET (8:45 AM): overnight global cues - Dow +591.99 pts (+1.18%) to 50,774.94, S&P 500 +1.60% to 7,297.49, Nasdaq +2.31% to 24,129.50 in Friday 27/11/2026's half session, the S&P's best week since April 2025 (+5.6%); Asia Monday: Nikkei +1% (opened 59,289.52), Kospi +2.4%, Hang Seng flat at 22,715; GIFT Nifty ~25,826-25,885, about 219 points (0.85%) above Friday's Nifty close of 25,607.20 (Sensex 83,339.26, -1.17%), pointing to a gap-up open. Levels: support 25,400-25,330, resistance 25,650-25,700, 25,900-26,100 the overhead cap; Brent near $95 and Friday's RBI MPC decision the swing factors. Tone bullish, mood uplifting (clip20-driving-ambition). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533003629033570304, IG story https://www.instagram.com/stories/_assetrama/4041531589866578528 (story only, no reel)"
+ },
+ {
+  "date": "30/11/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: India's Q2FY27 GDP prints today at 4 PM IST - Reuters' 43-economist poll median 7.6% vs the RBI's own 7.2% October projection for the quarter; Q1 was 7.8%; a strong print revives 50 bps hike talk; MPC 2-4 Dec, 85% of polled economists expect +25 bps to 5.75% (repo 5.50% since 7/10/2026, stance calibrated tightening). Tape into it: Sensex +~900 pts at ~84,240, Nifty 25,848 at 12:00 IST. Tone caution, mood moneystory (paulyudin-motivation). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533059295651786752, IG story https://www.instagram.com/stories/_assetrama/4041643030162860163 (story only, no reel)"
  }
 ]
