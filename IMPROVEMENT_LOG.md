@@ -11,6 +11,7 @@ removed on 30/11/2026.
 - [25/11/2026] index: meta description ran to 196 characters and was truncated mid-sentence in results. DONE 30/11 — trimmed to 159 characters, a complete sentence. `og:description` and `twitter:description` left long, as intended.
 - [18/11/2026] index: the `WebSite` node carried no `potentialAction` `SearchAction`, so the site was not eligible for a sitelinks search box. DONE 30/11 — added, pointing at `search.html?q={search_term_string}`; search.html already reads `?q=`.
 - [17/11/2026] index: the JSON-LD `Person` node was named "Asset Rama", identical to the `Organization` node, so the home page declared two entities under one name. DONE 30/11 — `Person` is now "Rama", matching the byline on about.html.
+- [01/12/2026] video v2.5: the first figure in each point card is now drawn at 34 px against the 29 px body on the same baseline (falling back to 29 px when the line would not fit), and negative figures in the points and the chart's `display` use the true minus U+2212 — the hero figure now carries weight, not only tone colour, and a minus can no longer read as a stray hyphen on a dark plate.
 - Content, not from the log: two new lessons built to the existing article template and wired into lessons.html (42 cards), search.html (54 cards) and sitemap.xml (56 URLs) — `what-is-a-recurring-deposit` (Basics) and `what-is-a-gold-etf` (Gold & Silver). Inbound links added from `what-is-fd.html` and `how-to-buy-gold.html`.
 
 ## Open — build-step items (these gate everything below)
