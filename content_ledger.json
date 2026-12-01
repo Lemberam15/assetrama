@@ -1,11 +1,6 @@
 [
  {
   "date": "17/11/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (night monitor): US AI selloff deepens - S&P 500 -1.8%, Nasdaq -2.3%, Dow -1.3% in late trade on 16/11/2026, Nasdaq now >10% below its 06/10/2026 record (technical correction); chip index SOX -4.6% on a new US rule curbing China's access to top AI chips, VIX up ~22% to ~23.6, Nvidia results due Tuesday; Brent Jan settled -3.6% at $92.44, WTI -3.2% at $85.72 on IEA surplus talk; rupee 93.92. Tone bearish, mood urgent. LinkedIn urn:li:ugcPost:7528203222017073152, IG reel https://www.instagram.com/reel/Df0TLhEAkx5/, IG story 18186719386427006"
- },
- {
-  "date": "17/11/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: pullback vs correction vs bear market - 5% = pullback, 10-20% = correction, 20%+ = bear market; no official definitions, difference is depth AND cause (corrections sentiment-led, bears fundamental); Nifty 25,291.10 close 16/11/2026 is 4.1% below its 26,373.20 record (pullback), Nasdaq is >10% below its 06/10/2026 peak (correction). Tone caution, mood tense. LinkedIn urn:li:ugcPost:7528273261319696384, IG reel https://www.instagram.com/reel/Df0y7DpiZph/, IG story 18032166968888390"
  },
@@ -248,5 +243,10 @@
   "date": "01/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: real vs nominal GDP - Q2FY27 real GDP +7.9% (Rs 81.39 lakh crore, constant 2022-23 prices) vs nominal +12.5% (Rs 89.84 lakh crore, current prices), real GVA +7.8%, nominal GVA +12.9% (MoSPI, 30/11/2026); the 4.6-point gap is the GDP deflator - prices, not extra output. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). LinkedIn urn:li:ugcPost:7533347789913804800, IG reel https://www.instagram.com/reel/DgY2ry7xj92/, IG story 4042221460533013198"
+ },
+ {
+  "date": "01/12/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET: Wall Street closed green on 30/11 (Dow 50,823.73 +0.10%, S&P 500 7,344.73 +0.65%, Nasdaq 24,479.21 +1.45%, AI rebound) but Asia split on 01/12 - Nikkei 60,454 +0.6%, Hang Seng 22,734 -0.7% on Alibaba -3%; GIFT Nifty 26,058 (-0.13%) at 8:22 IST points to a soft open after Nifty 26,150.55 (+543.35, +2.12%) and Sensex 85,021.02 (+1,681.76, +2.02%) closed at 11-month highs; support 26,000 then 25,800, resistance 26,300 and the 26,373 record, Sensex shelf 84,300-84,500; RBI MPC 2-4 Dec. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533364664358039552, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042254000404588973"
  }
 ]
