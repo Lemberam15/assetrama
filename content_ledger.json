@@ -1,11 +1,6 @@
 [
  {
   "date": "17/11/2026",
-  "series": "finance101",
-  "topic": "PRE-MARKET: AI selloff day 3 - Nasdaq -2.49% to 24,509.76 (S&P -1.92%, Dow -1.41%) on 16/11/2026 after US curbs on China AI-chip access; Asia red (Nikkei ~-1.2%, Hang Seng -0.98%) but GIFT Nifty flat at 25,262 vs Nifty 25,291.10 (+0.58%) and Sensex 82,104.79 (+0.63%); Brent settled $92.44 (-3.6%), rupee 93.92 (+27 paise), FIIs +Rs 4,864.68 cr (11th straight session); 25,400 resistance vs 25,080/25,000 support; Nvidia earnings tonight"
- },
- {
-  "date": "17/11/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: Bank Nifty crossed 62,000 for the first time ever on 17/11/2026 - record 62,414.90, up 823 pts (1.34%), beating its 03/02/2026 peak of 61,764.85; Sensex 82,831 (+726, +0.88%), Nifty 25,486 (+195, +0.77%); PNB/SBI/Canara up to 5%, PSU Bank and Realty +2%, India VIX -2%, Brent ~$91.65. Tone bullish, mood uplifting. LinkedIn urn:li:ugcPost:7528349591952490497, IG story 18240673783320267"
  },
@@ -248,5 +243,10 @@
   "date": "01/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: the rupee's best month in 8 years is now an IT bill - rupee 91.70 (+70 paise, first time below 92 since March 2026) while Sensex fell 712 pts to 84,309 and Nifty 268 to 25,883 on 01/12/2026, IT the worst sector at -1.5% (Tech Mahindra -3.2%, Infosys -1.9%, TCS -1.1%); SBI Securities puts every 1% of rupee appreciation at 30-60 bps of IT operating margin; Nomura and Citi see a 50 bps RBI hike on 4 Dec. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533422951103193088, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042370163709119851"
+ },
+ {
+  "date": "01/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS: the freight bill, not the barrel - OPEC+'s seven biggest producers said on 29/11/2026 that shipping and insurance now run above one-third of a cargo's value, a level they called unprecedented; empty tankers sailing into the Gulf down ~40% since late August (Moomoo's Tapas Strickland via Reuters), UKMTO incidents 7 in the past week vs 4, Iran now targeting the tugboats keeping Hormuz open and two tankers mined near Oman's Khasab on 01/12; Brent -19% and WTI -21% in November, Feb Brent settled $90.44 on 30/11 and traded $91.07 at 0915 GMT on 01/12; India imports ~88% of its crude, so freight sits in the landed cost. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film. LinkedIn urn:li:ugcPost:7533504949348044800, IG story 18061236557568996"
  }
 ]
