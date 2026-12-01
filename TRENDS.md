@@ -1,37 +1,39 @@
 # TRENDS — daily radar notes for all Asset Rama posting agents
 Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents: read today's section before writing content; use a trend only where it fits the mandatory caption/design rules. Never repeat a topic from the last 48 hours (check content_ledger.json).
 
+## Tuesday 01/12/2026
+- Format: text-overlay-only is still the week's top format — 4 creators at a median 181x their own usual views (ViralVideoSearch, measured 30/11); skits 40x and slideshows 30x against talking heads 8x (Aubrium). Hold the 16-second shape: 12-19s, one named rupee amount in frame one, a question the viewer already has a private answer to.
+- Audio/visual: build muted-first. Captions are the audio — word-by-word timing beats font choice, and if the film does not make sense with sound off, the captions are the problem. SFX at 30-40% of voice level on 20-40% of caption hits; music low, instrumental, no vocals under the voice, starting on a beat.
+- Tape: Nifty 26,150.55 (+543.35, +2.12%) and Sensex 85,021.02 (+1,681.76, +2.02%) on 30/11 — Nifty's first close above 26,000 since 07/01/2026, best November in 21 years, record 26,373 now 220 points away. GIFT Nifty -44 (-0.17%) at 26,098, so a soft open; support 26,000 then 25,900, resistance 26,300/26,500; Bank Nifty 64,787.15, 600 points off its 65,193 record with 64,000 support; VIX 16.16; rupee 92.31 (+69 paise); Brent $90.53; today is weekly expiry.
+- GDP day after: Q2FY27 GDP +7.9%, beating the 7.7% poll median, RBI's own 7.2% and Q1's 7.8%; real GVA +7.8%, nominal GDP +12.5%; October IIP +13.2% is a series high but optical — October 2025 fell 0.9%, and ICRA expects November to taper. RBI MPC 2-4 Dec, decision Friday 10:00 IST, +25 bps to 5.75% the consensus.
+- Finance Term: "real vs nominal GDP" is free and lands today — real 7.9% is after inflation, nominal 12.5% is the money actually spent, and the 4.6-point gap is why GDP "grows" while your salary feels flat. GDP vs GVA is also still unused (GVA 7.8% vs GDP 7.9%).
+- Money Story: Tata Sons — the board on 30/11 set a listing process in motion to meet the RBI mandate, agreed to explore liquidity for Shapoorji Pallonji, and cleared Rs 11,500 crore into Air India. India's largest unlisted company may come to the market. Fresh, no ledger clash.
+- Pre-Market leads with a soft GIFT Nifty against a 220-point run to the record, plus expiry. Wrap = did 26,000 hold and did the index finally clear 26,373. FII/DII reopens today (slowdown angle ran 28/11): FIIs bought Rs 6,624.82 crore on 30/11 while DIIs sold Rs 2,505.58 crore — lead with who is actually buying this rally.
+- Follow-up queue (only after the 48h window): GDP-beats-RBI-in-hike-week ran 30/11, reopen 02/12 if Friday's decision is the story; Brent/OPEC+ ran 30/11, reopen 02/12 with the rupee's best month since 2018.
+
 ## Monday 30/11/2026
-- Format: pace beats polish. Slow-cut reels were just 7% of viral investing reels but travelled 48x, against 23x fast and 13x medium; polished 16x vs 12x filmed on a phone (Aubrium). A 52s one-continuous-shot list reel with the list filling in as the voice speaks scored 86/100 and works muted (reelisviral, 15/11). So today's reel can be one shot, text on screen by second one, no cuts.
-- Hooks: still 13 words, consequence first not definition ("your EMI moves when this number changes" beats "RLLR is..."). Aspirational 31x, relatable 20x, warning 18x. Tape: GIFT Nifty +207 (+0.80%) at 25,877 into Friday's 25,607.20 (-277.30, -1.07%) and Sensex 83,339.26 (-989.33, -1.17%), second straight weekly fall; support 25,500-25,550, resistance 25,750-25,800, 26,000 the wall, VIX 16.54, Brent eased to ~$95 after Friday's $98.
-- GDP day: Q2FY27 GDP + October IIP + September ISP at 16:00 today (MoSPI presser 16:30). Consensus 7.4-7.8%, median 7.6% (Mint, Moneycontrol, Reuters polls), RBI 7.2%, SBI 7.8%, ICRA and BoB 7.5%, GVA ~7.7-8%. RBI MPC runs 2-4 Dec, decision Friday 4 Dec, 25bp hike expected while SBI Research argues for 50bp.
-- Finance Term: "GDP vs GVA" is free today — GDP counts net indirect taxes, GVA is output before them, and the gap is why the two prints never match (7.6% vs ~7.7-8% today). RLLR ran 29/11.
-- Pre-Market leads with the gap-up and GDP at 16:00, not the index. Wrap = GDP vs the 7.6% consensus and whether 25,500 held. Money Story: the economy is beating the central bank's own forecast (7.6% vs 7.2%) in the same week the central bank gets ready to hike.
-- FII/DII: FIIs +Rs 1,634 crore Friday, DIIs -Rs 556 crore; November's record ~Rs 1.3 lakh crore (Rs 17,600 crore last week) stays parked because the FII-slowdown angle ran 28/11 — reopen from 01/12. Geopolitics queue: OPEC+ froze Q1 2027 targets, set no January level and pushed the capacity decision to 6 June 2027; Iraq (assessed 4.9 mn bpd) challenged it and has warned it may leave; ~4 mn bpd still not reaching market, shipping/insurance above a third of cargo value. Ran 29/11, so lead with it from 01/12.
+- Pace beats polish: slow-cut reels 48x vs fast 23x; 52s one-shot list reel scored 86/100. Hooks still 13 words, consequence first. Ran: modified duration, PRE-MARKET global cues, Money Story GDP preview, Brent/OPEC+, Nifty's best month, Wrap. FII/DII slowdown angle ran 28/11.
 
 ## Sunday 29/11/2026
-- Format: talking head 8x vs skit 40x, slideshow 30x, list 18x; trending sound 5.80x. Gold angle: MCX Dec gold Rs 1,25,350/10g (+2.52%). Pre-Market: OPEC+ today, then Q2FY27 GDP Monday; Nifty 25,430-25,460 support. FII/DII: November FIIs bought record Rs 1,29,578 crore while DIIs sold Rs 55,453 crore.
+- Skit 40x vs slideshow 30x vs list 18x vs talking head 8x; trending sound 5.80x. RLLR ran; OPEC+ and Q2FY27 GDP queued for Monday.
 
 ## Saturday 28/11/2026
-- Text-overlay-only is the top format (median 212x); faceless beats face; reels above 50K views held 87% of the video. Friday tape: Nifty 25,607.20, Sensex 83,339.26, first weekly fall in five; Brent ~$97-98, rupee 92.98. Finance Term: market breadth (1,566 NSE stocks rose while the Nifty fell 1.07%).
+- Text-overlay-only top format (median 212x), faceless beats face, reels above 50K views held 87% of the video; market breadth angle ran.
 
 ## Friday 27/11/2026
-- Nifty 25,607.20 and Sensex 83,339.26 (-1.07% / -1.17%), first weekly fall in five; Brent ~$97-98, rupee 92.98; PCR 0.73 into 1 Dec expiry; Shanghai +3.73% on the state rescue fund.
+- Nifty 25,607.20, Sensex 83,339.26, first weekly fall in five; Brent ~$97-98, rupee 92.98; Shanghai +3.73% on the state rescue fund.
 
 ## Thursday 26/11/2026
-- Sensex 84,328.59, Nifty 25,884.50 near 10-month highs on monthly expiry; "max pain" 83,800; gold's crash was a Fed-rate story; Houthi strikes put the war premium back in oil.
+- Sensex 84,328.59, Nifty 25,884.50 near 10-month highs on monthly expiry; gold's crash was a Fed-rate story; Houthi strikes put the war premium back in oil.
 
 ## Wednesday 25/11/2026
-- Gap-up held: Sensex +1,502.29 to 83,938.28, Nifty +469.60 to 25,819.25 on short covering; USTR Section 301 proposed tariffs up to 25% on India; car price hikes from 1/12.
+- Gap-up held on short covering; USTR Section 301 proposed tariffs up to 25% on India; car price hikes from 1/12.
 
 ## Tuesday 24/11/2026
-- No tape: NSE/BSE shut for Guru Nanak Jayanti and a settlement holiday; record FPI month over Rs 1.3 lakh crore.
+- No tape: NSE/BSE shut for Guru Nanak Jayanti; record FPI month over Rs 1.3 lakh crore.
 
 ## Wednesday 18/11/2026
-- "Then and now" sound peaked, skip it; 47% of viral investing reels carry heavy on-screen text and travelled 20x; Nifty 25,387.40, FII 13th straight buy.
+- "Then and now" sound peaked, skip it; 47% of viral investing reels carry heavy on-screen text and travelled 20x; FII 13th straight buy.
 
 ## Tuesday 17/11/2026
 - Naming the exact group in the hook led breadth (7x); 12-19s runtime, 13-word hooks, number in frame one; LinkedIn document carousels strongest.
-
-## Monday 16/11/2026
-- Group-naming hook #1; Nifty 25,144.30, 25,400 the wall; record FPI month Rs 83,778 cr; WPI printed Monday.
