@@ -309,7 +309,7 @@ def chart_panel(img, chart, pal, top, height=188):
             _gd.line([(0, _yy), (W, _yy)], fill=lerp(col, _deep, 0.45 * _t) + (235,))
         _g.putalpha(_bm)
         img.alpha_composite(_g); d = ImageDraw.Draw(img)
-        d.text((M + 132 + bw, y + 2), str(b.get("display", "")), font=F("SemiBold", 20),
+        d.text((M + 132 + bw, y + 2), str(b.get("display", "")).replace("-", "\u2212"), font=F("SemiBold", 20),
                fill=col + (255,))
         y += row
     return img
@@ -590,6 +590,7 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
     ch, gap = (92, 10) if has_chart else (134, 12)
     icons = spec.get("icons") or [pick_icon(p) for p in spec["points"][:3]]
     nf, pf = F("Bold", 25), F("Medium", 29)
+    pfh = F("Medium", 34)   # hero figure size (v2.5, 01/12/2026)
     for i, pt in enumerate(spec["points"][:3]):
         if i >= reveal:
             cy += ch + gap
@@ -620,17 +621,40 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
                   % (i + 1, len(_lines), _room,
                      " (chart present: points must be ONE line ~45 chars)" if has_chart else "",
                      " ".join(_lines[_room:])), file=sys.stderr)
+        # v2.5 (01/12/2026): the hero figure now carries WEIGHT as well as
+        # colour. 2026 finance-card practice is "the number in the bold face,
+        # the change in the accent" - hierarchy from type weight, not colour
+        # alone - and on a 4:5 card a hero only 2 px off the body size reads as
+        # body text with a green word in it. The first figure of each point is
+        # drawn at 32 px (body 29 px) on the SAME baseline, and only when the
+        # line still fits the card width; otherwise it falls back to 29 px, so
+        # no line can ever reflow or run into the card edge. Negative figures
+        # also take the true minus sign (U+2212) here, not a hyphen - a hyphen
+        # is short and easy to miss on a dark plate (same rule the beat card
+        # has followed since v56).
+        _plan = []
         for line in _lines[:_room]:
-            x = M + 226
+            row = []
             for word in line.split():
-                fig = any(c.isdigit() for c in word) or "\u20b9" in word or "%" in word
+                w = word.replace("-", "\u2212") if any(c.isdigit() for c in word) else word
+                fig = any(c.isdigit() for c in w) or "\u20b9" in w or "%" in w
                 if fig:
-                    col = acc if fig_seen == 0 else acc2
+                    row.append((w, acc if fig_seen == 0 else acc2, fig_seen == 0))
                     fig_seen += 1
                 else:
-                    col = (255, 255, 255)
-                d.text((x, ty), word, font=pf, fill=col + (255,))
-                x += pf.getbbox(word + " ")[2]
+                    row.append((w, (255, 255, 255), False))
+            _plan.append(row)
+        _asc = pf.getmetrics()[0]
+        for row in _plan:
+            _bump = False
+            if any(h for _, _, h in row):
+                _bump = sum((pfh.getbbox(w + " ")[2] if h else pf.getbbox(w + " ")[2])
+                            for w, _, h in row) <= CW - 240
+            x = M + 226
+            for w, col, h in row:
+                f = pfh if (h and _bump) else pf
+                d.text((x, ty + _asc), w, font=f, fill=col + (255,), anchor="ls")
+                x += f.getbbox(w + " ")[2]
             ty += 39
         cy += ch + gap
 
