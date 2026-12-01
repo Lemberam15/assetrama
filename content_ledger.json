@@ -2,11 +2,6 @@
  {
   "date": "17/11/2026",
   "series": "finance101",
-  "topic": "FINANCE TERM: pullback vs correction vs bear market - 5% = pullback, 10-20% = correction, 20%+ = bear market; no official definitions, difference is depth AND cause (corrections sentiment-led, bears fundamental); Nifty 25,291.10 close 16/11/2026 is 4.1% below its 26,373.20 record (pullback), Nasdaq is >10% below its 06/10/2026 peak (correction). Tone caution, mood tense. LinkedIn urn:li:ugcPost:7528273261319696384, IG reel https://www.instagram.com/reel/Df0y7DpiZph/, IG story 18032166968888390"
- },
- {
-  "date": "17/11/2026",
-  "series": "finance101",
   "topic": "PRE-MARKET: AI selloff day 3 - Nasdaq -2.49% to 24,509.76 (S&P -1.92%, Dow -1.41%) on 16/11/2026 after US curbs on China AI-chip access; Asia red (Nikkei ~-1.2%, Hang Seng -0.98%) but GIFT Nifty flat at 25,262 vs Nifty 25,291.10 (+0.58%) and Sensex 82,104.79 (+0.63%); Brent settled $92.44 (-3.6%), rupee 93.92 (+27 paise), FIIs +Rs 4,864.68 cr (11th straight session); 25,400 resistance vs 25,080/25,000 support; Nvidia earnings tonight"
  },
  {
@@ -248,5 +243,10 @@
   "date": "01/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET: Wall Street closed green on 30/11 (Dow 50,823.73 +0.10%, S&P 500 7,344.73 +0.65%, Nasdaq 24,479.21 +1.45%, AI rebound) but Asia split on 01/12 - Nikkei 60,454 +0.6%, Hang Seng 22,734 -0.7% on Alibaba -3%; GIFT Nifty 26,058 (-0.13%) at 8:22 IST points to a soft open after Nifty 26,150.55 (+543.35, +2.12%) and Sensex 85,021.02 (+1,681.76, +2.02%) closed at 11-month highs; support 26,000 then 25,800, resistance 26,300 and the 26,373 record, Sensex shelf 84,300-84,500; RBI MPC 2-4 Dec. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533364664358039552, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042254000404588973"
+ },
+ {
+  "date": "01/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: the rupee's best month in 8 years is now an IT bill - rupee 91.70 (+70 paise, first time below 92 since March 2026) while Sensex fell 712 pts to 84,309 and Nifty 268 to 25,883 on 01/12/2026, IT the worst sector at -1.5% (Tech Mahindra -3.2%, Infosys -1.9%, TCS -1.1%); SBI Securities puts every 1% of rupee appreciation at 30-60 bps of IT operating margin; Nomura and Citi see a 50 bps RBI hike on 4 Dec. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533422951103193088, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042370163709119851"
  }
 ]
