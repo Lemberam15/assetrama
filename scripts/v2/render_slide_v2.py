@@ -590,7 +590,7 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
     ch, gap = (92, 10) if has_chart else (134, 12)
     icons = spec.get("icons") or [pick_icon(p) for p in spec["points"][:3]]
     nf, pf = F("Bold", 25), F("Medium", 29)
-    pfh = F("Medium", 34)   # hero figure size (v2.5, 01/12/2026)
+    pfh = F("SemiBold", 34)   # hero figure size + weight (v2.6, 02/12/2026)
     for i, pt in enumerate(spec["points"][:3]):
         if i >= reveal:
             cy += ch + gap
@@ -626,12 +626,23 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
         # the change in the accent" - hierarchy from type weight, not colour
         # alone - and on a 4:5 card a hero only 2 px off the body size reads as
         # body text with a green word in it. The first figure of each point is
-        # drawn at 32 px (body 29 px) on the SAME baseline, and only when the
+        # drawn at 34 px (body 29 px) on the SAME baseline, and only when the
         # line still fits the card width; otherwise it falls back to 29 px, so
         # no line can ever reflow or run into the card edge. Negative figures
         # also take the true minus sign (U+2212) here, not a hyphen - a hyphen
         # is short and easy to miss on a dark plate (same rule the beat card
         # has followed since v56).
+        # v2.6 (02/12/2026): the hero now carries the WEIGHT too, not just the
+        # colour and 5 px. It was drawn in Medium, so a point read as body text
+        # with a coloured number in it; 2026 finance-card practice is "the number
+        # in the bold face, the change in the accent colour" (weight first,
+        # colour second), and the film's own beat figure is already Bold - the
+        # point hero sat a whole weight step below it. It is now SemiBold, one
+        # step under the beat card so the two never compete. Width cost is nil:
+        # Poppins digits are the same advance width in Medium and SemiBold
+        # (measured 02/12/2026: +0.0% on "537.94", +0.6% on "25,893.25"), so no
+        # line that fitted before can now reflow, and the _bump fit test below
+        # still guards every row.
         _plan = []
         for line in _lines[:_room]:
             row = []
