@@ -1,6 +1,11 @@
 [
  {
   "date": "02/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS: US 10-year Treasury yield back above 5% - 5.066% on 02/12/2026, first time above 5% since 20 Nov, after JOLTS openings 7.739 mn (highest since May 2024) and ISM manufacturing 55.4; CME prices ~90% odds of a 25bp Fed hike on 9 Dec and 9% on 50bp; rupee closed 92.97 (-55 paise, 3.3% weaker than 89.98 on 1 Jan), India 10-year G-sec 7.315% before Friday's RBI call; Nifty 25,670 (-0.86%), Sensex 83,630.69 (-1.01%), Brent $95.78. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7533868778078769152 (re-posted 17:58 IST with 'stood at' not 'closed at' - US session had not closed), IG story 18114694631205526"
+ },
+ {
+  "date": "02/12/2026",
   "series": "finance101",
   "topic": "FINANCE 101: insurance float - premiums are paid before claims, so insurers invest the gap and keep the return; Berkshire float $171 billion at end-2024, up from $16 million in 1967; free money only when premiums beat claims, else the underwriting loss is the rent. Tone neutral, mood finance101. LinkedIn urn:li:ugcPost:7533710286273548288, IG reel https://www.instagram.com/reel/DgbbuqRBRHT/, IG story 4042947377437027616"
  },
@@ -243,10 +248,5 @@
   "date": "01/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: the freight bill, not the barrel - OPEC+'s seven biggest producers said on 29/11/2026 that shipping and insurance now run above one-third of a cargo's value, a level they called unprecedented; empty tankers sailing into the Gulf down ~40% since late August (Moomoo's Tapas Strickland via Reuters), UKMTO incidents 7 in the past week vs 4, Iran now targeting the tugboats keeping Hormuz open and two tankers mined near Oman's Khasab on 01/12; Brent -19% and WTI -21% in November, Feb Brent settled $90.44 on 30/11 and traded $91.07 at 0915 GMT on 01/12; India imports ~88% of its crude, so freight sits in the landed cost. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film. LinkedIn urn:li:ugcPost:7533504949348044800, IG story 18061236557568996"
- },
- {
-  "date": "02/12/2026",
-  "series": "moneystory",
-  "topic": "MONEY STORY: four block deals in one morning, over Rs 7,200 crore of paper on 02/12/2026 - Paytm Rs 2,233 crore at Rs 1,761.6 (3% discount, stock -4.1%), Meesho Rs 1,882 crore at Rs 256.6 (SoftBank SVF Meerkat), Lenskart Rs 1,850 crore at Rs 706.6 (SVF II Lightbulb, 1.5% equity), Emcure Rs 1,280 crore at Rs 2,253 (promoters, MPS 77.82% to 74.95%); Nifty -1.3% at 25,556.55 and Sensex -1.43% at 83,276 by 12:03 IST, IT -2.55% worst sector, RBI MPC 2-4 Dec decision Fri 04/12. Tone bearish, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533784931181879297, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4043094060121398525"
  }
 ]
