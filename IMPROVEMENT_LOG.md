@@ -34,6 +34,8 @@ removed on 30/11/2026.
 - [12/11] lessons: the library is still lopsided — 12 Mutual Funds cards against 5 Gold & Silver and 3 Commodities. Two of the seven filter chips open a thin shelf. Commission commodity and gold lessons before more MF pieces.
 - [27/11/2026] lessons: the page is ~159 KB of HTML for 42 cards, painted up front. Past roughly 60 lessons it should split by category or lazy-load.
 
+- [02/12/2026] sitemap: `site_qc.py` checks that every URL in `sitemap.xml` exists as a file, but not the reverse — a new top-level page or lesson can ship without a sitemap entry and nothing fails. Add a files-on-disk → URLs check with an explicit ignore list (`404.html`, `google*.html`).
+
 ## Open — news page (hourly cycle, needs the generator not a hand edit)
 
 - [30/11/2026] news: the snapshot note, the hero wrap and the count text are three hand-typed strings that must agree with the table on every run. Generate all three from one source (row dates + card list).
