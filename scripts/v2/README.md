@@ -40,12 +40,15 @@ python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed.wav \
    is still cut to fit the layout, but it now prints
    `WARN: point N needs X lines, Y fit - CUT: ...` on stderr (28/11/2026) -
    shorten the point instead of shipping a cut sentence.
-   **Hero figure size (01/12/2026):** the first figure of each point is drawn at
-   34 px against the 29 px body, on the same baseline, so the hero carries
-   weight and not just the tone colour. The bump is applied only when that line
-   still fits the card width - otherwise the point falls back to 29 px, so no
-   line can reflow or reach the card edge. Negative figures in the points and in
-   the chart's `display` now use the true minus (U+2212), matching the beat card.
+   **Hero figure size + weight (01/12/2026, weight 02/12/2026):** the first
+   figure of each point is drawn at 34 px against the 29 px body, on the same
+   baseline, in **SemiBold** while the body stays Medium, so the hero carries
+   weight and not just the tone colour (the beat card's figure is Bold, one
+   step above, so the two never compete). The bump is applied only when that
+   line still fits the card width - otherwise the point falls back to 29 px, so
+   no line can reflow or reach the card edge. Negative figures in the points and
+   in the chart's `display` now use the true minus (U+2212), matching the beat
+   card.
 4. **Icons are chosen from the point's own words** (chart, cal-x,
    cal-tick, up, down, rupee, percent, shield, piggy, coins, bank, warn).
    Override with `"icons": ["chart","shield","percent"]` when the words mislead.
