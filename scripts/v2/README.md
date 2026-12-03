@@ -74,6 +74,12 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
 
 - `value` is the raw number used only to size the bar; `display` is what the
   reader sees (put the sign in it: `+436`, `-576`). Negative values render red.
+  **Value label (03/12/2026):** the `display` is drawn Bold at 22 px against the
+  20 px row label - the same one-step weight hierarchy the point cards use for
+  their hero figure - centred on its bar and clamped to a 26 px inset inside the
+  glass, so a long display (`-1,29,579`) shrinks instead of touching the edge.
+  Size is capped by the row height, so a 6-bar panel can never let one value
+  spill into the next row.
 - Add `baseline` when the bars are deltas - index closes measured from a round
   level, flows measured from zero. Without it, three near-identical index
   closes all render as full bars and the chart says nothing.
