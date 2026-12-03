@@ -1,15 +1,5 @@
 [
  {
-  "date": "02/12/2026",
-  "series": "finance101",
-  "topic": "FINANCE 101: insurance float - premiums are paid before claims, so insurers invest the gap and keep the return; Berkshire float $171 billion at end-2024, up from $16 million in 1967; free money only when premiums beat claims, else the underwriting loss is the rent. Tone neutral, mood finance101. LinkedIn urn:li:ugcPost:7533710286273548288, IG reel https://www.instagram.com/reel/DgbbuqRBRHT/, IG story 4042947377437027616"
- },
- {
-  "date": "17/11/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (6:30 PM monitor): SEBI weighing curbs on margin-funded stock buying (MTF) - Reuters 17/11/2026; MTF positions at Rs 1.53 lakh crore, up 29% YoY and nearly double end-2024, two-thirds in small/midcaps; proposal to bar fresh MTF in a stock once holdings cross 5-10% of free float; 36 stocks above 10%, 220+ above 5%; public consultation before rules. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7528444785834037249, IG reel https://www.instagram.com/reel/Df2BPkNku-9/, IG story 18100247225435710"
- },
- {
   "date": "18/11/2026",
   "series": "finance101",
   "topic": "PRE-MARKET: Nvidia beat after the close yet GIFT Nifty 25,256 at 8 AM IST on 18/11/2026, ~130 pts under Nifty's 25,387.40 close; Wall Street fell first - Dow -848.75 (-1.64%) to 50,759.42, S&P 500 -1.03% to 7,340.53, Nasdaq -0.74% to 24,328.38; Sensex 82,532.19 (+427.40) on 17/11; 25,500 resistance vs 25,200 support, 25,800 above; Brent $92.70, rupee 93.47. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7528657108771434496, IG story 18120971002797409"
@@ -253,5 +243,10 @@
   "date": "03/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: neutral real rate - the inflation-adjusted rate where policy neither boosts nor brakes the economy; RBI Bulletin estimate 1.4-1.9% for India vs real repo rate of -0.59% today (repo 5.50% since 7/10/2026 minus Oct CPI 6.09%), -0.34% even after a 25 bps hike to 5.75% at tomorrow's 4/12 decision (Reuters poll 56/61 for 25 bps, Moneycontrol 7/14 for 50 bps, median terminal 6.25%); Q2FY27 GDP 7.9%. Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, mood tense (the-mountain-simulation-worlds). LinkedIn urn:li:ugcPost:7534071314228252673, IG reel https://www.instagram.com/reel/Dgd_uNhB-jz/ + story https://www.instagram.com/stories/_assetrama/4043668614061650137"
+ },
+ {
+  "date": "03/12/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET: US split on 02/12 - Dow +321.99 pts (+0.63%) to 51,257.32 for a sixth straight gain, S&P 500 -2.94 (-0.04%) to 7,401.26, Nasdaq -111.03 (-0.45%) to 24,689.01 as Nvidia fell ~3% before Jensen Huang's Senate Banking testimony; Asia green on 03/12 - Nikkei +1.4% at 61,468, Hang Seng -0.6% at 22,520, KOSPI +2%; GIFT Nifty ~25,890, +0.6% over Nifty's 25,670 close; Nifty support 25,500 (Wed low 25,536) then 25,200, resistance 25,800-26,000, Sensex 83,630.69; RBI MPC decision due Fri 04/12. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7534090259823988736, IG STORY ONLY (no reel) https://www.instagram.com/stories/_assetrama/4043705303668253949"
  }
 ]
