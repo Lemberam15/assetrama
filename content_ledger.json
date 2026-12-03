@@ -1,11 +1,6 @@
 [
  {
   "date": "18/11/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: gold fell to a one-year low - MCX gold -2.5% to ~Rs 1.31 lakh/10g and silver -3.7% to Rs 1,63,350/kg on 18/11/2026, 27% below the 2026 peak of Rs 1,80,779; US dollar at a 19-month high, 10-year yields near 5%, CME pricing a 96% chance of a US rate HIKE in December; rupee 93.44 (7-month high). Tone bearish, mood urgent. LinkedIn urn:li:ugcPost:7528796274112983040, IG story 18133474225703990"
- },
- {
-  "date": "18/11/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex -500.38 pts to 82,031.81 (-0.61%) and Nifty -159.45 pts to 25,227.95 (-0.63%) on 18/11/2026; FIIs net bought Rs 5,866.78 cr while DIIs net sold Rs 3,159.90 cr (NSE provisional cash market) - foreign buying met domestic selling, index still fell. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7528832805779353601, IG reel https://www.instagram.com/reel/Df4x_mXiWzB/"
  },
@@ -248,5 +243,10 @@
   "date": "03/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: crude's three-session rebound is a rupee story - Brent $90.44 on 30/11 to a $95.33 settle on 2/12 (+5.4%) on Iranian tanker attacks near Hormuz, ~$93.8 on 3/12; RBI now lets state refiners buy 50% of daily dollars in the open market so OMCs are back as rupee buyers, rupee closed 92.97 with the dollar near a 21-month high; every $1/bbl adds Rs 18,000 crore a year to the import bill, and the RBI decides at 10 AM on 4/12 between 25 and 50 bps"
+ },
+ {
+  "date": "03/12/2026",
+  "series": "finance101",
+  "topic": "MARKET WRAP: Sensex 83,367.37 (-263.32 pts, -0.31%) and Nifty 25,648.50 (-21.50 pts, -0.08%) on 03/12/2026, third straight fall, Nifty recovered ~170 pts from its 25,480.75 low; FIIs net SOLD Rs 1,096.08 crore in cash (first net selling since 29/10) and DIIs net bought only Rs 18.03 crore, combined -Rs 1,078.05 crore (NSE provisional); RBI policy decision tomorrow 04/12 10:00 IST. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7534270063688970240"
  }
 ]
