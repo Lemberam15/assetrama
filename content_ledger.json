@@ -1,11 +1,6 @@
 [
  {
   "date": "18/11/2026",
-  "series": "moneystory",
-  "topic": "MONEY STORY: India's 10% November rally hit the brakes - Sensex -366 pts at 82,167 and Nifty -122 at 25,266 by 11:30 IST (profit booking after Tuesday's 9-month high), breadth 2,206 declines vs 969 advances, Nvidia's record $115.8 bn quarter (+103% YoY) still left GIFT Nifty 133 pts down; Nifty +10.1% and Sensex +10.8% in November so far"
- },
- {
-  "date": "18/11/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: gold fell to a one-year low - MCX gold -2.5% to ~Rs 1.31 lakh/10g and silver -3.7% to Rs 1,63,350/kg on 18/11/2026, 27% below the 2026 peak of Rs 1,80,779; US dollar at a 19-month high, 10-year yields near 5%, CME pricing a 96% chance of a US rate HIKE in December; rupee 93.44 (7-month high). Tone bearish, mood urgent. LinkedIn urn:li:ugcPost:7528796274112983040, IG story 18133474225703990"
  },
@@ -248,5 +243,10 @@
   "date": "03/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: Sensex opened 503 points up at 84,134 on 03/12/2026, then fell to 83,185 (-445.48, -0.53%) by 12:02 IST - 992 points off the morning high; Nifty 25,536.80 (-133.20) after a 25,820 high, Bank Nifty -642 (-1.01%), breadth 1,798 up vs 1,965 down, VIX 15.63; RBI decision 04/12 10:00 IST. Tone bearish, mood urgent. LinkedIn urn:li:ugcPost:7534145821886504960, IG story 17895065457459086"
+ },
+ {
+  "date": "03/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS: crude's three-session rebound is a rupee story - Brent $90.44 on 30/11 to a $95.33 settle on 2/12 (+5.4%) on Iranian tanker attacks near Hormuz, ~$93.8 on 3/12; RBI now lets state refiners buy 50% of daily dollars in the open market so OMCs are back as rupee buyers, rupee closed 92.97 with the dollar near a 21-month high; every $1/bbl adds Rs 18,000 crore a year to the import bill, and the RBI decides at 10 AM on 4/12 between 25 and 50 bps"
  }
 ]
