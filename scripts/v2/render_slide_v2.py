@@ -309,8 +309,23 @@ def chart_panel(img, chart, pal, top, height=188):
             _gd.line([(0, _yy), (W, _yy)], fill=lerp(col, _deep, 0.45 * _t) + (235,))
         _g.putalpha(_bm)
         img.alpha_composite(_g); d = ImageDraw.Draw(img)
-        d.text((M + 132 + bw, y + 2), str(b.get("display", "")).replace("-", "\u2212"), font=F("SemiBold", 20),
-               fill=col + (255,))
+        # v2.7 (03/12/2026): the chart's own numbers were the SMALLEST type on
+        # the card (SemiBold 20) even though they are the whole point of the
+        # panel - 2026 short-form finance practice is "the number in the bold
+        # face, printed on its bar, with a unit and a period". The value now
+        # takes the point hero's relationship to body text: Bold, one step up
+        # (22 px against the 20 px label), centred on its bar rather than
+        # floating at the row top, and clamped to a 26 px inset inside the
+        # glass so a long display ("-1,29,579") can never touch the edge - it
+        # shrinks first, and never below 17 px. Size is also capped by the row
+        # height so a 6-bar panel cannot let the value spill into the next row.
+        _vtxt = str(b.get("display", "")).replace("-", "\u2212")
+        _vmax = (W - M) - 26
+        _vf = F("Bold", max(17, min(22, row - 4)))
+        while _vf.size > 17 and (M + 132 + bw) + _vf.getbbox(_vtxt)[2] > _vmax:
+            _vf = F("Bold", _vf.size - 1)
+        _vx = min(M + 132 + bw, _vmax - _vf.getbbox(_vtxt)[2])
+        d.text((_vx, y + (row - 10) / 2), _vtxt, font=_vf, fill=col + (255,), anchor="lm")
         y += row
     return img
 
