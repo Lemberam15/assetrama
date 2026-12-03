@@ -1,10 +1,5 @@
 [
  {
-  "date": "18/11/2026",
-  "series": "finance101",
-  "topic": "MARKET WRAP: Sensex -500.38 pts to 82,031.81 (-0.61%) and Nifty -159.45 pts to 25,227.95 (-0.63%) on 18/11/2026; FIIs net bought Rs 5,866.78 cr while DIIs net sold Rs 3,159.90 cr (NSE provisional cash market) - foreign buying met domestic selling, index still fell. Tone caution, mood tense. LinkedIn urn:li:ugcPost:7528832805779353601, IG reel https://www.instagram.com/reel/Df4x_mXiWzB/"
- },
- {
   "date": "23/11/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: gold's worst week in 8 months then a 2.4% bounce - spot gold -8.9% to $3,538/oz on 20/11/2026 (14-month low), silver -15% in five sessions; cause 99% priced chance of a 25bp Dec Fed hike (gold pays no interest); 23/11/2026 MCX gold +2.38% to Rs 1,24,677/10g, silver Rs 1,52,171/kg, rupee 92.91"
@@ -248,5 +243,10 @@
   "date": "03/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 83,367.37 (-263.32 pts, -0.31%) and Nifty 25,648.50 (-21.50 pts, -0.08%) on 03/12/2026, third straight fall, Nifty recovered ~170 pts from its 25,480.75 low; FIIs net SOLD Rs 1,096.08 crore in cash (first net selling since 29/10) and DIIs net bought only Rs 18.03 crore, combined -Rs 1,078.05 crore (NSE provisional); RBI policy decision tomorrow 04/12 10:00 IST. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7534270063688970240, IG reel https://www.instagram.com/reel/DgfcfaSpGJo/ (story not published - Instagram API app request limit reached after the reel went live)"
+ },
+ {
+  "date": "04/12/2026",
+  "series": "event",
+  "topic": "MARKET ALERT (2:30 AM night check): bitcoin -12% to about $52,400 on 03/12/2026 after a $50,855 low, its lowest since Aug 2024 and worst day since February - trigger was the NSA/CISA/ONCD warning plus an 8-company tech joint statement urging post-quantum (quantum-safe) encryption, not a crypto failure; ~$1.7bn of longs liquidated, global crypto market cap below $2tn for the first time since Sept 2024, ~$200bn wiped in 24h. Tone bearish, mood urgent. Renderer v2, 60 s film (hook 2.5/slide 50/beat 4/send 3.5), kinetic hook. LinkedIn urn:li:ugcPost:7534362885649539072, IG reel https://www.instagram.com/reel/DggETtwuTYr/, IG story 4044251698280797556"
  }
 ]
