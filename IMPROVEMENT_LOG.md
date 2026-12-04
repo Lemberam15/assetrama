@@ -47,7 +47,7 @@ removed on 30/11/2026.
 - [16/11/2026] news: the intro paragraph under the table has grown into a ~1,500-character running narrative carrying a full week of events. Split into a two-sentence summary plus a "what to watch today" list.
 - [15/11/2026] news: the snapshot narrative is marked up as a single `<h2>` holding ~200 words, so the page ships a heading longer than any search snippet. Split into `<h2>` + `<p>`.
 - [02/11] news: the CollectionPage JSON-LD carries no `dateModified`, so nothing tells a crawler the page was rewritten in the last hour.
-- [03/12/2026] news: the Fed rate-poll card still links to investing.com, which is not on the approved outlet list; point it at the Reuters original or retire the card, and let the build-time domain allowlist check from [30/11] cover cards already on the page, not only new ones.
+- [03/12/2026] news: the Fed rate-poll card linked to investing.com, off the approved outlet list. DONE 05/12 — the card was retired in the 4 Dec refresh; the build-time domain allowlist check from [30/11] is still open.
 - [19/10] news: a per-category floor and a soft per-category cap (~4). The Mutual Funds chip has repeatedly dropped to one card.
 - [18/10] news: the 20-card cap forces same-day retirement on most runs; raise to ~24 or set per-category caps.
 - [12/10] news: drive the snapshot heading and its "as of" note from one variable; add a per-row `live`/`close` status tag so an intraday print cannot be read as a close.
