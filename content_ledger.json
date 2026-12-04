@@ -1,11 +1,6 @@
 [
  {
   "date": "23/11/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: gold's worst week in 8 months then a 2.4% bounce - spot gold -8.9% to $3,538/oz on 20/11/2026 (14-month low), silver -15% in five sessions; cause 99% priced chance of a 25bp Dec Fed hike (gold pays no interest); 23/11/2026 MCX gold +2.38% to Rs 1,24,677/10g, silver Rs 1,52,171/kg, rupee 92.91"
- },
- {
-  "date": "23/11/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex -1,483.72 pts to 82,435.99 (-1.77%) and Nifty -450.95 pts to 25,349.65 (-1.75%) on 23/11/2026, banks and metals led the fall (Bank Nifty -3.17%); FIIs net bought Rs 5,672.99 cr while DIIs net sold Rs 2,760.12 cr (NSE provisional cash). Tone bearish, mood urgent. LinkedIn urn:li:ugcPost:7530647312214351872, IG reel https://www.instagram.com/reel/DgFtGEsGrhj/ (re-posted 21:00 IST with the full hook+beat+send edit to match the LinkedIn video; earlier IG reel DgFq2MdmTj4 superseded), IG story 4036831249306495414"
  },
@@ -248,5 +243,10 @@
   "date": "04/12/2026",
   "series": "event",
   "topic": "MARKET ALERT (2:30 AM night check): bitcoin -12% to about $52,400 on 03/12/2026 after a $50,855 low, its lowest since Aug 2024 and worst day since February - trigger was the NSA/CISA/ONCD warning plus an 8-company tech joint statement urging post-quantum (quantum-safe) encryption, not a crypto failure; ~$1.7bn of longs liquidated, global crypto market cap below $2tn for the first time since Sept 2024, ~$200bn wiped in 24h. Tone bearish, mood urgent. Renderer v2, 60 s film (hook 2.5/slide 50/beat 4/send 3.5), kinetic hook. LinkedIn urn:li:ugcPost:7534362885649539072, IG reel https://www.instagram.com/reel/DggETtwuTYr/, IG story 4044251698280797556"
+ },
+ {
+  "date": "04/12/2026",
+  "series": "finance101",
+  "topic": "FINANCE TERM: monetary policy transmission - why one repo hike reaches two home loans at two speeds. RBI raised the repo 25 bps to 5.50% on 7/10/2026 (unanimous, stance calibrated tightening); all new floating retail loans since 1/10/2019 must be benchmarked to an external benchmark (repo / T-bill / FBIL) and reset at least once in 3 months (RBI notification 4/9/2019), while MCLR loans - mostly booked before Oct 2019 - reset every 6-12 months because the reset periodicity follows the MCLR tenor. RBI Bulletin (18/4/2022): about 90% of a repo change passes to fresh lending rates over time vs about 72% to outstanding loans, with WALR adjusting ~14% a month (~5 months to 50% pass-through on fresh loans). Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7534434660261646336, IG reel https://www.instagram.com/reel/DggksuVq4iW/ + story https://www.instagram.com/stories/_assetrama/4044394331002707534"
  }
 ]
