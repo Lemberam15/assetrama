@@ -775,14 +775,15 @@ def footer(img, d):
         dy += 24
 
 
-def hook_card(spec, out, show_header=True):
-    pal = TONES[spec.get("tone", "neutral")]; acc = pal["accent"]
-    img = background(acc, seed=sum(map(ord, spec["hook"]["line"])) & 0xFFFF); d = ImageDraw.Draw(img)
-    if show_header:
-        img, d = header_static(img, d, pal, spec["tag"])
+def hook_plan(spec, hf=None):
+    """Word layout of the hook, shared with scripts/kinetic_hook.py so the
+    kinetic frames and the still stay pixel-identical (v70 rule).
+
+    Returns (plan, y_end, hf) where plan is a list of
+    (line_top_y, word, x, is_accent)."""
+    hf = hf or F("Bold", 118)
     words = spec["hook"]["line"].split()
     acc_set = set(spec["hook"].get("accent", "").split())
-    hf = F("Bold", 118)
     lines, cur = [], []
     for w in words:
         if hf.getbbox(" ".join(cur + [w]))[2] <= W - 132 or not cur:
@@ -790,17 +791,56 @@ def hook_card(spec, out, show_header=True):
         else:
             lines.append(cur); cur = [w]
     lines.append(cur)
-    y = 470
+    plan, y = [], 470
     for line in lines[:3]:
         x = 66
         for w in line:
-            col = acc if w in acc_set else (255, 255, 255)
-            d.text((x, y), w, font=hf, fill=col + (255,))
+            plan.append((y, w, x, w in acc_set))
             x += hf.getbbox(w + " ")[2]
         y += 128
+    return plan, y, hf
+
+
+def hook_marker(plan, y_end, hf):
+    """Geometry of the accent marker under the hook: (x0, x1, y0, y1).
+
+    v2.8 (04/12/2026): the marker used to be a fixed 300 px rule sitting under
+    the LAST line of the hook, whatever the accent phrase was. When the accent
+    sat on line 1 and the hook ran to three lines, the card highlighted TWO
+    different things - the accent phrase in tone colour at the top and a
+    nameless rule at the bottom - and the spotlight the hook is built on was
+    split. The marker now underlines the accent phrase's own line, exactly the
+    way the slide headline's marker swipe works (v42), so the hook marks ONE
+    thing. Geometry is unchanged for a last-line accent (the old rule sat 4 px
+    below the block, the new one 4 px below that line's baseline box), and a
+    hook with no accent match keeps the old 300 px rule. No word, font, wrap
+    or line-height moves.
+    """
+    acc_words = [p for p in plan if p[3]]
+    if acc_words:
+        ly = acc_words[-1][0]
+        row = [p for p in plan if p[0] == ly]
+        hits = [p for p in row if p[3]]
+        x0 = hits[0][2]
+        x1 = hits[-1][2] + hf.getbbox(hits[-1][1])[2] + 4
+        return x0, x1, ly + 132, ly + 146
+    return 66, 66 + 300, y_end + 4, y_end + 18
+
+
+def hook_card(spec, out, show_header=True):
+    pal = TONES[spec.get("tone", "neutral")]; acc = pal["accent"]
+    img = background(acc, seed=sum(map(ord, spec["hook"]["line"])) & 0xFFFF); d = ImageDraw.Draw(img)
+    if show_header:
+        img, d = header_static(img, d, pal, spec["tag"])
+    plan, y, hf = hook_plan(spec)
+    # marker first, words over it, so a descender in the accent phrase crosses
+    # the rule instead of being cut by it
+    mx0, mx1, my0, my1 = hook_marker(plan, y, hf)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(lay).rounded_rectangle([66, y + 4, 66 + 300, y + 18], 7, fill=acc + (235,))
+    ImageDraw.Draw(lay).rounded_rectangle([mx0, my0, mx1, my1], 7, fill=acc + (235,))
     img.alpha_composite(lay); d = ImageDraw.Draw(img)
+    for ly, w, x, is_acc in plan:
+        d.text((x, ly), w, font=hf, fill=(acc if is_acc else (255, 255, 255)) + (255,))
     if spec["hook"].get("sub"):
         d.text((66, y + 44), spec["hook"]["sub"], font=F("Medium", 40), fill=(184, 192, 206, 255))
     footer(img, d)

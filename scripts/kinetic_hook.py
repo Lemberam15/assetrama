@@ -70,28 +70,29 @@ def _ease(t):
 
 
 def _layout(spec):
-    """Same word layout as render_slide_v2.hook_card()."""
-    hook = spec["hook"]
-    hf = R.F("Bold", 118)
-    words = hook["line"].split()
-    acc_set = set(hook.get("accent", "").split())
-    lines, cur = [], []
-    for w in words:
-        if hf.getbbox(" ".join(cur + [w]))[2] <= W - 132 or not cur:
-            cur.append(w)
-        else:
-            lines.append(cur)
-            cur = [w]
-    lines.append(cur)
-    y = 470
-    out = []
-    for line in lines[:3]:
-        x = 66
-        for w in line:
-            out.append((w, x, y, w in acc_set))
-            x += hf.getbbox(w + " ")[2]
-        y += 128
-    return out, y, hf
+    """Same word layout as render_slide_v2.hook_card() (now shared, v2.8)."""
+    plan, y_end, hf = R.hook_plan(spec)
+    # render_slide_v2 returns (line_top_y, word, x, is_accent); keep the local
+    # (word, x, y, is_accent) order this file has always used.
+    out = [(w, x, ly, is_acc) for (ly, w, x, is_acc) in plan]
+    return out, y_end, hf
+
+
+def _marker_layer(spec, width_k=1.0):
+    """The accent marker as its own layer, so it can be composited UNDER the
+    words (a descender crosses the rule instead of being cut by it) and drawn
+    on left to right. Geometry comes from render_slide_v2.hook_marker, so the
+    kinetic frames and hook_card still land on the same pixel (v2.8,
+    04/12/2026: the rule now underlines the ACCENT phrase's own line, not a
+    fixed 300 px under the last line)."""
+    plan, y_end, hf = R.hook_plan(spec)
+    x0, x1, y0, y1 = R.hook_marker(plan, y_end, hf)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    xw = x0 + (x1 - x0) * max(0.0, min(1.0, width_k))
+    if xw - x0 >= 2:
+        ImageDraw.Draw(lay).rounded_rectangle([x0, y0, xw, y1], 7,
+                                              fill=R.TONES[spec.get("tone", "neutral")]["accent"] + (235,))
+    return lay
 
 
 def _text_layer(spec, sweep_x=None, dim_acc=False):
@@ -129,6 +130,13 @@ def render_frames(spec, outdir, fps=12, dur=2.5):
         t = i / fps
         img = bg.copy().convert("RGBA")
 
+        # ---- 0. accent marker, UNDER the words (v2.8): a descender in the
+        # accent phrase crosses the rule instead of being cut by it, exactly
+        # as hook_card draws it, so the settle still ends on the still.
+        rk = _ease((t - RULE_0) / (RULE_1 - RULE_0)) if t > RULE_0 else 0.0
+        if rk > 0:
+            img.alpha_composite(_marker_layer(spec, rk))
+
         # ---- 1. the settle: scale down into place + focus ----
         if t < SETTLE:
             k = _ease(t / SETTLE)
@@ -163,15 +171,6 @@ def render_frames(spec, outdir, fps=12, dur=2.5):
             img.alpha_composite(layer)
 
         d = ImageDraw.Draw(img)
-
-        # ---- 3. underline draws ----
-        rk = _ease((t - RULE_0) / (RULE_1 - RULE_0)) if t > RULE_0 else 0.0
-        if rk > 0:
-            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-            ImageDraw.Draw(lay).rounded_rectangle([66, y_end + 4, 66 + int(300 * rk), y_end + 18],
-                                                  7, fill=acc + (235,))
-            img.alpha_composite(lay)
-            d = ImageDraw.Draw(img)
 
         # ---- 4. sub-line rises ----
         if spec["hook"].get("sub") and t > SUB_0:
