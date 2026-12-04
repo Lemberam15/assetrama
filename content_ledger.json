@@ -1,10 +1,5 @@
 [
  {
-  "date": "24/11/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: India's Russian crude is a US waiver story - India averaged a record 1.99 mn bpd of Russian crude through early November 2026 (Kpler, +250,000 bpd y/y; Jan-Oct 1.87 mn bpd = ~38% of India's crude), Urals discounts at Indian ports widened to $2-3/bbl from $1-2 earlier in November (Reuters 23/11); the legal basis is Trump's EO 14436 of 16/10/2026 waiving the Graham Act sanctions/duties for the largest buyers of Russian crude, revocable at will; refiners expect Russian volumes to slip in 2027 as Middle East supply normalises; arithmetic: each $1/bbl on 2 mn bpd = ~$730 mn a year (~Rs 6,700 crore at 92.91/$). Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7530968114306473987, IG story 18120920758797159 (story only, no reel per cadence)."
- },
- {
   "date": "25/11/2026",
   "series": "event",
   "topic": "MARKET ALERT (2:30 AM monitor): four tankers hit naval mines east of the Strait of Hormuz in 24 hours (IRGC via Tasnim/Fars/TASS; 30+ in ten days on the route) - Brent settled +2.27% at $91.40 and WTI +2.35% at $82.05 on 24/11/2026, most of the move late in US trade; metals cracked the other way - gold -1.45% to $3,573.88 (spot ~$3,550), silver -5.4% to $40.9 (14-month low), LME copper -5.05% to $11,858.50/t, LME tin -7%; US close mixed (S&P -0.7%, Nasdaq -2.1%, Dow +0.8%); India read: NSE/BSE reopen 25/11 after Guru Nanak Jayanti, crude above $91 hits OMCs, paints, aviation, inflation and the rupee. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531101166630518784, IG reel https://www.instagram.com/reel/DgI4s2xjLmg/, IG story 4037726841270703914"
@@ -248,5 +243,10 @@
   "date": "04/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: tonight's US November payrolls (7:00 PM IST, 8:30 a.m. ET) is the last gate before the Fed's 8-9 Dec meeting - ~90,000 jobs expected vs October's 165,000, unemployment seen at 4.1%; markets price a 25 bps hike on 9 Dec (decision 12:30 AM IST 10 Dec) with ~10% odds of 50 bps (CME FedWatch via CNBC 04/12) and Waller's 'you have to go 50 in December'; dollar index at a 21-month high (105.23, +0.19%, longest weekly winning streak in nearly two years); India read: spot gold -2.2% to $3,648.49 and rupee closed 93.00 (-3 paise) despite the RBI's 50 bps hike, firm dollar plus importer demand; Brent settled $92.94 (-2.51%) Thursday, WTI $84.36. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7534592982092705792, IG story 17994871103858819 (story only, no reel per cadence)."
+ },
+ {
+  "date": "04/12/2026",
+  "series": "finance101",
+  "topic": "MARKET WRAP: Sensex snapped a three-session fall on 04/12/2026 and closed 429.57 pts (+0.52%) at 83,796.94, Nifty 50.40 pts (+0.20%) at 25,698.90, after the RBI's 50 bps repo hike to 6.00% at 10:00 IST - banks led (Nifty Bank +1.33%), Sensex ran up 811 pts to 84,178.36 intraday then gave back about half; FIIs net sold Rs 456.31 cr and DIIs net bought Rs 743.19 cr in the cash market (NSE provisional, 04/12), so net institutional +287 cr. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, chart = FII/DII bars from zero. LinkedIn urn:li:ugcPost:7534630709609656321, IG reel https://www.instagram.com/reel/Dgh9zm7OEIx/, IG story 4044786511984850678"
  }
 ]
