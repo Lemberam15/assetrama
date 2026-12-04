@@ -1,11 +1,6 @@
 [
  {
   "date": "24/11/2026",
-  "series": "moneystory",
-  "topic": "MONEY STORY: foreign money bought November's record month (FPIs over Rs 1.3 lakh crore, biggest monthly inflow ever; BofA survey: Asia funds overweight India first time since Jan) while DIIs sold over Rs 61,000 crore - and the Sensex still fell 1,483.72 pts to 82,435.99 (-1.77%) on 23/11/2026 (Nifty 25,349.65, -1.75%); NSE/BSE shut 24/11 for Guru Nanak Jayanti. Tone bearish, mood solemn (libertybeats-the-saviour). LinkedIn urn:li:ugcPost:7530887284259287040, IG reel https://www.instagram.com/reel/DgHc1EADhOH/ (rebuilt 13:16 IST with the 9:16 header fix; earlier reel DgHYWajCTd4 removed), IG story 4037322661931061921"
- },
- {
-  "date": "24/11/2026",
   "series": "festival",
   "topic": "FESTIVAL GREETING (2:30 PM monitor): Prakash Gurpurb / Guru Nanak Jayanti on 24/11/2026 - 557th birth anniversary on Kattak Purnima (Purnima tithi 23/11 11:42 pm to 24/11 8:23 pm); NSE and BSE shut for the festival and it is a settlement holiday, so Monday's sale proceeds land tomorrow - trading resumes Wed 25/11, pre-open 9:00, regular 9:15-3:30; the three pillars Kirat Karo (honest work), Vand Chhako (share, the dasvandh one-tenth) and Naam Japo, plus dasvandh as a 'pay yourself last, then give' rule"
  },
@@ -248,5 +243,10 @@
   "date": "04/12/2026",
   "series": "event",
   "topic": "MARKET ALERT (10:30 AM monitor): RBI MPC raised the repo rate 50 bps to 6.00% on 04/12/2026 at 10:00 AM IST (Reuters: ~90% of 61 economists polled expected 25 bps) - first 50 bps hike since Sept 2022, second in a row, cycle now 75 bps; stance retained at 'calibrated tightening'; SDF 5.75%, MSF 6.25%; FY27 CPI forecast raised to 5.3% from 5.2%, FY27 GDP forecast 7.5%; Oct CPI 6.09% (from 5.54%) breached the 6% band, food 8.94%; Q2FY27 GDP +7.9%. Market: Sensex fell 400+ pts to a 25,460 Nifty low then rebounded - at 10:20 IST Sensex 83,835.65 (+468.28) and Nifty 25,709.75 (+61.25); Nifty IT +2.34%, Bank +1.02%, Auto -0.65%, Realty -1.68%. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7534485072020738050. Instagram NOT published - ig_deliver.py/ig_publish.py absent from repo and no IG credential in sandbox."
+ },
+ {
+  "date": "04/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: bullion's two-day bounce died on 04/12/2026 while equities rallied - MCX silver Rs 1,52,647/kg (-4.00%, Dec contract) and gold Rs 1,24,531/10g (-2.54%) at 12:01 IST, silver Feb contract Rs 1,55,455 (-5.47%), spot gold $3,688.88 (-1.2%) / silver $44.56 (-3%); Sensex was up 0.62% at 83,884.83 at 12:03 IST; drivers: profit-booking after the bitcoin-scare rally, dollar above 105 on a sixth weekly gain, US nonfarm payrolls tonight and the 9 Dec FOMC. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7534511984688685057, IG story 17943220122401733 (story only, no reel per cadence)."
  }
 ]
