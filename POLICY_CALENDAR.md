@@ -35,7 +35,7 @@ Decision is announced on the LAST day of each 3-day meeting, at 10:00 AM IST
 | June 3-5, 2026 | Fri 5 June 2026 | Done |
 | August 3-5, 2026 | Wed 5 August 2026 | Done |
 | **October 5-7, 2026** | **Wed 7 October 2026** | **DECISION DAY — 7 Oct** |
-| December 2-4, 2026 | Fri 4 December 2026 | Upcoming |
+| December 2-4, 2026 | Fri 4 December 2026 | Done - hiked 50 bps to 6.00% (from 5.50%), stance retained at calibrated tightening, SDF 5.75% / MSF & Bank Rate 6.25%, FY27 GDP 7.5%, FY27 CPI 5.3% (Q3 6.3%); 64th meeting, announced 10:00 AM IST 04/12; posted 04/12 |
 | February 3-5, 2027 | Fri 5 February 2027 | Upcoming |
 
 (RBI publishes the next FY's schedule around March each year — refresh this
