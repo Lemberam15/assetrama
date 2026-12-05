@@ -46,7 +46,14 @@ python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed.wav \
    weight and not just the tone colour (the beat card's figure is Bold, one
    step above, so the two never compete). The bump is applied only when that
    line still fits the card width - otherwise the point falls back to 29 px, so
-   no line can reflow or reach the card edge. Negative figures in the points and
+   no line can reflow or reach the card edge. **Lit hero (05/12/2026):** the
+   hero figure is now drawn through the same tone ramp the beat card's figure
+   has carried since v2.3 (accent at the top, 45 % toward the tone's deep shade
+   at the baseline) with a quiet accent halo at 0.26 alpha - the beat uses 0.32,
+   but at 29-34 px a brighter glow smears the glyph. It is drawn at the same
+   (x, baseline) and the same advance width as the flat fill it replaced, so no
+   layout can move; measured 5.7-6.7:1 against the card plate (AA is 4.5:1).
+   Negative figures in the points and
    in the chart's `display` now use the true minus (U+2212), matching the beat
    card.
 4. **Icons are chosen from the point's own words** (chart, cal-x,
