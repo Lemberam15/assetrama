@@ -1,7 +1,7 @@
 {
- "version": 1,
- "updated": "2026-11-21",
- "how_it_is_used": "scripts/music_lib.py in the video pipeline reads this file, picks the first track for the post mood, cuts from `start` (or the mood override), loops with a 0.8 s crossfade if the post needs more than the track has left, normalises to -12 dBFS RMS, adds the count/bell/hook/guess cues, then muxes. Change a mood mapping here and the next post follows it - no code change.",
+ "version": 2,
+ "updated": "2026-12-05",
+ "how_it_is_used": "scripts/music_lib.py in the video pipeline reads this file, picks the first track for the post mood whose remaining material can fill the film, cuts from `start` (or the mood override), builds a long bed from TWO windows crossfaded 0.9 s (v14 - never the same window twice), shapes it with the mood's own tone (low_db/high_db shelf + stereo width), normalises every mood to ONE measured target (-13.5 LUFS) with a -1.5 dBFS peak ceiling, adds the count/bell/hook/guess cues, then muxes. Change a mood mapping here and the next post follows it - no code change.",
  "default": "atlasaudio-motivation-corporate",
  "moods": {
   "finance101": {
@@ -9,7 +9,13 @@
     "atlasaudio-motivation-corporate",
     "paulyudin-motivation"
    ],
+   "start": 40.0,
    "gain_db": 0.0,
+   "tone": {
+    "low_db": 1.0,
+    "high_db": 1.0,
+    "width": 1.0
+   },
    "why": "bright, warm explainer"
   },
   "moneystory": {
@@ -17,7 +23,13 @@
     "paulyudin-motivation",
     "atlasaudio-motivation-corporate"
    ],
+   "start": 12.0,
    "gain_db": 0.0,
+   "tone": {
+    "low_db": 1.5,
+    "high_db": 0.0,
+    "width": 1.05
+   },
    "why": "warm, human, comeback energy"
   },
   "geopolitics": {
@@ -25,15 +37,27 @@
     "mixkit-deep-urban",
     "libertybeats-the-saviour"
    ],
+   "start": 30.0,
    "gain_db": 0.0,
+   "tone": {
+    "low_db": 2.0,
+    "high_db": -2.0,
+    "width": 1.0
+   },
    "why": "serious, dark, analytical"
   },
   "event": {
    "tracks": [
     "the-mountain-simulation-worlds",
-    "mixkit-deep-urban"
+    "geronic-the-punisher"
    ],
+   "start": 15.0,
    "gain_db": 0.0,
+   "tone": {
+    "low_db": 1.5,
+    "high_db": -1.0,
+    "width": 1.05
+   },
    "why": "tense, unsettled - the default for monitor posts"
   },
   "urgent": {
@@ -41,16 +65,27 @@
     "eduardbykovets-the-destroyer",
     "geronic-the-punisher"
    ],
-   "gain_db": -1.5,
+   "start": 60.0,
+   "gain_db": -0.5,
+   "tone": {
+    "low_db": 0.5,
+    "high_db": 1.5,
+    "width": 1.1
+   },
    "why": "crash, selloff, shock"
   },
   "tense": {
    "tracks": [
-    "the-mountain-simulation-worlds",
-    "libertybeats-the-saviour"
+    "geronic-the-punisher",
+    "the-mountain-simulation-worlds"
    ],
-   "gain_db": -1.0,
-   "start": 70.0,
+   "start": 45.0,
+   "gain_db": -0.5,
+   "tone": {
+    "low_db": 1.0,
+    "high_db": -1.5,
+    "width": 1.0
+   },
    "why": "suspense, waiting for a decision"
   },
   "solemn": {
@@ -58,41 +93,99 @@
     "libertybeats-the-saviour",
     "mixkit-deep-urban"
    ],
+   "start": 103.0,
    "gain_db": 0.0,
+   "tone": {
+    "low_db": 1.5,
+    "high_db": -2.5,
+    "width": 0.95
+   },
    "why": "grave news, losses, consequence"
   },
   "uplifting": {
    "tracks": [
     "clip20-driving-ambition",
+    "studiokolomna-cant-stop-electronic-travel",
     "atlasaudio-motivation-corporate"
    ],
+   "start": 0.0,
    "gain_db": 0.0,
-   "why": "rally, milestone, record high"
+   "tone": {
+    "low_db": 0.5,
+    "high_db": 2.0,
+    "width": 1.1
+   },
+   "why": "rally, milestone, record high - the 20 s sting is only used for films that fit it"
   },
   "festival": {
    "tracks": [
     "studiokolomna-cant-stop-electronic-travel",
     "paulyudin-motivation"
    ],
+   "start": 35.0,
    "gain_db": 0.0,
-   "why": "festive, light, celebratory"
+   "tone": {
+    "low_db": 1.0,
+    "high_db": 1.0,
+    "width": 1.15
+   },
+   "why": "festive, bright, celebratory"
   },
   "festive": {
    "tracks": [
     "studiokolomna-cant-stop-electronic-travel",
     "paulyudin-motivation"
    ],
+   "start": 35.0,
    "gain_db": 0.0,
-   "why": "alias of festival"
+   "tone": {
+    "low_db": 1.0,
+    "high_db": 1.0,
+    "width": 1.15
+   },
+   "why": "alias of festival (older prompts use this name)"
   },
   "calm": {
    "tracks": [
     "mixkit-deep-urban",
-    "studiokolomna-cant-stop-electronic-travel"
+    "libertybeats-the-saviour"
    ],
-   "gain_db": -1.0,
    "start": 150.0,
+   "gain_db": -0.5,
+   "tone": {
+    "low_db": -1.0,
+    "high_db": -1.5,
+    "width": 0.9
+   },
    "why": "steady, low-key, no drama"
+  },
+  "reflect": {
+   "tracks": [
+    "libertybeats-the-saviour",
+    "mixkit-deep-urban"
+   ],
+   "start": 250.0,
+   "gain_db": -1.0,
+   "tone": {
+    "low_db": 1.0,
+    "high_db": -3.0,
+    "width": 0.95
+   },
+   "why": "NEW v14 - contemplative: patience, long horizons, 'the boring years'"
+  },
+  "celebrate": {
+   "tracks": [
+    "atlasaudio-motivation-corporate",
+    "paulyudin-motivation"
+   ],
+   "start": 70.0,
+   "gain_db": 0.0,
+   "tone": {
+    "low_db": -0.5,
+    "high_db": 2.0,
+    "width": 1.1
+   },
+   "why": "NEW v14 - a milestone landed: first lakh, first crore, 100 posts"
   }
  },
  "tracks": {
@@ -195,5 +288,6 @@
    "source": "Supplied by Ram (Pixabay-style ID)",
    "licence": "Unknown - supplied by Ram (Pixabay-style numeric ID in the original filename). Pixabay Content License usually applies: free commercial use, no attribution, no standalone redistribution. Confirm before paid use."
   }
- }
+ },
+ "mood_v14_note": "05/12/2026: every mood now carries `tone` (low_db/high_db shelf, width) and its own `start` window, so no two moods sound alike even when they share a track. Loudness is one measured target for all (-13.5 LUFS, -1.5 dBFS peak) instead of an RMS guess."
 }

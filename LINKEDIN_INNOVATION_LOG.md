@@ -73,6 +73,7 @@ promotions, no employer mention. Trust IS the product.
 | 31/10/2026 | Instagram 474 (API) / LinkedIn no new report (baseline 1,562) | IG: 22 likes + 2 comments across last 30 posts; 0 likes and 0 comments on most | — | weakest number = Instagram reach/engagement; v38 shipped for it |
 | 07/11/2026 | Instagram 476 (API) / LinkedIn no new report (baseline 1,562) | IG: ~10 likes + 0 comments across last 30 posts | — | weakest number = Instagram reach/engagement; v46 shipped for it |
 | 28/11/2026 | Instagram 474 (API) / LinkedIn no new report (baseline 1,562) | IG: 7 likes + 0 comments across the last 30 media; 474 followers vs 476 on 07/11 | — | weakest number = Instagram reach/engagement; v70 shipped for it (kinetic hook + hook sound design) |
+| 05/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 18 likes + **0 comments** across the last 30 media; 471 followers = exactly the 27/09/2026 baseline after 10 weeks and 223 posts | — | weakest number = Instagram reach/engagement/follower growth; v14 MUSIC shipped for it (loudness + character + arrangement) |
 
 
 ## 27/09/2026 (evening) — MISSION UPGRADE: #1 finance Instagram channel in 2 years
@@ -641,3 +642,110 @@ brand contact, nothing implemented without Ram's approval.
 **Catch-up note (log hygiene):** v62 "GUESS BEAT" (21/11/2026) and v63 "number-led hook
 WARN" (23/11/2026) shipped to the skill but were never written up in this log. Both are
 documented in SKILL.md; no action needed, noted here so the record is complete.
+
+## 05/12/2026 — v14: MUSIC ENGINE (one measured loudness, a character per mood, no repeated window)
+
+**Growth data (pulled from the APIs first, before choosing anything):**
+- Instagram: **471 followers** — exactly the 27/09/2026 baseline, ten weeks and 223
+  media later. Last 30 media: **18 likes, 0 comments** between them (0-2 likes on
+  26 of the 30).
+- LinkedIn: no new number reported in chat this week — still the 1,562 baseline of
+  26/09/2026. Update when Ram reports one.
+- Weakest number: Instagram reach + engagement, and follower growth has stopped
+  dead. Every visual parameter has been worked for ten weeks (beat cut, count-up,
+  chart build, send card, cold-open hook, kinetic hook), so this week went to the
+  parameter nobody had ever measured: **the sound.**
+
+**A duplicate was caught and stopped (log hygiene, important).** The first plan
+this week was an Instagram carousel builder. Before shipping it the repo was
+checked: carousels ALREADY exist (`scripts/carousel_pipeline.py`, HTML/Chromium
+engine with DOM audit + auto-correction, `carousel_topic_ledger.json`, three
+slots a week at 07:30 IST, images in `/carousel`). The new files were retired the
+same day and the skill reverted to its pre-edit state (byte-identical, 119,422
+bytes). Note for future weeks: **carousels are shipped; do not rebuild them.**
+
+**What changed (three measured defects, one script + one manifest):**
+
+1. **LOUDNESS BALANCE.** The old render normalised each bed to a fixed RMS
+   (0.25 x `gain_db`) and let a 0.90 soft limiter catch the peaks. RMS ignores
+   crest factor, so the ten moods shipped between **-10.8 and -13.8 LUFS** — a
+   3 LU jump between consecutive posts. Measured before: moneystory -10.8,
+   geopolitics -11.8, solemn -11.8, festival -11.9, finance101 -12.2, uplifting
+   -12.3, urgent -12.4, calm -13.0, event -13.1, tense -13.8. Now every bed is
+   measured (BS.1770-style K-weighting, 400 ms blocks, absolute -70 LUFS and
+   relative -10 LU gates) and set to ONE target of **-13.5 LUFS** with a
+   **-1.5 dBFS sample-peak ceiling**. Measured after: all 13 moods at -13.5 ± 0.1
+   plus their deliberate trims. The new meter is calibrated against
+   `ffmpeg ebur128` on ten beds (mean -3.22 LU, sd 0.04) and agrees with ffmpeg
+   to within 0.1 LU on the finished files.
+2. **CHARACTER PER MOOD.** `calm` used the geopolitics track at a different
+   window and `event`/`tense` shared one track, so moods were interchangeable by
+   ear. Each mood now carries its own `tone` in `music/manifest.json`
+   (`low_db` / `high_db` shelf + stereo `width`) and its own start window. Two
+   NEW moods: **`reflect`** (patience / long horizons — libertybeats from 250 s,
+   high shelf -3 dB, trim -1.0) and **`celebrate`** (a real stated milestone —
+   atlasaudio from 70 s, high shelf +2 dB).
+3. **ARRANGEMENT (the audible bug).** A film longer than the track's remaining
+   material looped the SAME window: the 60.5 s "uplifting" film on the 20 s
+   `clip20-driving-ambition` sting replayed it three times — measured, the second
+   pass matched the first at **correlation +1.00 (lag 20.40 s)**. Now
+   `pick_track(..., need=dur)` skips a track that cannot fill the film and
+   `arrange()` builds a long bed from TWO windows with a 0.9 s equal-power
+   crossfade. After: the same measurement reads **+0.22**. The 20 s sting is
+   still used — for films that fit it.
+4. **STEREO (found while fixing 1).** The old build made R = 0.75 L + 0.25
+   delayed, leaving the right channel 2.4 LU quieter than the left and pulling
+   every file 1.3 LU under target. Now mid/side (L = a + s, R = a - s), which
+   sums to exactly `a` in mono, and the side signal is narrowed — never the
+   level — to stay under the peak ceiling.
+
+**Backwards compatible:** same CLI (`music_lib.py <mood> <seconds> <out.wav>`),
+same cue layer, same synth fallback on any failure, same `gain_db` / `start`
+override keys. A manifest without `tone` renders exactly as before. No caption
+rule, CTA table, tone colour, chart rule, hook, beat or posting cron touched.
+
+**Post types affected:** ALL 12 daily slots + festival/event posts + the
+Mon/Wed/Fri carousel previews, on both platforms — every bed comes from this
+library.
+
+**QC (measured, both samples):**
+- `SampleA_uplifting.mp4` — 60.50 s, 1080x1350, 12 fps, H.264 + AAC,
+  **-13.8 LUFS**, peak -1.1 dB (sample peak -1.5, the extra 0.4 is true-peak
+  overshoot on a dense track).
+- `SampleB_reflect.mp4` — 21.40 s, 1080x1350, 10 fps, **-14.3 LUFS** (target
+  -14.5 after the reflect trim), peak -2.8 dB.
+- Slide/card pixel QC: worst text contrast **3.36:1** on the send card, 3.50:1
+  on the slide, 4.29-4.44:1 on the hook and beat cards (bar ≥ 3:1 for large
+  text), no ink inside 6 px of any frame edge, no clipped or overlapping text.
+  Both slides were re-rendered once after the review caught an orphan word on
+  line 1 ("Rs" alone, then "The" alone) and generic star icons.
+
+**Samples (delivered as downloads):** `SampleA_uplifting.mp4` +
+`SampleA_slide.png` + `SampleA_hook.png` (moneystory, bullish, clearly
+ILLUSTRATIVE: Rs 500 a month for 20 years at an assumed 12 % a year = about
+Rs 4.95 lakh on Rs 1.20 lakh put in); `SampleB_reflect.mp4` + `SampleB_slide.png`
+(moneystory, neutral, no data claims — "the boring middle", the years where the
+corpus out-earns the instalments); `Music_v14_loudness.png` (before/after
+loudness of all 13 moods, and the loop-correlation proof).
+
+**New backlog ideas (added this week — do not repeat shipped items):**
+1. **Energy arc per mood:** shape the bed so it lifts into the beat card and
+   settles for the 50 s hold (today the level is flat for the whole film).
+2. **BPM vs read speed:** pick the window whose BPM matches the post's pace —
+   92 BPM for an explainer, 107 BPM for an alert — instead of a fixed window.
+3. **Loudness regression test:** one script that renders all 13 moods and fails
+   if any deviates > 0.5 LU or if the second-pass correlation exceeds 0.5.
+4. **Manual trending-audio slot:** an `audio_note` field so Ram can swap one post
+   a week to a trending sound on the phone (the API cannot attach trending
+   audio — it is a phone-side step, so it must stay a note, not automation).
+5. **Texture pack:** a per-mood ambience layer at -30 dB (vinyl crackle for
+   reflect, crowd swell for festival) so the moods differ in space, not only EQ.
+
+**Monetization note (suggestion only, nothing implemented):** at 471 Instagram
+and ~1,562 LinkedIn the only sellable asset is a list, and the sharpest version
+for THIS month is narrower than last week's: pick the ONE post that already gets
+saved (the rule-of-72 or the SIP-maths slide), turn it into a one-page PDF, and
+put a single Google Form (name + WhatsApp) behind it on the SIP calculator page
+and in the IG bio. A 300-person list of people who asked for a SIP checklist is
+pitchable to a newsletter sponsor; 471 followers are not. No spend, no brand
+contact, nothing implemented without Ram's approval.
