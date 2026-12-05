@@ -518,7 +518,7 @@ def pick_icon(text, default="star"):
     return best
 
 
-def lit_text(img, xy, word, font, acc, deep, ramp=0.45, halo_a=0.18):
+def lit_text(img, xy, word, font, acc, deep, ramp=0.45, halo_a=0.26):
     """Draw one word as a LIT figure: tone gradient + a very soft halo.
 
     v2.9 (05/12/2026): the beat card has drawn its figure as a lit numeral
@@ -530,7 +530,7 @@ def lit_text(img, xy, word, font, acc, deep, ramp=0.45, halo_a=0.18):
     graphic*, not a coloured word, and the point hero is the figure the viewer
     is meant to remember, so it now carries the beat card's own ramp at the
     same 45 % stop (every tone stays >= 5.2:1 against the plate, measured
-    29/11/2026) with a quieter halo (0.18 vs the beat's 0.32) because at 29-34
+    29/11/2026) with a quieter halo (0.26 vs the beat's 0.32) because at 29-34
     px a bright glow smears the glyph instead of lighting it.
 
     Purely additive: same font, same size, same (x, baseline) and the same
