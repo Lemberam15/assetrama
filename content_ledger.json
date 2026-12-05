@@ -1,16 +1,6 @@
 [
  {
   "date": "25/11/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (6:30 AM monitor): AI chip rout returned - PHLX Semiconductor Index -7.88% on 24/11/2026 (all 30 stocks down), Nvidia -5.86% to $155.38, Micron -11.01% to $629.79 after a BNP Paribas downgrade; Seoul followed, KOSPI opened -3.94% and slid 4.6% to ~4,750 (from 5,006.03 on 24/11), Korea Exchange fired a sell-side sidecar at 9:08 AM KST, KOSPI 200 futures -5.12%, Samsung Electronics -6.7%, SK hynix -6.6%; separately the US is due to publish Section 301 excess-capacity findings today covering 16 partners incl India (18% framework rate, $58bn goods surplus cited), WSJ reports India could face higher tariffs; Dow closed above 50,000 for the first time (+0.85% to 50,018.70), S&P -0.50%, Nasdaq -1.48%; India read: NSE/BSE reopen 25/11 after Guru Nanak Jayanti, Nifty 25,349.65, rupee 92.91. Tone bearish, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531163693649358848, IG reel https://www.instagram.com/reel/DgJVI6pksxQ/, IG story 4037851947663151874"
- },
- {
-  "date": "25/11/2026",
-  "series": "finance101",
-  "topic": "FINANCE TERM: short covering - why a fall flips into a gap-up. Nifty -450.95 (-1.75%) to 25,349.65 and Sensex -1,483.72 (-1.77%) to 82,435.99 on 23/11/2026; the November monthly F&O expiry was pulled to Monday 23/11 because 24/11 was a holiday (NSE expiry rule), Monday's PCR fell to 0.74 with the heaviest call open interest at 25,500-25,700 (Choice Broking via Mint) and India VIX 17.70; GIFT Nifty ~25,740 at 6:47 AM IST on 25/11 (+0.96%, ~390 pts over the Nifty close, ~234 over Nifty futures), so the call writers above that band must buy back - that buying is short covering; Asia weak (KOSPI -4.5%, Nikkei -1.4%), Nasdaq -1.48% overnight. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531173622032252928, IG reel https://www.instagram.com/reel/DgJZrMdxxEy/, IG story 4037872239755160913"
- },
- {
-  "date": "25/11/2026",
   "series": "finance101",
   "topic": "PRE-MARKET: 390-point gap-up into a 25,500-25,700 call wall - GIFT Nifty ~25,740 vs Monday's Nifty 25,349.65 close; US mixed 24/11 (Dow first close above 50,000, +0.85% to 50,018.70; S&P -0.50% to 7,201.09, eighth loss in nine; Nasdaq -1.48% to 23,733.54, chips -7.9%); Asia split 25/11 (Nikkei -3.3%, KOSPI -5.6%, Hang Seng +1.1% after six falls); levels: resistance 25,500 (largest call OI) and 25,700 (Monday's reversal midpoint), support 25,200 then 25,140 (held five times); rupee 92.91. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531191671657537536, IG story 18158239063530959 (story only, no reel per cadence)."
  },
@@ -253,5 +243,10 @@
   "date": "05/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: IDFC First Bank's board approved a Rs 7,500 crore preferential issue of equity shares and warrants at Rs 84.09 a share on 04/12/2026 - ADIA via Platinum Invictus B 2025 RSC Rs 3,160 cr, CPPIB Rs 1,810 cr, Warburg Pincus Rs 1,030 cr, LIC Rs 1,000 cr, SBI Pension Funds Rs 500 cr; 42,81,12,600 shares (Rs 3,600 cr) plus 46,37,88,400 warrants (Rs 3,900 cr), 61% (~Rs 4,575 cr) upfront and the balance on warrant exercise; issue price ~40% above the Rs 60 Warburg and ADIA paid in August 2025; pro-forma CAR 16.68% from 14.67% as of 30/09/2026; stock closed Rs 86.68 (+1.5%) on BSE 04/12. Story published by ET 05/12/2026 08:09 IST, verified against the BSE/NSE Reg 30 filings plus Moneycontrol, Business Standard and VCCircle. Tone bullish, mood uplifting (clip20-driving-ambition). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, chart = five investor bars from zero. LinkedIn urn:li:ugcPost:7534872242707611649, IG story 17964214650269286 https://www.instagram.com/stories/_assetrama/4045269728284103571 (story only, no reel per cadence). HQ film videos/051226-moneystory-li.mp4, story videos/051226-moneystory-story.mp4."
+ },
+ {
+  "date": "05/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS: gold's 4 December U-turn - spot gold slid to $3,630 in London, then November payrolls at -6,000 (vs +90,000 expected) pulled the dollar off a 21-month high and bullion closed $3,795, +1.65% on the day and +3.9% on the week, a third weekly rise; MCX February gold fell to a Rs 1,26,050 low then closed Rs 1,30,242 (+0.33%, +Rs 429), a Rs 4,192 rebound, while MCX silver stayed about 5% down; rupee closed 93.00 (-3 paise) after the RBI's 50 bps hike to 6.00%, dollar index 105.23 intraday then 104.95 at the close, 10-year US yield 5.016%, Brent settled $91.63 (-1.41%) on Iran talk of talks; CME FedWatch ~90-95% for a 25 bps hike on 9 Dec. Tone caution, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook SFX. LinkedIn urn:li:ugcPost:7534953759404322816, IG story 4045431961655881308 (story only, no reel per cadence)."
  }
 ]
