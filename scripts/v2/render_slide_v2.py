@@ -518,6 +518,47 @@ def pick_icon(text, default="star"):
     return best
 
 
+def lit_text(img, xy, word, font, acc, deep, ramp=0.45, halo_a=0.18):
+    """Draw one word as a LIT figure: tone gradient + a very soft halo.
+
+    v2.9 (05/12/2026): the beat card has drawn its figure as a lit numeral
+    since v2.3 (29/11/2026) - accent at the top ramping 45 % toward the tone's
+    deep shade at the baseline, with a faint accent halo behind it - but the
+    point-card hero figure was still ONE FLAT accent fill, so the same number
+    looked like two different design systems on the slide and on the beat.
+    2026 short-form finance practice is a big-number callout as a *data
+    graphic*, not a coloured word, and the point hero is the figure the viewer
+    is meant to remember, so it now carries the beat card's own ramp at the
+    same 45 % stop (every tone stays >= 5.2:1 against the plate, measured
+    29/11/2026) with a quieter halo (0.18 vs the beat's 0.32) because at 29-34
+    px a bright glow smears the glyph instead of lighting it.
+
+    Purely additive: same font, same size, same (x, baseline) and the same
+    advance width as the flat fill it replaces, so no line can reflow.
+    Returns the (possibly rebuilt) ImageDraw for the caller.
+    """
+    W_, H_ = img.size
+    mask = Image.new("L", (W_, H_), 0)
+    ImageDraw.Draw(mask).text(xy, word, font=font, fill=255, anchor="ls")
+    bb = mask.getbbox()
+    if bb is None:
+        return ImageDraw.Draw(img)
+    halo = Image.new("RGBA", (W_, H_), acc + (255,))
+    halo.putalpha(mask.filter(ImageFilter.GaussianBlur(max(6, int(font.size * 0.30))))
+                  .point(lambda v: int(v * halo_a)))
+    img.alpha_composite(halo)
+    grad = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(grad)
+    y0, y1 = bb[1], bb[3]
+    end = lerp(acc, deep, ramp)
+    for y in range(y0, y1 + 1):
+        gd.line([(0, y), (W_, y)],
+                fill=lerp(acc, end, (y - y0) / max(1, y1 - y0)) + (255,))
+    grad.putalpha(mask)
+    img.alpha_composite(grad)
+    return ImageDraw.Draw(img)
+
+
 def render(spec, out, reveal=3, show_cta=True, show_header=True):
     pal = TONES[spec.get("tone", "neutral")]
     acc, deep, on = pal["accent"], pal["deep"], pal["on"]
@@ -679,7 +720,14 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
             x = M + 226
             for w, col, h in row:
                 f = pfh if (h and _bump) else pf
-                d.text((x, ty + _asc), w, font=f, fill=col + (255,), anchor="ls")
+                # v2.9 (05/12/2026): the hero figure is drawn LIT (tone ramp +
+                # quiet halo) instead of a flat accent fill, the same treatment
+                # the beat card's figure has carried since v2.3. Same xy, same
+                # baseline, same advance - the layout cannot move.
+                if h:
+                    d = lit_text(img, (x, ty + _asc), w, f, acc, deep)
+                else:
+                    d.text((x, ty + _asc), w, font=f, fill=col + (255,), anchor="ls")
                 x += f.getbbox(w + " ")[2]
             ty += 39
         cy += ch + gap
