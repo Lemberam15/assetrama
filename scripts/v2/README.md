@@ -62,6 +62,13 @@ python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed.wav \
    Never let an icon claim something the text does not say. `cal-x` and `cal-tick`
 are the real keys (fixed 26/11/2026) - `calendar-cross`/`calendar-tick` silently
 draw an EMPTY circle.
+   **First signal wins (06/12/2026):** on a score tie the icon whose keyword
+   appears EARLIEST in the point wins, a specific glyph beats the generic
+   `chart`, and an explicit closure phrase ("holiday", "market closed",
+   "closed for", "no trading") takes `cal-x` outright unless the same point
+   says "reopen/resume/opens". The bare word "closed" no longer picks
+   `cal-x` - every market close ("Sensex closed 429.57 pts higher") used to
+   draw a calendar with a cross - and "rupee"/"paise" now pick `rupee`.
 5. **Question = the caption's question**, 1-5 words, <= ~55 characters, rendered
    on the marker swipe. Answerable in one line, opinion-based.
 6. **CTA is content-matched and FOLLOW-framed** (see the slot table in SKILL.md).

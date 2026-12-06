@@ -493,28 +493,58 @@ def fit_lines(words, maxw, style, size, minimum=44):
 ICON_RULES = [
     ("up",       ("rally", "gains", "surge", "record high", "jumped", "rose", "up ", "bought")),
     ("down",     ("fall", "fell", "crash", "slide", "slipped", "down ", "sold")),
-    ("rupee",    ("salary", "income", "emi", "cost", "premium", "budget", "sip amount")),
+    ("rupee",    ("rupee", "paise", "salary", "income", "emi", "cost", "premium",
+                  "budget", "sip amount")),
     ("percent",  ("interest", "return", "rate", "cagr", "yield", "tax rate", "inflation")),
     ("shield",   ("insurance", "cover", "term plan", "protection", "policy", "claim")),
     ("piggy",    ("saving", "emergency fund", "goal", "invest monthly", "sip")),
     ("coins",    ("gold", "silver", "commodity", "mcx", "bullion", "copper", "crude")),
     ("bank",     ("bank", "fd", "fixed deposit", "loan", "credit", "rbi", "nbfc")),
     ("warn",     ("risk", "warning", "penalty", "careful", "trap", "hidden charge", "delay")),
-    ("cal-x",    ("holiday", "closed", "shut", "no pay", "pause", "not there")),
+    ("cal-x",    ("holiday", "market closed", "closed for", "no trading", "shut",
+                  "no pay", "pause", "not there")),
     ("cal-tick", ("reopen", "resume", "lands", "arrive", "next day", "wednesday", "settles")),
     ("chart",    ("settle", "cycle", "t+", "trade", "chart", "index", "nifty", "sensex",
                   "market", "nav", "fund", "price", "crore", "lakh", "%")),
 ]
 
 def pick_icon(text, default="star"):
-    """score every icon rule against the point's own words, highest score wins
-    (tie-break follows ICON_RULES order: chart, then holiday, then next-day)"""
+    """score every icon rule against the point's own words, highest score wins.
+
+    v2.10 (06/12/2026): a TIE now goes to the icon whose keyword appears
+    EARLIEST in the point, not to the rule that sits higher in ICON_RULES.
+    The old tie-break followed table order ("up" before "down"), so a point
+    that led with net SELLING drew an up arrow as long as the word "bought"
+    appeared later in the sentence ("FIIs net sold Rs 456 crore, DIIs bought
+    Rs 743 crore" -> up), which contradicts the text. The renderer already
+    treats the FIRST figure in a point as its hero, so the icon follows the
+    point's first signal too. The cal-x key list also drops the bare word
+    "closed", which fired on every market close ("Sensex closed 429.57 pts
+    higher" drew a calendar with a cross - a holiday glyph on a rally) and
+    now needs an actual closure phrase.
+    """
     t = text.lower()
-    best, best_score = default, 0
+    # An explicit closure phrase beats every score: "market is closed on
+    # Monday for a holiday" would otherwise lose the calendar glyph to the
+    # word "market" (which also feeds the chart rule) and draw a bar panel on
+    # a holiday post. A reopen/resume word in the same point keeps cal-tick.
+    if (any(k in t for k in ("holiday", "market closed", "closed for", "no trading",
+                             "shut", "no pay"))
+            and not any(k in t for k in ("reopen", "resume", "opens", "settles"))):
+        return "cal-x"
+    best, best_score, best_chart, best_pos = default, 0, False, len(t) + 1
     for name, keys in ICON_RULES:
-        score = sum(1 for k in keys if k in t)
-        if score > best_score:
-            best, best_score = name, score
+        hits = [t.find(k) for k in keys if k in t]
+        if not hits:
+            continue
+        score, pos, is_chart = len(hits), min(hits), name == "chart"
+        better = score > best_score
+        if score == best_score:
+            # a specific glyph beats the generic chart on a tie, then the
+            # earliest keyword wins
+            better = (best_chart and not is_chart) or (is_chart == best_chart and pos < best_pos)
+        if better:
+            best, best_score, best_chart, best_pos = name, score, is_chart, pos
     return best
 
 
