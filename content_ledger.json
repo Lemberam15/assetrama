@@ -1,11 +1,6 @@
 [
  {
   "date": "25/11/2026",
-  "series": "finance101",
-  "topic": "MARKET WRAP: the gap-up held - Sensex +1,502.29 pts (+1.82%) to 83,938.28 and Nifty +469.60 pts (+1.85%) to 25,819.25 on 25/11/2026; FIIs net bought Rs 4,479.08 crore (17th straight session) and DIIs net bought Rs 4,018.72 crore in the cash market (NSE provisional), so both sides were buyers; rupee at an eight-month high as crude eased"
- },
- {
-  "date": "25/11/2026",
   "series": "event",
   "topic": "MARKET ALERT (10:30 PM monitor): USTR Section 301 excess-capacity determination on 25/11/2026 - proposes tariffs up to 25% on all goods of India, net of existing Section 301 duties, with exemptions (Section 232 steel/aluminium/copper/vehicles, patented pharma, semiconductors); falls to 17% if India signs an Agreement on Reciprocal Trade (below the 18% February interim framework); second-highest of 14 economies after Vietnam's 35%; comments close 5/1/2027, hearing 25/1/2027, so no duty applies tonight; will not add to the 10% already in force from the separate forced-labour 301 case. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531405049965711360, IG reel https://www.instagram.com/reel/DgLC7oOB3G6/, IG story 4038334684579957788"
  },
@@ -248,5 +243,10 @@
   "date": "06/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: FII buying stalled the moment December began - cash-market FII net buying was a record Rs 1,35,884 crore in November (20 sessions, NSE/BSE provisional; NSDL total Rs 1.62 trn, highest month on record), but only Rs 340 crore in December's first four sessions through 4/12; last week (30 Nov-4 Dec) they net bought Rs 6,645 crore and Rs 6,305 crore of it landed on Monday 30/11 alone (~95%, Livemint/Upstox 06/12), then net sales of Rs 1,552 crore across Thursday 3/12 and Friday 4/12; Nifty still closed the week +0.3% at 25,698.90, Sensex +0.5% at 83,796.94. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7535234161985642497, IG story only (no reel) media 18101320115672123"
+ },
+ {
+  "date": "06/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS: OPEC+ published no 2027 quota table at the 42nd ONOMM on 29/11/2026 - the production decision was pushed to the 43rd ministerial meeting on 6 June 2027 'or earlier, if market conditions may permit', and the maximum-sustainable-capacity audit Iraq rejected (Baghdad floated leaving the group; Kazakhstan also sought a higher number) now runs to end-March 2027. Brent Feb settled $91.63 on 4/12/2026, -$1.31 (-1.41%), after -2.5% on Thursday, with ICIS seeing a >2 mn bpd 2027 surplus and US crude stocks up a fourth straight week (+3.3 mn bbl); WTI Jan $83.15 (-1.43%). India's crude import dependence 88.7% FY2025-26 (PPAC provisional), so $10/bbl is roughly $18 bn a year. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7535318610584723456, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4046162160005688285. HQ film videos/061226-geopolitics-li.mp4, story videos/061226-geopolitics-story.mp4."
  }
 ]
