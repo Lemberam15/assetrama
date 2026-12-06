@@ -8,6 +8,9 @@ removed on 30/11/2026.
 
 ## Done — week of 30/11/2026
 
+- [06/12/2026] news: two commodity cards carried the same 4 Dec bullion move with different numbers (a midday MCX print of Rs 1,26,383 against a final close of Rs 1,30,242), so the page showed two truths for one session. Add a guard that rejects a second card on the same instrument and session, and re-checks a card's figures against the close before publishing.
+- [06/12/2026] articles: area 5 (the 34 lessons after the first 8) passes tag balance, meta presence, canonical, h1 and internal links, but 10 of those files still carry meta descriptions over 160 characters (what-is-ppf 205, what-is-a-bonus-share 188, what-is-emi 173, market-falls-sip 171, what-is-cagr 171, what-is-sip 166, what-is-term-insurance 165, what-is-mutual-fund 163, what-is-credit-score 161, what-is-health-insurance 161). Trim to 150-160 and add a max-length assertion to scripts/audit_articles.py.
+
 - [01/12/2026] video v2.5: the first figure in each point card is now drawn at 34 px against the 29 px body on the same baseline (falling back to 29 px when the line would not fit), and negative figures in the points and the chart's `display` use the true minus U+2212 — the hero figure now carries weight, not only tone colour, and a minus can no longer read as a stray hyphen on a dark plate.
 - Content, not from the log: two new lessons built to the existing article template and wired into lessons.html (42 cards), search.html (54 cards) and sitemap.xml (56 URLs) — `what-is-a-recurring-deposit` (Basics) and `what-is-a-gold-etf` (Gold & Silver). Inbound links added from `what-is-fd.html` and `how-to-buy-gold.html`.
 
