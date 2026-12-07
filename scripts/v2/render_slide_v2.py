@@ -879,6 +879,30 @@ def hook_plan(spec, hf=None):
     return plan, y, hf
 
 
+def hook_sub_plan(sub, maxw=None):
+    """Font + wrapped lines for the hook's sub-line (v2.9, 07/12/2026).
+
+    The sub-line used to be ONE unwrapped string drawn at 40 px from x=66, so
+    any sub longer than ~44 characters ran off the right edge of the frame and
+    was clipped mid-word - on frame 0, which is the cover of both the LinkedIn
+    film and the Instagram reel. The sub now wraps inside the same 66 px inset
+    the hook line uses, and shrinks in 2 px steps (40 -> 30) only when it needs
+    a third line. A sub that still needs three lines at 30 px is drawn to two
+    lines and the caller prints a WARN - the same discipline as a cut point.
+
+    Shared with scripts/kinetic_hook.py so the kinetic settle lands on exactly
+    this layout (v2.8 rule). A sub that already fit on one line is returned
+    unchanged at 40 px, so the still is byte-identical for every old spec.
+    """
+    maxw = maxw or (W - 132)
+    sf = F("Medium", 40)
+    lines = wrap(sub, sf, maxw)
+    while len(lines) > 2 and sf.size > 30:
+        sf = F("Medium", sf.size - 2)
+        lines = wrap(sub, sf, maxw)
+    return sf, lines
+
+
 def hook_marker(plan, y_end, hf):
     """Geometry of the accent marker under the hook: (x0, x1, y0, y1).
 
@@ -920,7 +944,12 @@ def hook_card(spec, out, show_header=True):
     for ly, w, x, is_acc in plan:
         d.text((x, ly), w, font=hf, fill=(acc if is_acc else (255, 255, 255)) + (255,))
     if spec["hook"].get("sub"):
-        d.text((66, y + 44), spec["hook"]["sub"], font=F("Medium", 40), fill=(184, 192, 206, 255))
+        _sf, _lines = hook_sub_plan(spec["hook"]["sub"])
+        if len(_lines) > 2:
+            print("WARN: hook sub needs %d lines, 2 fit at %d px - shorten it: %r"
+                  % (len(_lines), _sf.size, spec["hook"]["sub"]), file=sys.stderr)
+        for _i, _ln in enumerate(_lines[:2]):
+            d.text((66, y + 44 + _i * 54), _ln, font=_sf, fill=(184, 192, 206, 255))
     footer(img, d)
     img.convert("RGB").save(out, quality=95)
 
