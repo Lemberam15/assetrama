@@ -1,10 +1,5 @@
 [
  {
-  "date": "25/11/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (10:30 PM monitor): USTR Section 301 excess-capacity determination on 25/11/2026 - proposes tariffs up to 25% on all goods of India, net of existing Section 301 duties, with exemptions (Section 232 steel/aluminium/copper/vehicles, patented pharma, semiconductors); falls to 17% if India signs an Agreement on Reciprocal Trade (below the 18% February interim framework); second-highest of 14 economies after Vietnam's 35%; comments close 5/1/2027, hearing 25/1/2027, so no duty applies tonight; will not add to the 10% already in force from the separate forced-labour 301 case. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531405049965711360, IG reel https://www.instagram.com/reel/DgLC7oOB3G6/, IG story 4038334684579957788"
- },
- {
   "date": "26/11/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: max pain - the strike where the most options expire worthless. Sensex monthly F&O expired 26/11/2026; max pain 83,800 vs the 25/11 close of 83,938.28 (138 points above); a disputed theory, not a forecast. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531534865134088192, IG reel https://www.instagram.com/reel/DgL-DEYukba/, IG story 4038595055912153476"
@@ -248,5 +243,10 @@
   "date": "06/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: OPEC+ published no 2027 quota table at the 42nd ONOMM on 29/11/2026 - the production decision was pushed to the 43rd ministerial meeting on 6 June 2027 'or earlier, if market conditions may permit', and the maximum-sustainable-capacity audit Iraq rejected (Baghdad floated leaving the group; Kazakhstan also sought a higher number) now runs to end-March 2027. Brent Feb settled $91.63 on 4/12/2026, -$1.31 (-1.41%), after -2.5% on Thursday, with ICIS seeing a >2 mn bpd 2027 surplus and US crude stocks up a fourth straight week (+3.3 mn bbl); WTI Jan $83.15 (-1.43%). India's crude import dependence 88.7% FY2025-26 (PPAC provisional), so $10/bbl is roughly $18 bn a year. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7535318610584723456, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4046162160005688285. HQ film videos/061226-geopolitics-li.mp4, story videos/061226-geopolitics-story.mp4."
+ },
+ {
+  "date": "07/12/2026",
+  "series": "finance101",
+  "topic": "FINANCE TERM: CAS 2.0 (closing auction session) - from 07/12/2026 F&O stocks trade till 3:30 PM (was 3:15) and a 10-minute closing auction runs 3:30-3:40, reference price = VWAP of 3:15-3:30, +/-3% band; the auction's equilibrium price is the closing price, but expiring F&O now settles on the 3:00-3:30 VWAP instead of the CAS close (SEBI circular HO/47/11/11(3)2025-MRD-POD2/I/23843/2026 dated 15/10/2026); equity derivatives run till 3:45 PM, expiring index contracts stop 3:30 PM on expiry day; unexecuted CTS order changes deferred to 08/02/2027. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7535521271103590400, IG reel https://www.instagram.com/reel/DgoSv_XMAKy/, IG story 4046567230102742150. HQ film videos/071226-finance101-li.mp4, story videos/071226-finance101-story.mp4."
  }
 ]
