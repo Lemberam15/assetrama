@@ -166,8 +166,11 @@ python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed_sfx.wav \
     --hook 2.5 --hold 50 --beat 4 --send 3.5 --kinetic kin/
 ```
 
-Frame 0 is still the complete hook line (thumbnail/cover safe). No `--kinetic` and
-no `--slice` gives byte-for-byte the pre-v70 film.
+Frame 0 is still the complete hook line (thumbnail/cover safe). The hook's `sub`
+line wraps inside the same 66 px inset as the hook line and shrinks 40 -> 30 px
+only if it needs a third line (07/12/2026) - a long sub used to be drawn as one
+unwrapped string and was clipped at the right edge of the cover frame.
+No `--kinetic` and no `--slice` gives byte-for-byte the pre-v70 film.
 
 `--slice START:END` renders only one window of the timeline (the header animation
 stays continuous across the cut) so a 60 s film, or the slower 9:16 reel, can be
