@@ -2,11 +2,6 @@
  {
   "date": "26/11/2026",
   "series": "finance101",
-  "topic": "FINANCE TERM: max pain - the strike where the most options expire worthless. Sensex monthly F&O expired 26/11/2026; max pain 83,800 vs the 25/11 close of 83,938.28 (138 points above); a disputed theory, not a forecast. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531534865134088192, IG reel https://www.instagram.com/reel/DgL-DEYukba/, IG story 4038595055912153476"
- },
- {
-  "date": "26/11/2026",
-  "series": "finance101",
   "topic": "PRE-MARKET: Dow's 1,105-point intraday dive ended +164.25 at 50,182.95 while S&P 500 fell 0.25% to 7,182.78 and Nasdaq 0.62% to 23,585.80 on 25/11/2026; Asia green on 26/11 (Nikkei +1.85%, Hang Seng +1.22% to 22,234, Kospi +1.88%) and GIFT Nifty near 26,050 vs Nifty's 25,819.25 close; 26,000 is the wall (85.68 lakh call OI, Monday's high 25,992), record 26,373, support 25,600-25,500 with put writing at 25,700; US Oct core PCE 3.3% vs 3.2% expected, Q3 GDP revised to 4.3%"
  },
  {
@@ -248,5 +243,10 @@
   "date": "07/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: CAS 2.0 (closing auction session) - from 07/12/2026 F&O stocks trade till 3:30 PM (was 3:15) and a 10-minute closing auction runs 3:30-3:40, reference price = VWAP of 3:15-3:30, +/-3% band; the auction's equilibrium price is the closing price, but expiring F&O now settles on the 3:00-3:30 VWAP instead of the CAS close (SEBI circular HO/47/11/11(3)2025-MRD-POD2/I/23843/2026 dated 15/10/2026); equity derivatives run till 3:45 PM, expiring index contracts stop 3:30 PM on expiry day; unexecuted CTS order changes deferred to 08/02/2027. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7535521271103590400, IG reel https://www.instagram.com/reel/DgoSv_XMAKy/, IG story 4046567230102742150. HQ film videos/071226-finance101-li.mp4, story videos/071226-finance101-story.mp4."
+ },
+ {
+  "date": "07/12/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET: overnight cues into 07/12/2026 - US Friday sold AI (Nasdaq -2.37% to 24,186.78, S&P -1.47% to 7,297.07, Dow -0.77% to 50,760.79, Nvidia -7.8% on a delayed 10-Q, Oracle -9.5%) but GIFT Nifty sat flat near 25,850; Asia mixed at the open (Nikkei -0.1% to ~59,870, Hang Seng futures 22,309 +0.2%, KOSPI +0.3%); Nifty closed 25,698.90 (+0.20%) with a Friday high of 25,802, so 25,800 stays the wall, support 25,500 then 25,250, VIX 15.06. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, beat card 25,800. Instagram story only. LinkedIn urn:li:ugcPost:7535540039842336768, IG story https://www.instagram.com/stories/_assetrama/18113876741358403"
  }
 ]
