@@ -1,11 +1,6 @@
 [
  {
   "date": "26/11/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: gold's 25/11 crash was a US rate story, not a war story - Oct core PCE 3.3% (vs 3.2% expected) left ~96% odds of a 25bp Fed hike on 8-9 Dec, and CME raised gold margin 5%->6% of contract value (silver 8%->9%) after the 24/11 close, forcing leveraged longs out; spot gold fell 2.05% to ~$3,482 (15-month low), spot silver low $38.09 (52-week low) before snapping back; the rupee absorbed half - MCX gold Dec settled 25/11 at Rs 1,21,137 (-0.97%) while the rupee closed 92.23, an 8-month high, +2.9% in November; 26/11 MCX gold opened 1.2% higher and hit Rs 1,23,888 intraday, rupee closed 92.44. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531693082271203329, IG story https://www.instagram.com/stories/_assetrama/4038910375721692904 (story only, no reel per cadence)."
- },
- {
-  "date": "26/11/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 84,328.59 (+390.31, +0.46%) and Nifty 25,884.50 (+65.25, +0.25%) on 26/11/2026, second straight green day near 10-month highs, IT led and Bank Nifty slipped 0.26% with late selling off the 25,974.95 high; FII net +Rs 5,843.33 crore and DII net +Rs 5,630.72 crore provisional NSE cash (about Rs 11,474 crore together). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, mood uplifting (clip20-driving-ambition). LinkedIn urn:li:ugcPost:7531731609755185154, IG reel https://www.instagram.com/reel/DgNXaxsuzh3/ + story https://www.instagram.com/stories/_assetrama/4038987719794935203"
  },
@@ -248,5 +243,10 @@
   "date": "07/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: the bond market is arguing with the Fed, not about Wednesday - CME FedWatch put a 25bp hike on 9 Dec (decision 12:30 AM IST 10 Dec) near 95%, to 4.00-4.25%, yet the US 10-year fell to 5.02% from 5.08% and futures cut 2027 from three hikes to two after November payrolls -6,000 (vs +90,000) with 78,000 of downward revisions. India transmission: rupee gained 31 paise to 92.72 on Rs 12,733 crore of FPI buying in December's first four sessions (November record Rs 1.56 lakh crore); spot gold $3,760 (-0.9%), MCX gold Rs 1,29,810, MCX silver Rs 1,60,923 (-0.90%); Brent $93.05 on renewed Gulf hostilities. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7535678801821712384, IG STORY ONLY (geopolitics slot) https://www.instagram.com/stories/_assetrama/4046881704374643562"
+ },
+ {
+  "date": "07/12/2026",
+  "series": "finance101",
+  "topic": "MARKET WRAP: Sensex +681.19 pts (+0.81%) to 84,478.13 and Nifty +222.30 pts (+0.87%) to 25,921.20 on 07/12/2026 - Nifty closed at the day's high after a late surge, second straight up session, led by Nifty IT with all 10 constituents up 3-6% (Tech Mahindra +5.48%, HCL Tech +4.97%, TCS +4.48%, Infosys +4.33%), Nifty Bank +147 pts at 64,266 after recovering 560 pts from the low. FIIs net bought Rs 683.64 cr (gross buy 12,305.21 / sell 11,621.57) and DIIs net bought Rs 3,344.60 cr (16,205.41 / 12,860.81) in the cash market - NSE provisional, 07/12 - combined +Rs 4,028 cr, FIIs back to buying after selling Rs 456.31 cr on 04/12; December so far FII +Rs 1,023.71 cr, DII +Rs 6,254.49 cr. Note: several aggregator sites still carried the stale 04/12 flows (-456.31 / 743.19) at 20:00 IST - verified against CNBC-TV18 and CNBC Awaaz. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, chart = FII/DII bars from zero. LinkedIn urn:li:ugcPost:7535718518986596353, IG reel https://www.instagram.com/reel/DgpsuI-BHAK/, IG story 4046962927549720522"
  }
 ]
