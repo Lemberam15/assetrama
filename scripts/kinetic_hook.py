@@ -122,7 +122,13 @@ def render_frames(spec, outdir, fps=12, dur=2.5):
     # the sharp text layer (used at scale 1.0 and as the source for the settle)
     sharp, _, _ = _text_layer(spec, sweep_x=10 ** 6)
     sharp_dim, _, _ = _text_layer(spec, sweep_x=10 ** 6, dim_acc=True)
-    sub_font = R.F("Medium", 40)
+    # v2.9 (07/12/2026): the sub-line wraps through the same shared helper
+    # hook_card uses, so the kinetic settle still ends on the still and a
+    # long sub can no longer run off the right edge of the frame.
+    if spec["hook"].get("sub"):
+        sub_font, sub_lines = R.hook_sub_plan(spec["hook"]["sub"])
+    else:
+        sub_font, sub_lines = None, []
 
     n = max(2, int(round(dur * fps)))
     names = []
@@ -173,11 +179,13 @@ def render_frames(spec, outdir, fps=12, dur=2.5):
         d = ImageDraw.Draw(img)
 
         # ---- 4. sub-line rises ----
-        if spec["hook"].get("sub") and t > SUB_0:
+        if sub_lines and t > SUB_0:
             k = _ease((t - SUB_0) / (SUB_1 - SUB_0))
             sub = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-            ImageDraw.Draw(sub).text((66, y_end + 44 + int(16 * (1 - k))), spec["hook"]["sub"],
-                                     font=sub_font, fill=(184, 192, 206, int(255 * k)))
+            _sd = ImageDraw.Draw(sub)
+            for _i, _ln in enumerate(sub_lines[:2]):
+                _sd.text((66, y_end + 44 + _i * 54 + int(16 * (1 - k))), _ln,
+                         font=sub_font, fill=(184, 192, 206, int(255 * k)))
             img.alpha_composite(sub)
             d = ImageDraw.Draw(img)
 
