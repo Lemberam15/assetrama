@@ -1,6 +1,15 @@
 # TRENDS — daily radar notes for all Asset Rama posting agents
 Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents: read today's section before writing content; use a trend only where it fits the mandatory caption/design rules. Never repeat a topic from the last 48 hours (check content_ledger.json).
 
+## Tuesday 08/12/2026
+- Format (Volume, 07/12: 755 posts / 313 accounts): countdown-that-saves-the-best-for-last is now 12 accounts at 22x (was 11 at 18x) — still the leader; five-second clip too dense to read once 8 at 24x; things-I-don't-buy 10 at 12x; name-the-exact-group 10 at 11x; empty-list-fills-in-live 8 at 13x. Aubrium (900+ investing reels): aspirational hooks reach 31x on just 22 reels — the "I want my daughter to be rich, so I set a rule" shape — relatable 20x, warnings 18x, bold claims only 11x, and skits travel 40x.
+- Audio/visual: the shift is a hollowing-out of the middle (Lightreel, week to 05/12) — ultra-short one-visual loops and long 60-90 s narrative reels both win, generic montages lose. Proof beats polish: a printed statement/plan held to camera. December overlay trends are "idk ..." and the Christmas-list wishlist; emotional piano still fading, do not add it back.
+- Pre-Market: GIFT Nifty ~26,027 (flat, +33 vs Nifty futures); Nifty closed 25,921.20 (+222.30, +0.87%) and Sensex 84,478.13 (+681.19, +0.81%) on 07/12 at the day's high, above the 25,800 wall; support now 25,800-25,750 then 25,500-25,450, resistance 25,950-26,080 then 26,150. Today is the Nifty weekly expiry (25,900 and 26,000 will whip); Brent below $90 overnight; Nasdaq -1.5% again; FIIs net sellers ~Rs 2,500 cr over two sessions after 16 straight buying sessions. Fed decision 12:30 AM IST 10 Dec — wires disagree on hike vs cut, so quote only the priced odds, never a direction we cannot source.
+- Finance Term (unused, best fit today): the listing-day pre-open call auction. Orders 9:45-10:00 AM, no continuous trading, and the call-auction price IS the listing price; SME issues are capped +90% / -20% of issue price, mainboard has no cap. Two list today: Matangi Rubber (mainboard, Rs 172, 218.26x) and A J Packaging (SME, Rs 180, 28.56x). Hook: "the first price you see is not the market, it is an auction."
+- Money Story: 2026's IPO maths vs IPO noise — 317 listed so far (120 mainboard, 197 SME), average listing gain +12.51% but median only +2.82% (mainboard +6.63%, SME +0.86%), and 140 of 313 (44.7%) trade below issue today. Live hooks: two listings today and Encube (81.84x, Rs 2,830 cr) on 10/12.
+- Wrap: expiry close above 26,000, or a third failed push? Also the first expiry settled on the new CAS 3:00-3:30 VWAP — did the distortion move or just shift? Geopolitics (evening): Brent under $90 is now a demand story, not a war story; run the rupee pass-through. FII/DII: two sessions of selling after 16 of buying — is the November bid done?
+- Follow-up queue (only after the 48h window clears): FII December stall, OPEC+'s no-2027-quota story and Encube all-OFS all clear 08/12 — Encube is strongest, use it 09/12 before it lists on 10/12. Still locked from 05/12: payrolls/LFPR, RBI 50 bps, IDFC First preferential issue, gold U-turn.
+
 ## Monday 07/12/2026
 - Format (measured 06/12, 741 posts / 323 accounts): countdown 11 accounts at 18x, five-second dense clip 8 at 24x, things-I-don't-buy 10 at 12x, name-the-exact-group 10 at 11x, empty-list-fills-in-live 8 at 13x. Newest untried move, and it fits today exactly: "hook tied to a dated event" — 6 accounts at 27x. Open with the date, not the concept ("from 3:30 PM today, your stock closes twice").
 - Audio/visual: no editing style is surging this month, so stop hunting a new one. The one fading is emotional/sad music (share 0.74x of a month ago, reach 1.52x vs 1.87x typical) — drop the slow piano bed unless the story needs it. Trending sound still reaches furthest (4.31x) with fewer creators using it; text overlay 3.02x, fast cuts 2.20x. Kinetic word-by-word captions are the default look: 3-5 words a line, one accent colour, clear of the bottom bar and right buttons. Comment prompts gained the most share (1.24x) — put our engagement question on screen, not only in the caption.
@@ -45,6 +54,3 @@ Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents
 
 ## Wednesday 25/11/2026
 - Gap-up held on short covering; USTR Section 301 proposed tariffs up to 25% on India.
-
-## Tuesday 24/11/2026
-- No tape: NSE/BSE shut for Guru Nanak Jayanti; record FPI month over Rs 1.3 lakh crore.
