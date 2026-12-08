@@ -342,6 +342,49 @@ def wrap(text, font, maxw):
     if cur: lines.append(cur)
     return lines
 
+
+def wrap_balanced(text, font, maxw):
+    """wrap() for the two-line captions, with the orphan removed (v2.10).
+
+    08/12/2026: `wrap()` is greedy, so the beat card's label and the send
+    card's `to` line broke wherever the last word landed and left a short
+    tail - the sample that prompted this shipped "points on 07/12/2026, the
+    second straight up / day", one 60 px word alone on line 2. A one-word
+    second line reads slower (the eye re-enters the line for a single word)
+    and looks unset on the two frames the viewer sits on for 4 s and 3.5 s.
+    Short-form typography practice is to balance a two-line caption so both
+    lines carry similar weight. The rule here is deliberately conservative:
+
+      * a greedy wrap that is ALREADY one line, or that needs three or more
+        lines, is returned untouched - the line COUNT can never change, so
+        no block can move and no point can start being cut differently;
+      * only when the tail is narrower than 55 % of the widest line do we
+        re-break at the word boundary that minimises the width difference;
+      * every candidate break must still fit `maxw` on both lines, and if no
+        balanced break fits, the greedy result is kept.
+
+    Same font, same size, same start y, same line count - only the break point
+    moves, so the layout cannot shift.
+    """
+    lines = wrap(text, font, maxw)
+    if len(lines) != 2:
+        return lines
+    widest = max(font.getbbox(l)[2] for l in lines) or 1
+    if font.getbbox(lines[1])[2] >= 0.55 * widest:
+        return lines
+    words = text.split()
+    best = None
+    for k in range(1, len(words)):
+        a, b = " ".join(words[:k]), " ".join(words[k:])
+        wa, wb = font.getbbox(a)[2], font.getbbox(b)[2]
+        if wa > maxw or wb > maxw:
+            continue
+        score = abs(wa - wb)
+        if best is None or score < best[0]:
+            best = (score, [a, b])
+    return best[1] if best else lines
+
+
 def glass(img, box, r=26, fill_a=20, border_a=46, shadow=True):
     x0, y0, x1, y1 = box
     if shadow:
@@ -667,7 +710,7 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
     # ---- subheadline
     sf = F("Medium", 30)
     sy = y + 26
-    for line in wrap(spec["subheadline"], sf, CW)[:2]:
+    for line in wrap_balanced(spec["subheadline"], sf, CW)[:2]:
         d.text((M, sy), line, font=sf, fill=(184, 192, 206, 255)); sy += 42
 
     # ---- three glass point cards
@@ -1041,7 +1084,7 @@ def beat_card(spec, out, show_header=True):
     img.alpha_composite(lay); d = ImageDraw.Draw(img)
     lf = F("Medium", 36)
     yy = 840
-    for line in wrap(b.get("label", ""), lf, W - 220)[:2]:
+    for line in wrap_balanced(b.get("label", ""), lf, W - 220)[:2]:
         d.text((W / 2, yy), line, font=lf, fill=(196, 204, 216, 255), anchor="ma"); yy += 50
     footer(img, d)
     img.convert("RGB").save(out, quality=95)
@@ -1062,7 +1105,7 @@ def send_card(spec, out, show_header=True):
     img.alpha_composite(lay); d = ImageDraw.Draw(img)
     tf = F("Medium", 40)
     yy = 680
-    for line in wrap(s.get("to", ""), tf, W - 260)[:2]:
+    for line in wrap_balanced(s.get("to", ""), tf, W - 260)[:2]:
         d.text((W / 2, yy), line, font=tf, fill=(196, 204, 216, 255), anchor="ma"); yy += 54
     cf = F("Bold", 32)
     a, b2 = s.get("chip_a", "SEND"), s.get("chip_b", "SAVE FOR LATER")

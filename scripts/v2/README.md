@@ -79,6 +79,17 @@ draw an EMPTY circle.
    hook 2.5 s + slide 50 s + beat 4 s + send 3.5 s). The Instagram 9:16 reel
    runs the SAME 60 s film - same beats, same animated header - never a shorter
    cut. Event alerts stay at 20-25 s.
+9. **Two-line captions never leave an orphan** (08/12/2026). The beat card's
+   `label`, the send card's `to` line and the slide's `subheadline` are wrapped
+   by `wrap_balanced()`, not the greedy `wrap()`: when a caption needs exactly
+   two lines and the second one comes out narrower than 55 % of the first, it
+   re-breaks at the word boundary that makes the two lines closest in width.
+   The sample that prompted it shipped "points on 07/12/2026, the second
+   straight up / day" - one word alone on line 2, on the frame the viewer sits
+   on for 4 s. Line COUNT never changes (a one-line or a three-line caption is
+   returned untouched), both lines must still fit the same width, and the font,
+   size and start y are unchanged, so no block can move. Write the caption
+   normally; the break is automatic.
 
 ## Charts
 
