@@ -2,11 +2,6 @@
   {
     "date": "27/11/2026",
     "series": "finance101",
-    "topic": "FINANCE TERM: put-call ratio (PCR) - why 1.03 is not automatically bullish. Nifty 26/11/2026 close 25,884.50; 1 Dec expiry total put OI 15.80 crore vs call OI 15.33 crore = PCR 1.03 (NSE F&O bhavcopy); heaviest put OI at 25,000 (87.7 lakh, 884 points below spot), heaviest call OI at 26,000 (1.09 crore, 115 points above); fresh OI +4.20 crore puts vs +2.65 crore calls, biggest put additions at 25,200 (+41.3 lakh) and call additions at 26,600 (+26.9 lakh). Note: a narrower near-strike PCR calc printed 0.73 on some screens, so the post used the bhavcopy 1.03 and framed the lesson on strike placement, not the headline decimal. Tone neutral, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531898547382837248, IG reel https://www.instagram.com/reel/DgOjkT9BhDz/ + story https://www.instagram.com/stories/_assetrama/4039322660546007732"
-  },
-  {
-    "date": "27/11/2026",
-    "series": "finance101",
     "topic": "PRE-MARKET: no fresh US cue - Wall Street shut Thursday for Thanksgiving (last close 25/11: Dow 50,182.95 +164.25, S&P 500 7,182.78 -0.25%, Nasdaq 23,585.80 -0.62%) and today is a half-session ending 11:30 PM IST; Asia leads on 27/11 (Nikkei +0.9%, Hang Seng +0.6%, KOSPI +2.2%) but GIFT Nifty 25,958 points to a soft open near 25,846 vs Thursday's Nifty 25,884.50 (+65.25) and Sensex 84,328.59 (+390.31); Nifty support 25,733, resistance 25,975, and a Friday close above 25,800 makes a fifth straight weekly gain; FIIs bought Rs 5,843 crore for an 18th straight session"
   },
   {
@@ -248,5 +243,10 @@
     "date": "08/12/2026",
     "series": "finance101",
     "topic": "PRE-MARKET: overnight global cues into 08/12/2026 - US closed lower Monday (Dow 50,420.61 -0.67%, S&P 500 7,222.54 -1.02%, Nasdaq 23,826.04 -1.49%), a second straight tech selloff led by Nvidia -5.7% and Tesla -10.4% after the Tesla-SpaceX merger talks ended; Asia split (Nikkei 59,266 -0.60%, Hang Seng 22,467 +0.52% on China Politburo policy hopes); GIFT Nifty ~26,030 (+~30 vs Nifty futures) pointing to a small gap-up above 26,000. Nifty closed 07/12 at 25,921.20 (+222.30, +0.87%) and Sensex 84,478.13 (+681.19, +0.81%); levels - support 25,800-25,750 then 25,500, resistance 26,000 (highest call OI on the 08/12 weekly expiry) then 26,077 swing high; Fed decision 12:30 AM IST 10 Dec kept sentiment cautious. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, no chart (points at full two-line length). LinkedIn urn:li:ugcPost:7535901992301359104; Instagram story 18156907108528733 https://www.instagram.com/stories/_assetrama/18156907108528733 (story only, no reel per cadence). HQ film videos/081226-finance101-li.mp4, story videos/081226-finance101-story.mp4."
+  },
+  {
+    "date": "08/12/2026",
+    "series": "moneystory",
+    "topic": "MONEY STORY: crude's fourth straight fall is India's tailwind - Brent $89.4 (-0.5%, lowest since 24/11/2026, WTI ~$81.2) at 10:22 AM IST on 08/12/2026 even as tanker attacks continue in the Strait of Hormuz, because Gulf exports are recovering faster than demand (IEA November OMR: 4Q26 supply 105 mb/d vs demand, a 1.7 mb/d surplus); India imports over 88% of its crude (ET 08/12), so a lower bill eases the current account and dollar demand - and the Nifty crossed back above 26,000 (26,099.55 +0.69%, Sensex 85,101.93 +0.74% at 11:32 AM), realty +1.86% and auto +1.75% leading; caveat carried in the post: Brent is still ~45% above a year ago. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel - the 20 s clip20 sting cannot fill a 62 s bed, so music_lib skipped to the next manifest track). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7535958815578419200, IG STORY ONLY (money-story slot, no reel) https://www.instagram.com/stories/_assetrama/4047442979358405215 . HQ film videos/081226-moneystory-li.mp4, story videos/081226-moneystory-story.mp4."
   }
 ]
