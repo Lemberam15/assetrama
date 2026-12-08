@@ -1,16 +1,6 @@
 [
   {
     "date": "27/11/2026",
-    "series": "finance101",
-    "topic": "PRE-MARKET: no fresh US cue - Wall Street shut Thursday for Thanksgiving (last close 25/11: Dow 50,182.95 +164.25, S&P 500 7,182.78 -0.25%, Nasdaq 23,585.80 -0.62%) and today is a half-session ending 11:30 PM IST; Asia leads on 27/11 (Nikkei +0.9%, Hang Seng +0.6%, KOSPI +2.2%) but GIFT Nifty 25,958 points to a soft open near 25,846 vs Thursday's Nifty 25,884.50 (+65.25) and Sensex 84,328.59 (+390.31); Nifty support 25,733, resistance 25,975, and a Friday close above 25,800 makes a fifth straight weekly gain; FIIs bought Rs 5,843 crore for an 18th straight session"
-  },
-  {
-    "date": "27/11/2026",
-    "series": "moneystory",
-    "topic": "MARKET FALL (12:30 money story): Sensex -736.86 pts (-0.87%) to 83,591.73 and Nifty -206.05 (-0.80%) to 25,678.45 at 11:31 AM IST on 27/11/2026 after two green days; IT led the slide, Nifty IT -1.72% and nearly Rs 54,000 crore wiped off IT market cap (TCS/HCL/Infosys), Brent +2.91% at $97.36 and rupee 92.87 vs 92.38; breadth stayed positive - 2,080 BSE advancers vs 1,276 decliners, midcaps and smallcaps up. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7531972199675666432, IG STORY ONLY (money-story slot) https://www.instagram.com/stories/_assetrama/4039469066753242820"
-  },
-  {
-    "date": "27/11/2026",
     "series": "geopolitics",
     "topic": "GEOPOLITICS: Beijing's national-team rescue - Shanghai Composite +3.73% to 3,606.49 on 27/11/2026, its biggest one-day gain since Oct 2024, after the State Council said Central Huijin will act as a quasi-stabilisation fund; copper on SHFE +5.51% and LME +3.76% to $12,318/t, first weekly gain in seven weeks; Nifty Metal +1.40% was the best big sector while Sensex fell 989.33 pts to 83,339.26 and the rupee slid 60 paise to 92.98"
   },
@@ -253,5 +243,10 @@
     "date": "08/12/2026",
     "series": "geopolitics",
     "topic": "GEOPOLITICS & MARKETS: gold at a three-week high the day before a Fed hike - MCX gold Rs 1,30,344/10g at 9:30 AM (+0.62%), silver Rs 1,60,999/kg (+1.89%, ~3x gold's move); the 25 bps hike to 4.00-4.25% on 09/12 is already 94.6% priced (CME FedWatch) so the hike is not the driver; China's PBoC bought gold for a 25th straight month (+19.9 tonnes in November, reserves 78.94 mn fine troy oz) = the structural floor; rupee closed 92.54 (+18 paise, strongest in a week) is the pass-through line between dollar gold and the MCX price. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, no chart, kinetic-free, beat card = Rs 1,30,344. LinkedIn urn:li:ugcPost:7536042194470662144; Instagram STORY ONLY (geopolitics slot, no reel) https://www.instagram.com/stories/_assetrama/17909515338353410 . HQ film videos/081226-geopolitics-li.mp4, story videos/081226-geopolitics-story.mp4."
+  },
+  {
+    "date": "08/12/2026",
+    "series": "finance101",
+    "topic": "MARKET WRAP: flat close on weekly expiry - Sensex -71.19 (-0.08%) at 84,406.94 (two-day run snapped), Nifty +14.15 (+0.05%) at 25,935.35 (third straight gain; intraday high 26,142.05 then faded, Bank Nifty -0.17% at 64,155.65); FIIs net sold Rs 10,230.39 crore cash but Rs 10,153 crore of it was GQG Partners selling 56 crore Adani Power shares (2.91% stake) in a block deal, DIIs net bought Rs 14,879.40 crore, institutions net +Rs 4,649 crore; caution ahead of Fed 9/12. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7536082696322637824, IG reel https://www.instagram.com/reel/DgsTBD-C5tU/, IG story 18396425848227343"
   }
 ]
