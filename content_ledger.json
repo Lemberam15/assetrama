@@ -1,11 +1,6 @@
 [
  {
   "date": "26/11/2026",
-  "series": "finance101",
-  "topic": "MARKET WRAP: Sensex 84,328.59 (+390.31, +0.46%) and Nifty 25,884.50 (+65.25, +0.25%) on 26/11/2026, second straight green day near 10-month highs, IT led and Bank Nifty slipped 0.26% with late selling off the 25,974.95 high; FII net +Rs 5,843.33 crore and DII net +Rs 5,630.72 crore provisional NSE cash (about Rs 11,474 crore together). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, mood uplifting (clip20-driving-ambition). LinkedIn urn:li:ugcPost:7531731609755185154, IG reel https://www.instagram.com/reel/DgNXaxsuzh3/ + story https://www.instagram.com/stories/_assetrama/4038987719794935203"
- },
- {
-  "date": "26/11/2026",
   "series": "event",
   "topic": "MARKET ALERT (10:30 PM monitor): war premium back in oil - Houthis hit Saudi's Ras Tanura (largest refinery/export hub) on 25/11 and Aramco's Jazan refinery (400,000 bpd) on 26/11 per the Saudi-led coalition; Iran's IRGC says sea mines hit two tankers north of Oman's Khasba, one a supertanker with 2 mn barrels left burning, UKMTO reported an explosion near a tanker 50 nm west of Dubai; Brent settled +3.5% at $94.61 on 25/11 and traded +1.6% at $96.14 on 26/11 (no WTI settlement, US Thanksgiving); India imports most of its crude and the rupee closed 92.44"
  },
@@ -248,5 +243,10 @@
   "date": "07/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex +681.19 pts (+0.81%) to 84,478.13 and Nifty +222.30 pts (+0.87%) to 25,921.20 on 07/12/2026 - Nifty closed at the day's high after a late surge, second straight up session, led by Nifty IT with all 10 constituents up 3-6% (Tech Mahindra +5.48%, HCL Tech +4.97%, TCS +4.48%, Infosys +4.33%), Nifty Bank +147 pts at 64,266 after recovering 560 pts from the low. FIIs net bought Rs 683.64 cr (gross buy 12,305.21 / sell 11,621.57) and DIIs net bought Rs 3,344.60 cr (16,205.41 / 12,860.81) in the cash market - NSE provisional, 07/12 - combined +Rs 4,028 cr, FIIs back to buying after selling Rs 456.31 cr on 04/12; December so far FII +Rs 1,023.71 cr, DII +Rs 6,254.49 cr. Note: several aggregator sites still carried the stale 04/12 flows (-456.31 / 743.19) at 20:00 IST - verified against CNBC-TV18 and CNBC Awaaz. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, chart = FII/DII bars from zero. LinkedIn urn:li:ugcPost:7535718518986596353, IG reel https://www.instagram.com/reel/DgpsuI-BHAK/, IG story 4046962927549720522"
+ },
+ {
+  "date": "08/12/2026",
+  "series": "finance101",
+  "topic": "FINANCE TERM: the listing-day call auction (special pre-open session) - order entry 9:00-9:45 AM, limit orders only, with a system-driven random close between the 35th and 45th minute; matching 9:45-9:55 and buffer 9:55-10:00, continuous trading from 10:00 (NSE/SEBI). The single equilibrium price where the maximum volume is executable becomes the opening price; no price band in the session, only dummy operating ranges -50% to +100% of issue price for mainboard IPOs and a fixed -90% to +90% for SME IPOs that never flexes. Live hook: two listings on 08/12/2026 - Matangi Rubber (mainboard, Rs 172, Rs 125.16 crore, 218.26x) and A J Packaging (NSE Emerge, Rs 180, Rs 54 crore, 28.56x). Tone neutral, mood event (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7535883043589398528, IG reel https://www.instagram.com/reel/Dgq3RNfBtwb/ + story https://www.instagram.com/stories/_assetrama/4047290566622021623"
  }
 ]
