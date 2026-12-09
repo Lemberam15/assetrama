@@ -30,6 +30,18 @@ python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed.wav \
 2. **Headline <= ~55 characters, one accent phrase.** The renderer auto-fits two
    lines and breaks at the accent phrase, so a long headline shrinks - keep it
    short instead of letting it shrink.
+   **No stub line (09/12/2026):** the accent split is kept only when the shorter
+   of the two lines is at least 55 % of the longer one. Otherwise the headline
+   re-breaks at the SAME font size at the word boundary that makes the two lines
+   closest in width - the accent split alone used to put one short word on a
+   line of its own ("A / flat close, but the money moved" when the accent is
+   word 2, or a one-word tail when the accent closes the sentence), and the
+   headline is the largest type on the card. The marker swipe now follows the
+   accent run's real x, so an accent phrase that ends up mid-line is underlined
+   where it actually sits. A headline whose accent split was already balanced
+   renders byte-identical, and no size or line count can change, so nothing
+   below the headline moves. Write the headline normally; the break is
+   automatic.
 3. **Three points, <= ~95 characters each.** That is two lines at 29 px. Longer
    text either wraps to a third line or forces a smaller font. Numbers, dates and
    rupee figures are coloured automatically - never hand-colour them. Only the
