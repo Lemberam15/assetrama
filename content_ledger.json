@@ -1,11 +1,6 @@
 [
  {
   "date": "28/11/2026",
-  "series": "moneystory",
-  "topic": "MONEY STORY: foreign buying slowed 32.5% per session in the week 23-27 Nov - FII net +Rs 17,629.73 crore vs +Rs 32,647 crore the week before (Rs 4,407 crore a day vs Rs 6,529); November FII total Rs 1,29,579 crore vs DII net sales Rs 55,454 crore; that week Nifty -0.75% to 25,607.20 and Bank Nifty -2.47% to 63,040.90, its first weekly fall in five after a record 65,193 on 23/11. Sources: IANS 28/11 10:34 IST, CNBC-TV18 27/11, NSE provisional cash data. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7532335110445015040, IG story https://www.instagram.com/stories/_assetrama/4040195678101241953 (story only, no reel)"
- },
- {
-  "date": "28/11/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: the rupee's ~5% comeback is an RBI choice, not a market accident - closed 92.98 on 27/11/2026 (down 60 paise on the day) but up 2.9% in November, the best-performing major Asian currency; the fuel is a record $16 bn of FPI inflows into Indian stocks in November; the RBI sold only about $2.56 bn to defend the rupee in the month to 13/11 vs $22.14 bn in all of October, and Reuters reports it is in no hurry to rebuild reserves (ANZ sees resistance at 90-91). Money read: cheaper crude bill and rupee gold, weaker IT/pharma dollar earnings. Sources: PTI/The Hindu 27/11, Reuters via HinduBusinessLine 27/11, Moneycontrol 27/11, ET/IDFC First 25/11. Tone bullish, mood uplifting (clip20-driving-ambition). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7532418578780745729, IG story https://www.instagram.com/stories/_assetrama/17936309820422344 (story only, no reel)"
  },
@@ -248,5 +243,10 @@
   "date": "09/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS & MARKETS: silver's shortage story is ending - silver is 68% below its $121.64 record of January 2026 (low ~$38 on 25/11, now ~$45.35); MCX silver near Rs 1,58,600/kg; the 2026 deficit was cut three times (67 Moz Feb -> 46.3 Apr -> 35 Nov, Silver Institute 12/11/2026, sixth straight) and Metals Focus (Piggott, Oct) now forecasts a theoretical 37.3 Moz SURPLUS for 2027 on solar thrifting (BNCF/BloombergNEF cut 2026 installs to 584 GW, -10.8%); gold-silver ratio 83.3 on 08/12 vs 2026 high 88.3 on 25/11; 2027 price calls spread $62 (World Bank) to $84.40 (Metals Focus). Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = balance 67/46/35/-37. Instagram story only. LinkedIn urn:li:ugcPost:7536403563745341441, IG story 18038817119671397"
+ },
+ {
+  "date": "09/12/2026",
+  "series": "finance101",
+  "topic": "MARKET WRAP: Sensex 84,512.45 (+105.51 pts, +0.13%) and Nifty 25,963.35 (+28.00 pts, +0.11%) on 09/12/2026 - Nifty's fourth straight gain - after both gave back most of a gap-up open (Sensex intraday high 84,925.69, +518.75 pts) ahead of the US Fed decision at 12:30 AM IST 10/12. FIIs net BOUGHT Rs 3,412.23 crore in cash (buy 21,051.96 / sell 17,639.73) while DIIs net SOLD Rs 654.44 crore (buy 14,969.54 / sell 15,623.98) - the fourth up day was carried by foreign money. IT and PSU banks led; realty, consumer durables and FMCG fell. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, v2 FII/DII chart (baseline 0). LinkedIn urn:li:ugcPost:7536443701301043200, IG reel https://www.instagram.com/reel/Dgu2hHzopiX/ + story https://www.instagram.com/stories/_assetrama/4048413202642650460"
  }
 ]
