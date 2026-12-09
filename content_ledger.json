@@ -1,11 +1,6 @@
 [
  {
   "date": "28/11/2026",
-  "series": "finance101",
-  "topic": "FINANCE 101: backwardation vs contango - why the nearest oil barrel costs most. ICE Brent Jan 2027 settled $96.57/bbl on 27/11/2026, Feb $91.67 and Mar $88.63, a downward-sloping curve; front month dearer than later months = backwardation (tight prompt supply, OPEC+ 29/11, strong diesel cracks), the mirror is contango; India imported a record 88.7% of its crude in FY26 and its Apr-Oct crude bill is up 53.5% to $111 billion on volumes up just 2.7%, so India pays at the front of the curve. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7532259492504285184, IG reel https://www.instagram.com/reel/DgRHikthEdg/ + story https://www.instagram.com/stories/_assetrama/4040043796859062680"
- },
- {
-  "date": "28/11/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: foreign buying slowed 32.5% per session in the week 23-27 Nov - FII net +Rs 17,629.73 crore vs +Rs 32,647 crore the week before (Rs 4,407 crore a day vs Rs 6,529); November FII total Rs 1,29,579 crore vs DII net sales Rs 55,454 crore; that week Nifty -0.75% to 25,607.20 and Bank Nifty -2.47% to 63,040.90, its first weekly fall in five after a record 65,193 on 23/11. Sources: IANS 28/11 10:34 IST, CNBC-TV18 27/11, NSE provisional cash data. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7532335110445015040, IG story https://www.instagram.com/stories/_assetrama/4040195678101241953 (story only, no reel)"
  },
@@ -248,5 +243,10 @@
   "date": "09/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: the buyer that carried 2026 turned seller - DIIs sold a record one-day Rs 10,445 crore on 5/11/2026 and Rs 57,760 crore net across November, their first net selling month in 39 months (ET/Upstox/Spark/IDBI), while FIIs bought a record Rs 1,35,884 crore cash-market (Rs 1.56 lakh crore NSDL) after pulling out Rs 2.95 lakh crore in Jan-Oct when DIIs bought Rs 7.02 lakh crore every month; SIPs paid in Rs 32,160 crore in October from 999.87 lakh accounts (AMFI); FPI ownership of NSE-listed cos 14.7% in September, lowest in 21 years, MFs a record 11.6% (Moneycontrol 09/12 09:54 IST). Live: Nifty flat near 25,927 at 11:20 AM IST, Fed decision 12:30 AM IST 10/12. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7536323323484401664, IG story only (no reel per cadence) media 18460351339122173 https://www.instagram.com/stories/_assetrama/4048171275276683783 . HQ film videos/091226-moneystory-li.mp4, story videos/091226-moneystory-story.mp4."
+ },
+ {
+  "date": "09/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS & MARKETS: silver's shortage story is ending - silver is 68% below its $121.64 record of January 2026 (low ~$38 on 25/11, now ~$45.35); MCX silver near Rs 1,58,600/kg; the 2026 deficit was cut three times (67 Moz Feb -> 46.3 Apr -> 35 Nov, Silver Institute 12/11/2026, sixth straight) and Metals Focus (Piggott, Oct) now forecasts a theoretical 37.3 Moz SURPLUS for 2027 on solar thrifting (BNCF/BloombergNEF cut 2026 installs to 584 GW, -10.8%); gold-silver ratio 83.3 on 08/12 vs 2026 high 88.3 on 25/11; 2027 price calls spread $62 (World Bank) to $84.40 (Metals Focus). Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = balance 67/46/35/-37. Instagram story only. LinkedIn urn:li:ugcPost:7536403563745341441, IG story 18038817119671397"
  }
 ]
