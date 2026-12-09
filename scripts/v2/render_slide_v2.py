@@ -677,9 +677,10 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
     head, hi = spec["headline"], spec.get("highlight", "")
     words = head.split()
     hiwords = hi.split() if hi else []
+    hset = [h.strip(".,:;?!") for h in hiwords]
     l1, l2, size = fit_lines(words, CW, "Bold", 68)
     if hiwords:
-        k = next((i for i, w in enumerate(words) if w.strip(".,:;?!") == hiwords[0].strip(".,:;?!")), None)
+        k = next((i for i, w in enumerate(words) if w.strip(".,:;?!") == hset[0]), None)
         if k:
             c1, c2 = " ".join(words[:k]), " ".join(words[k:])
             for s in range(68, 47, -2):
@@ -687,24 +688,69 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
                 if f.getbbox(c1)[2] <= CW and f.getbbox(c2)[2] <= CW:
                     l1, l2, size = c1, c2, s
                     break
+            # v2.11 (09/12/2026): the accent split can leave a STUB. Splitting
+            # the headline AT the accent word is what puts the accent phrase at
+            # the start of line 2 (so the marker swipe has something to sit
+            # under), but when the accent is word 2 that split puts one short
+            # word alone on line 1 - "A / flat close, but the money moved" -
+            # and when the accent is the closing phrase it leaves a one-word
+            # tail on line 2. The headline is the largest type on the card, so
+            # a stub there is the most expensive orphan in the template (the
+            # same rule wrap_balanced applies to the 4 s and 3.5 s captions,
+            # 08/12/2026, now applied to the biggest type). When the shorter
+            # line is under 55 % of the longer one the headline re-breaks
+            # through fit_lines, which already scores every break for balance.
+            # A headline whose accent split was already balanced keeps its
+            # exact break, size and pixel output, so nothing can move on its
+            # own. The swipe below follows the accent run wherever it lands,
+            # so the re-break cannot orphan the marker either.
+            f = F("Bold", size)
+            _w1, _w2 = f.getbbox(l1)[2], (f.getbbox(l2)[2] if l2 else 0)
+            if _w2 and min(_w1, _w2) < 0.55 * max(_w1, _w2):
+                _best = None
+                for _k in range(1, len(words)):
+                    _a, _b = " ".join(words[:_k]), " ".join(words[_k:])
+                    _wa, _wb = f.getbbox(_a)[2], f.getbbox(_b)[2]
+                    if _wa > CW or _wb > CW:
+                        continue
+                    _sc = abs(_wa - _wb)
+                    if _best is None or _sc < _best[0]:
+                        _best = (_sc, _a, _b)
+                if _best and _best[2]:
+                    print("note: headline rebalanced off the accent stub (%r / %r -> %r / %r)"
+                          % (l1, l2, _best[1], _best[2]), file=sys.stderr)
+                    l1, l2 = _best[1], _best[2]
     hf = F("Bold", size)
     y = 178
+
+    def _swipe(run):
+        # marker swipe under the accent run, at the run's own x (v2.11): it
+        # used to start at the left margin and take the summed width of the
+        # accent words, so it only lined up when the accent began its line.
+        nonlocal d
+        x0, x1 = run
+        if x1 - 8 <= x0:
+            return
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(lay).rounded_rectangle([x0, y + size + 8, x1 - 8, y + size + 20], 6,
+                                              fill=acc + (230,))
+        img.alpha_composite(lay); d = ImageDraw.Draw(img)
+
     for line in (l1, l2):
         if not line:
             continue
-        x = M
+        x, run = M, None
         for w in line.split():
-            col = acc if w.strip(".,:;?!") in [h.strip(".,:;?!") for h in hiwords] else (255, 255, 255)
-            d.text((x, y), w, font=hf, fill=col + (255,))
-            x += hf.getbbox(w + " ")[2]
-        if line == l2:  # marker swipe under the accent line
-            uw = sum(hf.getbbox(w + " ")[2] for w in line.split()
-                     if w.strip(".,:;?!") in [h.strip(".,:;?!") for h in hiwords])
-            if uw:
-                lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-                ImageDraw.Draw(lay).rounded_rectangle([M, y + size + 8, M + uw - 8, y + size + 20], 6,
-                                                      fill=acc + (230,))
-                img.alpha_composite(lay); d = ImageDraw.Draw(img)
+            is_hi = w.strip(".,:;?!") in hset
+            adv = hf.getbbox(w + " ")[2]
+            d.text((x, y), w, font=hf, fill=(acc if is_hi else (255, 255, 255)) + (255,))
+            if is_hi:
+                run = [x, x + adv] if run is None else [run[0], x + adv]
+            elif run is not None:
+                _swipe(run); run = None
+            x += adv
+        if run is not None:
+            _swipe(run)
         y += int(size * 1.16)
 
     # ---- subheadline
