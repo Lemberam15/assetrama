@@ -1,10 +1,5 @@
 [
  {
-  "date": "27/11/2026",
-  "series": "finance101",
-  "topic": "MARKET WRAP: Sensex -989.33 pts (-1.17%) to 83,339.26 and Nifty -277.30 (-1.07%) to 25,607.20 on 27/11/2026, snapping a four-week rally (week: Sensex -0.69%, Nifty -0.75%); FII net +Rs 1,634.33 crore, a 19th straight buying session, DII net -Rs 556.42 crore provisional NSE cash; IT and banks led the fall on crude near $97 and a weak rupee. Tone caution, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7532094184439209984, IG reel https://www.instagram.com/reel/DgP918TCKzb/ + story https://www.instagram.com/stories/_assetrama/4039719671061500659"
- },
- {
   "date": "28/11/2026",
   "series": "event",
   "topic": "MARKET ALERT (2:30 AM monitor): Wall Street's best week since October 2022 and S&P 500's best week since April 2025 - Dow +591.99 pts (+1.18%) to 50,774.94, S&P 500 +1.60% to 7,297.49 and Nasdaq +2.31% to 24,129.50 in the 27/11/2026 half session; for the week S&P +5.6%, Nasdaq +6.68%, Dow +5.46%, AI and chip stocks leading the bounce; yet November is still heading for its worst since 2008 and traders almost fully price a December Fed HIKE after Oct core PCE 3.3% and Q3 GDP 4.3%. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7532189480913465344, IG reel https://www.instagram.com/reel/DgQno4dB-qs/ + story https://www.instagram.com/stories/_assetrama/4039903487084459166"
@@ -248,5 +243,10 @@
   "date": "09/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: grey market premium (GMP) - an unofficial dealer quote for shares before listing, not recognised by SEBI (advisory 23/11/2026). Matangi Rubber's final GMP was +7.56% (Rs 13 over Rs 172) yet it listed flat at Rs 172 on 08/12/2026 (closed Rs 180.60, +5%) despite 218.26x subscription; A J Packaging's GMP was +7.8% and it listed +11.1% at Rs 200 (SME, 28.71x), closing Rs 210 (+16.67%). Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7536247228315623424, IG reel https://www.instagram.com/reel/DgtdEa8TfSK/, IG story 4048019771172934951"
+ },
+ {
+  "date": "09/12/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET OVERNIGHT CUES: Wall Street green, Asia red - Dow +318.19 (+0.63%) to 50,738.80 (3-day losing streak ended), Nasdaq +0.84% to 24,026.11, S&P 500 +0.48% to 7,257.08 (still 7.19% below its 06/10 record 7,818.93), software led, Nvidia -0.8% for a 5th straight loss. Asia did NOT follow: Nikkei -0.9% (~59,473 at Tokyo lunch), Hang Seng -1% (22,299 at 10:04 HKT), Kospi -1%, MSCI Asia-Pac ex-Japan -0.7%, Nasdaq 100 futures -0.5%, because Nvidia's quarterly filing is still delayed + a DOJ indictment over AI chip diversion to China. GIFT Nifty 26,072.50 at 8:04 AM IST (down 32 pts from Nifty futures' previous close) = muted, not gap-up; Nifty closed 25,935.35 (+14.15, +0.05%, 3rd straight gain, intraday high 26,142.05 / low 25,874), Sensex 84,406.94 (-71.19, -0.08%); levels: Nifty resistance 26,000-26,200 with 26,100-26,150 the wall (4 failed pushes), support 25,750-25,800 then 25,450-25,500; Sensex breakout above 84,700 -> 85,200, below 84,300 -> 84,000-83,800. FOMC 25 bps hike decision at 12:30 AM IST 10/12 is the day's event risk (not the post's topic - event slot owns the outcome). Tone caution, mood calm (mixkit-deep-urban; varied off the two preceding tense posts). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, beat card = GIFT Nifty 26,072, icons up/down/chart. LinkedIn urn:li:ugcPost:7536264795646410752, IG STORY ONLY (pre-market slot, no reel) https://www.instagram.com/stories/_assetrama/17921580000537191 . HQ film videos/091226-premarket-li.mp4, story videos/091226-premarket-story.mp4."
  }
 ]
