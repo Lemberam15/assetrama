@@ -1,10 +1,5 @@
 [
   {
-    "date": "10/12/2026",
-    "series": "finance101",
-    "topic": "FINANCE TERM: forward premium (dollar-rupee forward premium) - the gap between spot and a future date's dollar rate, quoted in % a year; it prices the interest-rate differential and the cost of hedging. On 09/12/2026 the rupee closed flat at 92.53/USD (prev 92.5350) while the 1-year forward implied yield fell 7 bps to 4.59% (Reuters via ET/CNBC-TV18/Business Recorder) - the spot number looked calm because the adjustment happened in the forward curve. Driver: RBI at 6.00% after the 04/12 50 bps hike vs Fed at 4.00-4.25% after the 09/12 25 bps unanimous (12-0) hike, with the median 2027 dot at 4.6% = two more quarter-point hikes pencilled (9 of 18 see two, 8 see three, 1 sees cuts; FOMC SEP + Reuters/CNBC/Schwab). Lower premium = cheaper hedging for importers, less carry for rupee longs. Tone caution, mood finance101 (atlasaudio-motivation-corporate; varied off 09/12's calm). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. LinkedIn urn:li:ugcPost:7536609790093864961, IG reel https://www.instagram.com/reel/DgwCCL2wpXB/ + story https://www.instagram.com/stories/_assetrama/4048745790627794957 . HQ film videos/101226-finance101-li.mp4."
-  },
-  {
     "date": "29/11/2026",
     "series": "finance101",
     "topic": "FINANCE TERM: repo-linked lending rate (RLLR) - the benchmark that decides when your EMI moves. RLLR = RBI repo rate + bank spread; new floating-rate home/auto loans since 1/10/2019 must use an external benchmark and the rate resets at least once in 3 months, so an RBI move lands on the EMI at the reset date, not the announcement day. Repo 5.50% after the 7/10/2026 +25bp hike (unanimous, calibrated tightening; MPC next 2-4 Dec 2026). A 25 bps step on a Rs 50 lakh, 20-year loan: EMI Rs 43,391 at 8.50% -> Rs 44,186 at 8.75%, about Rs 795 more a month. At reset RBI rules require the lender to offer a higher EMI or a longer tenure. Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, mood tense (the-mountain-simulation-worlds). LinkedIn urn:li:ugcPost:7532622132850286592, IG reel https://www.instagram.com/reel/DgTsZfdB5Yq/ + story https://www.instagram.com/stories/_assetrama/4040768835447362984"
@@ -248,5 +243,10 @@
     "date": "09/12/2026",
     "series": "finance101",
     "topic": "MARKET WRAP: Sensex 84,512.45 (+105.51 pts, +0.13%) and Nifty 25,963.35 (+28.00 pts, +0.11%) on 09/12/2026 - Nifty's fourth straight gain - after both gave back most of a gap-up open (Sensex intraday high 84,925.69, +518.75 pts) ahead of the US Fed decision at 12:30 AM IST 10/12. FIIs net BOUGHT Rs 3,412.23 crore in cash (buy 21,051.96 / sell 17,639.73) while DIIs net SOLD Rs 654.44 crore (buy 14,969.54 / sell 15,623.98) - the fourth up day was carried by foreign money. IT and PSU banks led; realty, consumer durables and FMCG fell. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, v2 FII/DII chart (baseline 0). LinkedIn urn:li:ugcPost:7536443701301043200, IG reel https://www.instagram.com/reel/Dgu2hHzopiX/ + story https://www.instagram.com/stories/_assetrama/4048413202642650460"
+  },
+  {
+    "date": "10/12/2026",
+    "series": "finance101",
+    "topic": "PRE-MARKET OVERNIGHT CUES: the Fed hiked 25 bps to 4.00-4.25% (unanimous 12-0) and pencilled two more hikes for 2027, yet Wall Street closed flat after a ~600-point Dow swing - Dow 50,735.17 (-3.63, -0.01%), S&P 500 7,258.07 (+0.99, +0.01%), Nasdaq 24,063.38 (+37.28, +0.16%). Asia green (Nikkei ~59,637 +0.5%, Hang Seng 22,514 +0.3%, Kospi +1.7%) while GIFT Nifty sat soft near 25,930 against Nifty's 25,963.35 close and Sensex 84,512.45; levels: resistance 26,000 (heaviest call OI) then 26,150, support 25,800 then 25,700. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart (varied). Instagram story only. LinkedIn urn:li:ugcPost:7536627356719996928"
   }
 ]
