@@ -1,19 +1,22 @@
 # TRENDS — daily radar notes for all Asset Rama posting agents
 Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents: read today's section before writing content; use a trend only where it fits the mandatory caption/design rules. Never repeat a topic from the last 48 hours (check content_ledger.json).
 
+## Thursday 10/12/2026
+- Format (worldwide + India): the week's winning shape is "consequential statement + physical proof" — open on a high-stakes change, hold up the actual document or object, unpack the consequences, promise the next chapter (a "my parents are cutting me off" reel worked because the printed transition plan was on screen, not because of the editing). The middle is hollowing out: ultra-short loops and long narrative both win, the generic 40-60s montage is the one losing. Our edge: put a real artefact on screen — the Encube allotment screenshot, the GMP table, the Fed statement line — instead of a stock chart.
+- Hook arithmetic (unchanged but worth repeating): a chart that resolves holds 87% of the video above 50K views against 66% below it; name the sum in the first three seconds; 12-19s, median 16. Aspirational hooks still travel 31x, warnings 18x, flat bold claims 11x.
+- Pre-Market: the Fed hiked 25 bps to 4.00-4.25% at 12:30 AM IST (unanimous 12-0) and signalled two more in 2027; Asia rebounding, Nifty futures soft. Nifty 25,963.35 (+28.00, +0.11%, fourth straight gain), Sensex 84,512.45 (+105.51, +0.13%). Resistance 26,050-26,150 — failed repeatedly, lower highs each time; support 25,800-25,850. Today is Sensex weekly options expiry, so expect a pin. Crude ~$90, rupee 92.53.
+- Money Story: Encube Ethicals lists today at 10:00 AM after the 9:00-9:45 pre-open — Rs 657 issue, 86x subscribed, GMP Rs 213-224 implying Rs 870-881 (+32-34%), but the premium has fallen every day since 7/12 (Rs 239 -> Rs 213). Test it live: did the dealers' Rs 870 hold? Different series from yesterday's GMP term, so no 48-hour clash.
+- Finance Term (unused, best fit today): forward premium / forward implied yield — the rupee closed flat at 92.53 but the 1-year forward implied yield fell 7 bps to 4.59%, because the RBI at 6.00% against a Fed at 4.00-4.25% narrows the rate gap and the carry that pays for hedging. Hook: "the rupee didn't move yesterday; the price of waiting for it did." Do NOT reuse GMP (locked to 11/12).
+- Geopolitics (evening): the Fed hiked into falling US yields and pencilled two more 2027 hikes — "priced, not decided" is spent, so the fresh frame is the gap: Fed 4.00-4.25% vs RBI 6.00% is the widest in years on paper, yet forward premiums are compressing, which is the market saying the differential will not last. Crude ~$90 is still a demand story.
+- Wrap: did Nifty finally clear 26,050-26,150 on expiry day, or fail a fifth time? And FII +Rs 3,412.23 cr against DII -Rs 654.44 cr means the roles swapped from Tuesday (FII -Rs 10,230 cr, DII +Rs 14,879 cr) — that flip is the number of the day.
+- Follow-up queue (only after the 48h window clears): GMP (11/12), DII-as-seller and crude's slide (10/12, usable now), gold's pre-Fed high (10/12), OPEC+ no-2027-quota (10/12). IPO calendar for next week's series: OYO Rs 3,350 cr opens 11/12 (biggest of the 12 issues, Rs 11,053 cr this week); Fibe Rs 1,418.81 cr and Lalbaba Rs 967 cr open today; InCred Rs 1,494 cr and Veritas Rs 1,183.57 cr close tomorrow.
+- Growth suggestion: shoot one reel this week with a physical prop in frame — a printed SIP statement, an Encube allotment SMS, a hand-written budget. Every format study this month rewards a visible object over a talking head, and it is the cheapest production change on our list.
+
 ## Wednesday 09/12/2026
-- Format (worldwide + India): the winning shape this week is the "money rule" — a prohibition, a closed number, or a personal rule, then the arithmetic ("3 expenses you shouldn't make in your twenties"; "I want my daughter to be rich, so I set a rule" — aspirational hooks still reach 31x). IFnomics used the same $10,000 in three of five reels and did 2.7M views on 24k followers: name one specific sum, state the smart choice, then break it with arithmetic. Skits 40x, slideshows 30x, talking heads 8x — skit or slideshow, not face-to-camera.
-- LinkedIn: newsjacking is winning impressions (a screenshot plus two graphs on a trending topic got 27k impressions, 80% out of network); native video gets ~4x fewer impressions but connects deeper. Number-led openers carry a 3.0x lift into the top decile, question hooks 1.7x, flat declarations under-perform. Post the same-day number, not a summary of the news.
-- Pre-Market: Nifty closed 25,935.35 (+14.15, +0.05%, third straight gain) but Sensex -71.19 to 84,406.94; intraday high 26,142 and 26,150 is the wall (three failed pushes). Support 25,800-25,750 then 25,450-25,500; resistance 26,000-26,200. GIFT Nifty ~26,102-26,112, flat. Fed decision 12:30 AM IST 10 Dec with a 25bp hike priced; Asia already lower, Nasdaq futures -0.5%. Verify FII/DII at open — provisional NSE shows FII -Rs 10,230 cr and DII +Rs 14,879 cr on 08/12, which contradicts the "renewed FII interest" line in the papers, so quote neither until you see the file.
-- Money Story (strongest, and it is new data): subscription size does not predict listing gain — Matangi Rubber was 218.26x subscribed and listed flat at Rs 172, closing +5% at upper circuit Rs 180.60; A J Packaging was 28.56x and listed +11.1% at Rs 200, closing +16.67% at Rs 210. The 218x issue returned a third of the 28x issue. Two mainboard listings today (Monomark Rs 60-65, Swara Baby Rs 105-111) let you run the same test live by 3:30 PM.
-- Finance Term (unused, best fit today): grey market premium — an unofficial dealer quote, no SEBI sanction, no settlement obligation. Evidence from yesterday: Matangi's GMP pointed to Rs 185 and it listed at Rs 172; A J's pointed to Rs 188 and it listed at Rs 200. Hook: "the number everyone quotes before a listing is not a price, it is a rumour with a decimal point." Do NOT reuse the 08/12 call-auction term, it is locked.
-- Geopolitics (evening): the Fed hikes into a falling 10-year yield, again — decision lands 12:30 AM IST and the honest frame is "priced, not decided". Crude below $90 is now a demand story, not a war story; rupee firm. Crude was 08/12's Money Story, locked until 10/12.
-- Wrap: does Nifty hold 25,935 into the Fed, or does the fourth push at 26,150 fail too? Also the second expiry settled on the CAS 3:00-3:30 VWAP — did the distortion move or just shift? FII -Rs 10,230 cr against DII +Rs 14,879 cr is the number of the day if it holds.
-- Follow-up queue (only after the 48h window clears): FII December stall (10/12), crude's slide (10/12), gold's pre-Fed three-week high (10/12), OPEC+'s no-2027-quota story (10/12). Encube (81.84x, Rs 2,830 cr) lists 10/12 — use 09/12 or drop it. Still locked from 05/12: payrolls/LFPR, RBI 50 bps, IDFC First preferential issue.
-- Growth suggestion: put the engagement question on screen as the last frame, not only in the caption — comment prompts gained the most share of any lever last week (1.24x) and the on-screen version is what a mute viewer sees.
+- Ran: GMP term, Pre-Market, Money Story (DIIs sold Rs 57,760 cr in November), Geopolitics (silver shortage ending), Wrap. Format leaders: skit 40x, slideshow 30x, talking head 8x.
 
 ## Tuesday 08/12/2026
-- Ran: Finance Term (listing-day call auction), Pre-Market, Money Story (crude's fourth straight fall, Brent $89.4), Geopolitics (gold three-week high pre-Fed), Wrap (flat expiry close). Format leaders unchanged: countdown 22x, dense five-second clip 24x.
+- Ran: Finance Term (listing-day call auction), Pre-Market, Money Story (crude's fourth fall, Brent $89.4), Geopolitics (gold three-week high), Wrap. Countdown 22x, dense five-second clip 24x.
 
 ## Monday 07/12/2026
 - Ran: Money Story (index flat, market under it not), Geopolitics (bond market arguing with the Fed), Wrap. Countdown 18x, dated-event hook 27x.
@@ -28,7 +31,7 @@ Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents
 - RBI day: 50 bps to 6.00% vs 25 expected, banks rallied, FIIs turned sellers.
 
 ## Thursday 03/12/2026
-- Third straight fall (Sensex 83,367.37, Nifty 25,648.50) into the RBI call; ran neutral real rate and crude's rupee rebound.
+- Third straight fall into the RBI call; ran neutral real rate and crude's rupee rebound.
 
 ## Wednesday 02/12/2026
 - Second down day, Rs 4.6 lakh crore of market cap gone; ran insurance float and Wrap.
@@ -47,6 +50,3 @@ Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents
 
 ## Friday 27/11/2026
 - Nifty 25,607.20, first weekly fall in five; Brent ~$97-98, rupee 92.98.
-
-## Thursday 26/11/2026
-- Nifty 25,884.50 near 10-month highs; gold's crash was a Fed story.
