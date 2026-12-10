@@ -1,11 +1,6 @@
 [
   {
     "date": "29/11/2026",
-    "series": "finance101",
-    "topic": "FINANCE TERM: repo-linked lending rate (RLLR) - the benchmark that decides when your EMI moves. RLLR = RBI repo rate + bank spread; new floating-rate home/auto loans since 1/10/2019 must use an external benchmark and the rate resets at least once in 3 months, so an RBI move lands on the EMI at the reset date, not the announcement day. Repo 5.50% after the 7/10/2026 +25bp hike (unanimous, calibrated tightening; MPC next 2-4 Dec 2026). A 25 bps step on a Rs 50 lakh, 20-year loan: EMI Rs 43,391 at 8.50% -> Rs 44,186 at 8.75%, about Rs 795 more a month. At reset RBI rules require the lender to offer a higher EMI or a longer tenure. Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, mood tense (the-mountain-simulation-worlds). LinkedIn urn:li:ugcPost:7532622132850286592, IG reel https://www.instagram.com/reel/DgTsZfdB5Yq/ + story https://www.instagram.com/stories/_assetrama/4040768835447362984"
-  },
-  {
-    "date": "29/11/2026",
     "series": "moneystory",
     "topic": "MONEY STORY: gold's 2.52% Friday bounce is short covering, not a bottom - MCX Dec gold closed Rs 1,25,350/10g on 27/11 (+2.52%) and silver Rs 1,52,843/kg (+4.80%), the first weekly gain in three, after gold hit a 15-month low of $3,426/oz on 25/11 on hot US inflation; Friday's buyers were short-sellers in thin holiday trade with the dollar paused, not fresh money, and ~97% odds of a 9 December Fed hike still set the trend; Sunday 29/11 the exchange is shut so retail 24K holds at Rs 1,27,860/10g and gold is still 31% below its Rs 1,80,779 record of 29/01/2026. Tone caution, mood tense (the-mountain-simulation-worlds). LinkedIn urn:li:ugcPost:7532698354867232768, IG story 18136773863509951"
   },
@@ -248,5 +243,10 @@
     "date": "10/12/2026",
     "series": "finance101",
     "topic": "PRE-MARKET OVERNIGHT CUES: the Fed hiked 25 bps to 4.00-4.25% (unanimous 12-0) and pencilled two more hikes for 2027, yet Wall Street closed flat after a ~600-point Dow swing - Dow 50,735.17 (-3.63, -0.01%), S&P 500 7,258.07 (+0.99, +0.01%), Nasdaq 24,063.38 (+37.28, +0.16%). Asia green (Nikkei ~59,637 +0.5%, Hang Seng 22,514 +0.3%, Kospi +1.7%) while GIFT Nifty sat soft near 25,930 against Nifty's 25,963.35 close and Sensex 84,512.45; levels: resistance 26,000 (heaviest call OI) then 26,150, support 25,800 then 25,700. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart (varied). Instagram story only. LinkedIn urn:li:ugcPost:7536627356719996928"
+  },
+  {
+    "date": "10/12/2026",
+    "series": "moneystory",
+    "topic": "MONEY STORY: Encube Ethicals' 44.6% listing pop was already 2.3% smaller by noon - listed Rs 950 on BSE (Rs 945 NSE) on 10/12/2026 against a Rs 657 issue price, 44.6%/43.84% premiums, day high Rs 972, low Rs 907.30, trading ~Rs 928 (about Rs 22, 2.3%, below its own opening print) while Nifty fell 104 pts (-0.40%) to 25,859 as IT snapped a four-day rally after the Fed's 25bp hike to 4.00-4.25%. Grey market's final GMP Rs 213 (+32.42%, est Rs 870) under-called the open; IPO subscribed ~86x. Renderer v2, 60 s film (hook 2.5 + hold 50 + beat 4 + send 3.5), kinetic hook, tone caution, mood tense (geronic-the-punisher), beat 44.6%. LinkedIn urn:li:ugcPost:7536684064641208320, IG story only https://www.instagram.com/stories/_assetrama/4048892193640184899"
   }
 ]
