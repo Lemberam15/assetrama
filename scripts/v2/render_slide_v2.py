@@ -41,6 +41,27 @@ TONES = {
 
 def lerp(a, b, t): return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
 
+def _indian(v):
+    """Indian digit grouping for an axis caption: 85000 -> 85,000, 8500000 ->
+    85,00,000. Keeps up to two decimals, drops trailing zeros, and uses the
+    true minus sign the cards already use. Added v2.10 (10/12/2026) so the
+    chart's printed origin matches the way the points and the beat print their
+    figures - never a bare 85000 on the card."""
+    s = ("%.2f" % float(v)).rstrip("0").rstrip(".")
+    neg = s.startswith("-")
+    s = s.lstrip("-")
+    ip, _, dp = s.partition(".")
+    if len(ip) > 3:
+        head, tail = ip[:-3], ip[-3:]
+        parts = []
+        while len(head) > 2:
+            parts.insert(0, head[-2:]); head = head[:-2]
+        if head:
+            parts.insert(0, head)
+        ip = ",".join(parts + [tail])
+    return ("\u2212" if neg else "") + ip + ("." + dp if dp else "")
+
+
 # ---------------- background plate ----------------
 def background(accent, seed):
     rnd = random.Random(seed)
@@ -258,6 +279,29 @@ def chart_panel(img, chart, pal, top, height=188):
            fill=(198, 206, 220, 255))
     bars = chart.get("bars", [])[:6]
     base = chart.get("baseline")
+    # v2.10 (10/12/2026): the axis origin is now PRINTED. With a `baseline`,
+    # every bar is sized as |value - baseline|, so three index closes around
+    # 85,000 drew as one stub and two full bars and the panel read "Sensex is
+    # the smallest" - the lengths were deltas from a level the card never
+    # named. 2026 data-viz practice is an axis you can read without pausing.
+    # The origin is a quiet right-aligned caption on the title's own row, so
+    # no bar, label, value or panel edge moves. Skipped when there is no
+    # baseline or it is 0 (a flow measured from zero needs no caption), and
+    # skipped rather than shrinking the title if the row cannot hold both - so
+    # a chart without a baseline renders byte-identical to the v2.9 output.
+    if base is not None:
+        try:
+            _bv = float(base)
+        except (TypeError, ValueError):
+            _bv = None
+        if _bv:
+            _cap = "from " + (str(chart["baseline_label"]) if chart.get("baseline_label")
+                              else _indian(_bv))
+            _cf = F("SemiBold", 17)
+            _room = (W - M - 26) - (M + 26 + F("SemiBold", 23).getbbox(chart.get("title", ""))[2]) - 18
+            if _cf.getbbox(_cap)[2] <= _room:
+                d.text((W - M - 26, top + 30), _cap, font=_cf,
+                       fill=(168, 176, 190, 255), anchor="rm")
     vals = [abs(float(b.get("value", 0)) - (float(base) if base is not None else 0)) or 1
             for b in bars] or [1]
     mx = max(vals)

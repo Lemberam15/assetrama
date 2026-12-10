@@ -120,6 +120,15 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
 - Add `baseline` when the bars are deltas - index closes measured from a round
   level, flows measured from zero. Without it, three near-identical index
   closes all render as full bars and the chart says nothing.
+  **Printed origin (10/12/2026):** a non-zero `baseline` is now written on the
+  card as a quiet right-aligned caption on the chart title row (`from 85,000`),
+  because with a baseline every bar is sized `|value - baseline|` and the panel
+  otherwise shows a stub and two full bars without ever naming the level they
+  are measured from. The number uses Indian grouping (`85,00,000`) and the true
+  minus; override the wording with `"baseline_label"` (e.g. `"Rs 85 lakh
+  crore"`). A baseline of 0 draws nothing (a flow from zero needs no caption),
+  and a title too long to share the row skips the caption rather than shrinking
+  the title - so any chart without a non-zero baseline renders byte-identical.
 - Use a chart only when the spread is meaningful, roughly every second or third
   post. Never invent a value to fill a bar.
 
