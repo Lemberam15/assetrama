@@ -1,11 +1,6 @@
 [
  {
   "date": "10/12/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (10:30 PM monitor): Wall Street's AI trade cracked on 10/12/2026 - Dow -1,201 pts (-2.4%), S&P 500 and Nasdaq -2.1% each at 11:50 AM ET (CNBC; TradingKey -2.09% at 49,674.33), after Nscale paused construction at its $45 bn Anthropic Monarch campus in West Virginia over unsecured financing (Reuters/AFP/TechCrunch; Caterpillar -6%, Nebius -7%, CoreWeave -3%) and November CPI held at 3.7% y/y with core 2.9%, one day after the Fed's 25 bps hike to 4.00-4.25% and a dot plot showing two more 2027 hikes. India read-through: Nifty IT -1.85% and RIL -3.48% earlier on 10/12. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60.5 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7536839361552691200, IG reel https://www.instagram.com/reel/DgxrWtETfsq/ + story 18379932760215684. HQ film videos/101226-event-li-2.mp4."
- },
- {
-  "date": "10/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 83,839.77 (-672.68 pts, -0.80%) and Nifty 25,719.45 (-243.90 pts, -0.94%) on 10/12/2026 - the four-day winning run snapped as IT, metal and Reliance (RIL -3%) fell after the Fed's hawkish 25bp hike; yet FIIs net bought Rs 4,985.56 crore and DIIs Rs 3,944.39 crore (NSE provisional cash, NSE+BSE+MSEI), about Rs 8,930 crore together. Caption question: would you buy this dip. Instagram: reel + story."
  },
@@ -248,5 +243,10 @@
   "date": "10/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET OVERNIGHT CUES: the Fed hiked 25 bps to 4.00-4.25% (unanimous 12-0) and pencilled two more hikes for 2027, yet Wall Street closed flat after a ~600-point Dow swing - Dow 50,735.17 (-3.63, -0.01%), S&P 500 7,258.07 (+0.99, +0.01%), Nasdaq 24,063.38 (+37.28, +0.16%). Asia green (Nikkei ~59,637 +0.5%, Hang Seng 22,514 +0.3%, Kospi +1.7%) while GIFT Nifty sat soft near 25,930 against Nifty's 25,963.35 close and Sensex 84,512.45; levels: resistance 26,000 (heaviest call OI) then 26,150, support 25,800 then 25,700. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart (varied). Instagram story only. LinkedIn urn:li:ugcPost:7536627356719996928"
+ },
+ {
+  "date": "11/12/2026",
+  "series": "event",
+  "topic": "MARKET ALERT: Wall Street's worst day in three weeks - on 10/12/2026 the Dow closed about 3% lower (~1,500 points, ~49,200) and the S&P 500 fell about 2.6-2.8% (~7,055) with the Nasdaq -2.9% (~23,360), the S&P's biggest drop since 20/11. Drivers: November CPI stayed at 3.7% y/y (core 2.9%) and the Fed's 25bp hike to 4.00-4.25% came with two more hikes pencilled for 2027; all 11 S&P sectors fell at least 1.5%, fewer than 30 stocks in the green, VIX back above 25 for the first time in two weeks, and an AI funding scare (Nscale paused its $45bn Anthropic-linked Monarch data centre, Nvidia -4.8%, Caterpillar -7.5%). Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. IG reel + story. LinkedIn urn:li:ugcPost:7536899775506485249, IG reel https://www.instagram.com/reel/DgyFwJgTRal/ + story https://www.instagram.com/stories/_assetrama/4049324663074244821 . HQ film videos/111226-event-li.mp4, IG reel videos/111226-event.mp4, story videos/111226-event-story.mp4."
  }
 ]
