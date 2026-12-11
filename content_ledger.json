@@ -1,10 +1,5 @@
 [
  {
-  "date": "11/12/2026",
-  "series": "finance101",
-  "topic": "FINANCE TERM: core vs headline inflation - US November CPI (out 10/12/2026) fell 0.1% m/m, headline 3.7% y/y, but core rose 0.2% m/m and 2.9% y/y from 2.6% in September; energy -4.6% and gasoline -8.6% did all the headline work, energy still +13.9% y/y, food +0.5% m/m, core services +3.6% y/y. Central banks read core, so core drives the next rate move and the EMI; Fed hiked 25bp to 4.00-4.25% on 9/12 and flagged another in early 2027. Caption question: core or headline. Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, tone caution, mood tense (geronic-the-punisher). LinkedIn urn:li:ugcPost:7536971888519049216, IG reel https://www.instagram.com/reel/Dgymj4xqpsR/ + story https://www.instagram.com/stories/_assetrama/4049469026551090198"
- },
- {
   "date": "10/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 83,839.77 (-672.68 pts, -0.80%) and Nifty 25,719.45 (-243.90 pts, -0.94%) on 10/12/2026 - the four-day winning run snapped as IT, metal and Reliance (RIL -3%) fell after the Fed's hawkish 25bp hike; yet FIIs net bought Rs 4,985.56 crore and DIIs Rs 3,944.39 crore (NSE provisional cash, NSE+BSE+MSEI), about Rs 8,930 crore together. Caption question: would you buy this dip. Instagram: reel + story."
@@ -248,5 +243,10 @@
   "date": "10/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET OVERNIGHT CUES: the Fed hiked 25 bps to 4.00-4.25% (unanimous 12-0) and pencilled two more hikes for 2027, yet Wall Street closed flat after a ~600-point Dow swing - Dow 50,735.17 (-3.63, -0.01%), S&P 500 7,258.07 (+0.99, +0.01%), Nasdaq 24,063.38 (+37.28, +0.16%). Asia green (Nikkei ~59,637 +0.5%, Hang Seng 22,514 +0.3%, Kospi +1.7%) while GIFT Nifty sat soft near 25,930 against Nifty's 25,963.35 close and Sensex 84,512.45; levels: resistance 26,000 (heaviest call OI) then 26,150, support 25,800 then 25,700. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart (varied). Instagram story only. LinkedIn urn:li:ugcPost:7536627356719996928"
+ },
+ {
+  "date": "11/12/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET OVERNIGHT CUES: Wall Street's worst day since 5 November - Dow 49,148.59 (-1,586.58, -3.13%), S&P 500 7,046.57 (-211.50, -2.91%), Nasdaq 23,334.34 (-729.04, -3.03%) - on AI-infrastructure funding fears (Nscale halted a West Virginia data centre tied to Anthropic) plus a 3.7% y/y November CPI; Asia followed (Kospi down over 4%, Nikkei -2.75%) and GIFT Nifty sat near 25,623 against Nifty's 25,719.45 close (-243.90, -0.94%) and Sensex 83,839.77 (-672.68, -0.80%); levels: support 25,650 (20-DMA) then 25,500, resistance 25,900 then 26,000. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. Instagram story only (no reel per cadence) media 18074127890685550. LinkedIn urn:li:ugcPost:7536989377487466496. HQ film videos/111226-premarket-li.mp4, story videos/111226-premarket-story.mp4."
  }
 ]
