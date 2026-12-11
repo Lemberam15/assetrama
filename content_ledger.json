@@ -1,10 +1,5 @@
 [
  {
-  "date": "10/12/2026",
-  "series": "finance101",
-  "topic": "MARKET WRAP: Sensex 83,839.77 (-672.68 pts, -0.80%) and Nifty 25,719.45 (-243.90 pts, -0.94%) on 10/12/2026 - the four-day winning run snapped as IT, metal and Reliance (RIL -3%) fell after the Fed's hawkish 25bp hike; yet FIIs net bought Rs 4,985.56 crore and DIIs Rs 3,944.39 crore (NSE provisional cash, NSE+BSE+MSEI), about Rs 8,930 crore together. Caption question: would you buy this dip. Instagram: reel + story."
- },
- {
   "date": "29/11/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: OPEC+ set to freeze Q1 2027 quotas - agreement in principle reported 29/11 (Bloomberg/Reuters), formal approval at Sunday's ministerial meetings (from 1 pm GMT); January Brent settled $95.44 on Friday 27/11, up 3.1% from $92.57 a week earlier, in a week of Gulf tanker/refinery attacks. India imports ~88% of crude (~46% from West Asia); ICRA's Aditi Nayar: every $10/bbl adds $14-16 bn to the net oil import bill, widens CAD 30-40 bps, WPI 80-100 bps, CPI 40-60 bps. 2027 surplus forecast (Rystad ~5 mbpd). Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7532782134365810688, IG story 18150701053603683 (story only, no reel)"
@@ -248,5 +243,10 @@
   "date": "11/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET OVERNIGHT CUES: Wall Street's worst day since 5 November - Dow 49,148.59 (-1,586.58, -3.13%), S&P 500 7,046.57 (-211.50, -2.91%), Nasdaq 23,334.34 (-729.04, -3.03%) - on AI-infrastructure funding fears (Nscale halted a West Virginia data centre tied to Anthropic) plus a 3.7% y/y November CPI; Asia followed (Kospi down over 4%, Nikkei -2.75%) and GIFT Nifty sat near 25,623 against Nifty's 25,719.45 close (-243.90, -0.94%) and Sensex 83,839.77 (-672.68, -0.80%); levels: support 25,650 (20-DMA) then 25,500, resistance 25,900 then 26,000. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. Instagram story only (no reel per cadence) media 18074127890685550. LinkedIn urn:li:ugcPost:7536989377487466496. HQ film videos/111226-premarket-li.mp4, story videos/111226-premarket-story.mp4."
+ },
+ {
+  "date": "11/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: OYO's parent PRISM opened India's lowest-priced mainboard IPO in a decade on 11/12/2026 - Rs 3,350 crore all-fresh issue (no offer-for-sale) at a Rs 12-13 band, 257.70 crore shares at Rs 13, post-issue valuation Rs 22,957 crore, lot 1,153 shares = Rs 14,989 retail minimum, bids close 15/12, allotment 16/12, listing 18/12. Anchor book Rs 1,507 crore from 32 investors at Rs 13 on 10/12 (LIC Rs 250 crore = 16.59% the largest, Government of Singapore Rs 203.85 crore + MAS Rs 46.15 crore, Khazanah/Pantai Remis Rs 122.26 crore, Arrow Rs 120.52 crore, PineBridge and Authum Rs 100 crore each; domestic MFs only Helios' 3 schemes). Grey market quoted just Rs 0.40-1 over the band (3-4.6%) on day one. Market context verified live: Nifty 25,691.00 (-28.29, -0.11%) and Sensex 83,729.13 (-108.99, -0.13%) at 12:05 IST after a gap-down open of -366 pts on Wall Street's 10/12 rout (Dow -1,586.58, -3.13%). Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7537045838641004544, IG STORY ONLY (money story slot) https://www.instagram.com/stories/_assetrama/4049616691631558978"
  }
 ]
