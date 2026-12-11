@@ -117,6 +117,18 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
   glass, so a long display (`-1,29,579`) shrinks instead of touching the edge.
   Size is capped by the row height, so a 6-bar panel can never let one value
   spill into the next row.
+  **Value on its bar (11/12/2026):** the panel's own numbers get one more step
+  up and stop shrinking out of sight. On a 2-3 bar panel (row >= 34 px) the
+  `display` now prints at 24 px instead of being capped at 22; 4-6 bar panels
+  keep the old cap and render byte-identical. And when a display is wider than
+  the room right of a FULL-length bar (`+1,29,579` on the longest bar), it used
+  to shrink all the way to 17 px to stay outside the bar - it is now drawn
+  INSIDE its own bar at full size, right-aligned with a 14 px inset, in the
+  bar's on-colour (the tone's `on` on the accent, white on the loss red), which
+  is the ranked-bar rule "print each value on its bar". Measured 5.78:1
+  (bearish) to 9.75:1 (bullish) on the accent and 3.64:1 on the loss red - AA
+  for bold 24 px. No bar, label column, row pitch or outside position moves, so
+  a panel without a long display keeps every element where it was.
 - Add `baseline` when the bars are deltas - index closes measured from a round
   level, flows measured from zero. Without it, three near-identical index
   closes all render as full bars and the chart says nothing.
