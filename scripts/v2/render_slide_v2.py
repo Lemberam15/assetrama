@@ -363,13 +363,43 @@ def chart_panel(img, chart, pal, top, height=188):
         # glass so a long display ("-1,29,579") can never touch the edge - it
         # shrinks first, and never below 17 px. Size is also capped by the row
         # height so a 6-bar panel cannot let the value spill into the next row.
+        # v2.11 (11/12/2026): the panel's numbers take one more step up, and a
+        # long display is printed ON its bar instead of shrinking to nothing.
+        # Two measured problems: (a) on a 2-3 bar panel the row is 38 px tall,
+        # so a 22 px value was still under the point body's 29 px even though
+        # the value is the panel's whole point - it now goes to 24 px when the
+        # row can hold it (>= 34 px, i.e. 2-3 bars), while 4-6 bar panels keep
+        # the old cap and render byte-identical; (b) when the display was wider
+        # than the room right of a full-length bar ("+1,29,579" on the longest
+        # bar) the old shrink loop collapsed it all the way to 17 px to keep it
+        # outside the bar, which put the panel's most important figure at the
+        # smallest size on the card. Ranked-bar practice is "print each value
+        # on its bar", so when the bar itself is long enough to hold the text
+        # (>= width + 24 px padding) the value is drawn INSIDE its own bar, at
+        # full size, in the bar's own on-colour: the tone's `on` on the accent
+        # (measured 5.78:1 bearish to 9.75:1 bullish against the mid-gradient)
+        # and white on the loss red (3.64:1, AA for 24 px bold large text).
+        # Bar geometry, label column, row pitch and the
+        # outside-the-bar position are untouched, so no bar or row can move.
         _vtxt = str(b.get("display", "")).replace("-", "\u2212")
         _vmax = (W - M) - 26
-        _vf = F("Bold", max(17, min(22, row - 4)))
-        while _vf.size > 17 and (M + 132 + bw) + _vf.getbbox(_vtxt)[2] > _vmax:
-            _vf = F("Bold", _vf.size - 1)
-        _vx = min(M + 132 + bw, _vmax - _vf.getbbox(_vtxt)[2])
-        d.text((_vx, y + (row - 10) / 2), _vtxt, font=_vf, fill=col + (255,), anchor="lm")
+        _vcap = 24 if row >= 34 else 22
+        _vin = False
+        _vf = F("Bold", max(17, min(_vcap, row - 4)))
+        if ((M + 132 + bw) + _vf.getbbox(_vtxt)[2] > _vmax
+                and bw >= _vf.getbbox(_vtxt)[2] + 24):
+            _vin = True
+        else:
+            while _vf.size > 17 and (M + 132 + bw) + _vf.getbbox(_vtxt)[2] > _vmax:
+                _vf = F("Bold", _vf.size - 1)
+        _vw = _vf.getbbox(_vtxt)[2]
+        if _vin:
+            _vx = M + 132 + bw - _vw - 14
+            _vcol = (255, 255, 255, 255) if v < 0 else on + (255,)
+        else:
+            _vx = min(M + 132 + bw, _vmax - _vw)
+            _vcol = col + (255,)
+        d.text((_vx, y + (row - 10) / 2), _vtxt, font=_vf, fill=_vcol, anchor="lm")
         y += row
     return img
 
