@@ -74,6 +74,7 @@ promotions, no employer mention. Trust IS the product.
 | 07/11/2026 | Instagram 476 (API) / LinkedIn no new report (baseline 1,562) | IG: ~10 likes + 0 comments across last 30 posts | — | weakest number = Instagram reach/engagement; v46 shipped for it |
 | 28/11/2026 | Instagram 474 (API) / LinkedIn no new report (baseline 1,562) | IG: 7 likes + 0 comments across the last 30 media; 474 followers vs 476 on 07/11 | — | weakest number = Instagram reach/engagement; v70 shipped for it (kinetic hook + hook sound design) |
 | 05/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 18 likes + **0 comments** across the last 30 media; 471 followers = exactly the 27/09/2026 baseline after 10 weeks and 223 posts | — | weakest number = Instagram reach/engagement/follower growth; v14 MUSIC shipped for it (loudness + character + arrangement) |
+| 12/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 30 likes + **0 comments** across the last 30 media; 471 followers, 240 media total | — | weakest number = IG reach + comments; v80 READ-ALONG SPOTLIGHT shipped for it |
 
 
 ## 27/09/2026 (evening) — MISSION UPGRADE: #1 finance Instagram channel in 2 years
@@ -749,3 +750,120 @@ put a single Google Form (name + WhatsApp) behind it on the SIP calculator page
 and in the IG bio. A 300-person list of people who asked for a SIP checklist is
 pitchable to a newsletter sponsor; 471 followers are not. No spend, no brand
 contact, nothing implemented without Ram's approval.
+
+## 12/12/2026 — v80: READ-ALONG SPOTLIGHT (the slide reads itself through the hold)
+
+**Growth data (pulled from the APIs first, before choosing anything):**
+- Instagram: **471 followers** (API) — still exactly the 27/09/2026 baseline.
+  Last 30 media: **30 likes, 0 comments** between them (240 media on the
+  account). That is roughly one like per post and no conversation at all.
+- LinkedIn: no new number reported in chat this week — still the 1,562
+  baseline of 26/09/2026. Update when Ram reports one.
+- **Weakest number: Instagram reach + engagement, and specifically
+  COMMENTS (0).** Distribution, not follower count, is the bottleneck: with
+  240 posts and no growth the posts are not being watched long enough to be
+  pushed.
+
+**Why this week went to the hold.** Every engine change shipped so far happens
+AT A CUT — cold-open hook at 0 s, beat card at 30 %, guess beat, count-up,
+chart build, send-ask at 78 %, loop close. Between those cuts the film is a
+frozen slide for 30-40 seconds, and that is where 80-90 % of the watch time
+actually sits. 2026 Reels research is consistent that completion and rewatch
+are the ranking signals that decide reach, and a static document is what a
+thumb is trained to skip. The hold was the only parameter left untouched, so
+this week it got motion that carries information rather than decoration.
+
+**What changed (one new module, two encoders wired, render_slide.py untouched):**
+1. **`scripts/read_along.py` (NEW).** `detect_bands()` finds the slide's text
+   LINES from the rendered PNG by row ink profile (rows brighter than the
+   slide's own background, merged across letter gaps, split at line gaps, and
+   merged rather than dropped if there are more than 12 — a dropped line would
+   stay dimmed for the whole hold, i.e. unreadable). `accent_of()` samples the
+   post's tone colour from the header strip, so the underline is always the
+   right accent. One band at a time sits at full brightness, the rest of the
+   content steps back, and a thin accent underline grows left to right under
+   the lit line over 0.28 s. Dwell is proportional to line width (0.85-2.10 s),
+   so a long line gets a longer look. The pass starts 1.0 s after the slide
+   appears and CYCLES with a 1.5 s all-lit breath, so a 60 s film keeps
+   reading instead of freezing after 15 s.
+2. **Furniture stays lit.** The CTA button and the footer chips (bands below
+   72 % of the height) are never dimmed and never walked — the follow ask must
+   not be muted for the whole hold. The dim zone ends above them with a
+   feathered edge, so there is no visible seam.
+3. **Contrast measured, not guessed.** The dim is chosen by dimming the real
+   pixels and measuring them (ImageEnhance.Brightness multiplies sRGB, which
+   is not linear in luminance, so a formula would have lied). It starts at 0.62
+   and steps up only as far as needed to clear 3.5:1. If no safe dim exists the
+   module returns `ok=False` and the film renders exactly as before.
+4. **`scripts/make_video.py`** applies it to the frames showing the slide only.
+   Frame 0 is untouched (thumbnail rule) and the beat-start light sweep still
+   draws on top.
+5. **`scripts/reel_916_encode.py`** — the 9:16 encoder builds its own timeline
+   from still-image segments and never called `make_frames`, so the spotlight
+   would NOT have reached Instagram. Its slide segments are now rendered as
+   frame sequences (with the same 1.4 s end fade where one was used). Instagram
+   is the weak platform; the change had to reach it.
+
+**Backward compatible:** pure addition. `READ_ALONG=0` in the environment, or
+`off` as make_video.py's 10th argument, turns it off for one run. Any import or
+render failure falls back to the old static hold, frame for frame. No caption
+rule, CTA table, tone colour, chart rule, hook, beat or posting cron touched.
+**Music: not touched this week** (v14 music engine shipped 05/12) — the
+standing music rotation is due in 1-2 weeks.
+
+**Post types affected:** ALL 12 daily slots + festival/event posts, on both
+platforms (4:5 film and 9:16 reel). Stories and carousels unaffected.
+
+**QC (measured, both samples):**
+- `SampleA_cagr.mp4` — 21.50 s, 1080x1350, 12 fps, H.264 + AAC,
+  **-13.6 LUFS**, peak -1.9 dB (bed: finance101 / atlasaudio-motivation-corporate).
+  7 bands walked, dim 0.62, contrast **17.19:1 lit / 6.79:1 dimmed**.
+- `SampleB_sip_reel.mp4` — 22.00 s, 1080x1920, 10 fps, **-14.2 LUFS**,
+  peak -2.1 dB (bed: calm / mixkit-deep-urban). 6 bands, contrast
+  **11.82:1 lit / 4.98:1 dimmed** (above the 3.5:1 floor and the 3:1 rule).
+- Spotlight verified frame by frame (mean |diff| against the slide): 8.4-10.8
+  while reading, 2.1 in the all-lit breath, and frame 0 identical to the hook.
+  No text is redrawn, only brightness-composited, so clipping and overlap are
+  impossible by construction.
+
+**Samples (delivered as downloads):**
+- `SampleA_cagr.mp4` + `SampleA_cagr_slide.png` + `SampleA_cagr_hook.png` —
+  FINANCE 101, "What is CAGR": definitional, the 40 %/10 %/15 % line is
+  arithmetic illustration, no market claim.
+- `SampleB_sip_reel.mp4` + `SampleB_sip_reel_916.png` + `SampleB_sip_beat_916.png`
+  — 9:16 reel, **clearly ILLUSTRATIVE**: Rs 500 a month for 20 years at an
+  assumed 12 % a year = about Rs 4.95 lakh on Rs 1.20 lakh put in
+  (Rs 3.75 lakh of growth), labelled illustrative on the slide.
+- `ReadAlong_filmstrip.png` — six frames of the spotlight at
+  2.70 / 4.30 / 5.90 / 7.50 / 9.10 / 10.70 s, so the effect can be reviewed as
+  one image.
+
+**New backlog ideas (added this week — do not repeat shipped items):**
+1. **Line ticks in the music:** a very quiet tick as each band lights, so the
+   read-along is audible as well as visible (pairs with the existing guess
+   clock; needs a `cues=` argument in `synth_music`).
+2. **Numbers-only walk:** skip straight to the bands that contain digits, for
+   data posts, so the walk matches where the viewer's eye goes.
+3. **Spotlight on the beat card too:** the beat card holds a single number for
+   ~5 s with no motion; the same dim-with-underline could walk its kicker ->
+   value -> label.
+4. **Retention instrumentation:** pull Instagram Insights (`plays`, `reach`,
+   `saved`, `shares`, `ig_reels_avg_watch_time`) per media alongside
+   likes/comments, so future weeks can test a change against watch time
+   instead of guessing from likes alone.
+5. **Hook A/B scoreboard, still unbuilt:** the kinetic hook takes any line, so
+   two hook patterns per week could be logged against saves/sends.
+6. **Devanagari twin walk:** the band detector is language-agnostic, so a
+   Marathi/Hindi term slide would read along the same way (regional-language
+   finance is one of India's fastest-growing categories).
+
+**Metrics table updated:** see the row below.
+
+**Monetization note (suggestion only, nothing implemented):** at 471 Instagram
+and ~1,562 LinkedIn the only sellable asset is a list, and the sharpest version
+this month stays narrow: take the ONE post that already earns saves (the SIP
+maths or the rule-of-72), turn it into a one-page PDF, and put a single Google
+Form (name + WhatsApp) behind it in the IG bio and on the SIP calculator page.
+A 300-person list of people who asked for a SIP checklist is pitchable to a
+newsletter sponsor; 471 followers are not. No spend, no brand contact, nothing
+implemented without Ram's approval.
