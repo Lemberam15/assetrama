@@ -1,11 +1,6 @@
 [
  {
   "date": "30/11/2026",
-  "series": "moneystory",
-  "topic": "MONEY STORY: India's Q2FY27 GDP prints today at 4 PM IST - Reuters' 43-economist poll median 7.6% vs the RBI's own 7.2% October projection for the quarter; Q1 was 7.8%; a strong print revives 50 bps hike talk; MPC 2-4 Dec, 85% of polled economists expect +25 bps to 5.75% (repo 5.50% since 7/10/2026, stance calibrated tightening). Tape into it: Sensex +~900 pts at ~84,240, Nifty 25,848 at 12:00 IST. Tone caution, mood moneystory (paulyudin-motivation). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533059295651786752, IG story https://www.instagram.com/stories/_assetrama/4041643030162860163 (story only, no reel)"
- },
- {
-  "date": "30/11/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: Brent ~$92, down ~18% in November, first monthly fall since June, as Gulf exports recover (Kpler 15 mn bpd Sep-Oct) despite Houthi hits on Jeddah port and two Saudi gas plants; India imports 88% of crude, so $10/bbl is ~$18 bn a year on the import bill; rupee closed 92.3, +2.8% in November, best month since Nov 2018."
  },
@@ -248,5 +243,10 @@
   "date": "12/12/2026",
   "series": "finance101",
   "topic": "FINANCE 101: inflation tolerance band - target 4%, band 2-6%, and the failure clause: three consecutive quarters above 6% forces RBI to report to the government with reasons, remedies and a timeline. Oct 2026 CPI 6.09% (two-year high, first breach in two years); RBI's own 04/12 forecast Q3FY27 6.3%, Q4 6.1%, Q1FY28 5.8% - one quarter short of triggering the letter. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60.5 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, beat = 6.3%. LinkedIn urn:li:ugcPost:7537334031823106048; Instagram REEL https://www.instagram.com/reel/Dg1LIFKoK-G/ + STORY https://www.instagram.com/stories/_assetrama/4050193126901730202 . HQ film videos/121226-finance101-li.mp4, reel videos/121226-finance101.mp4, story videos/121226-finance101-story.mp4."
+ },
+ {
+  "date": "12/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: foreigners sold, domestic money bought the week - week to 11/12/2026: FIIs net sold Rs 1,593.41 crore (snapping a six-week buying streak), DIIs net bought Rs 22,786.27 crore (third straight week), combined +Rs 21,194 crore; on 8/12 FIIs dumped Rs 10,230.39 crore, their biggest single-day sale in two months, and DIIs bought Rs 14,879.40 crore the same day; 11/12 FII -Rs 444.45 cr / DII +Rs 1,272.32 cr; December to date FII -Rs 808.89 cr vs DII +Rs 24,423.84 cr; Nifty +0.86% on the week to 25,921.80 (Friday +0.79%), Sensex +0.96% to 84,605.19, yet 262 of 497 Nifty 500 stocks fell, VIX 14.85 (+2.24%). Tone caution, mood moneystory (paulyudin-motivation). Renderer v2, 60.5 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart (the 11/12 wrap already carried the flow chart). LinkedIn urn:li:ugcPost:7537406669039747072; Instagram STORY ONLY (money story slot) media 17910778428599741. HQ film videos/121226-moneystory-li.mp4, story videos/121226-moneystory-story.mp4."
  }
 ]
