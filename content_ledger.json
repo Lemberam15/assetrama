@@ -1,11 +1,6 @@
 [
  {
   "date": "30/11/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: Brent ~$92, down ~18% in November, first monthly fall since June, as Gulf exports recover (Kpler 15 mn bpd Sep-Oct) despite Houthi hits on Jeddah port and two Saudi gas plants; India imports 88% of crude, so $10/bbl is ~$18 bn a year on the import bill; rupee closed 92.3, +2.8% in November, best month since Nov 2018."
- },
- {
-  "date": "30/11/2026",
   "series": "event",
   "topic": "MARKET ALERT (6:30 PM monitor): Nifty's best month in over six years - Nifty +543.35 pts (+2.12%) to 26,150.55 and Sensex +1,681.76 pts (+2.02%) to 85,021.02 on 30/11/2026, with Nifty +13.44% and Sensex +14.18% for November, its best November in 21 years and Sensex's best month since April 2020; a record ~$16.7 bn (Rs 1.54 trillion) of FPI money came in during November and the Nifty turned marginally positive for 2026 (+0.1%, Sensex -0.2%); Bank Nifty +2.77% to 64,787.15, Nifty Realty +2.73%, PSU Bank +2.70%, MSCI November review buying in the closing auction session. Tone bullish, mood uplifting (clip20-driving-ambition). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533156416019197952, IG reel https://www.instagram.com/reel/DgXffU2MkUf/ + story https://www.instagram.com/stories/_assetrama/4041838203272291895"
  },
@@ -248,5 +243,10 @@
   "date": "12/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: foreigners sold, domestic money bought the week - week to 11/12/2026: FIIs net sold Rs 1,593.41 crore (snapping a six-week buying streak), DIIs net bought Rs 22,786.27 crore (third straight week), combined +Rs 21,194 crore; on 8/12 FIIs dumped Rs 10,230.39 crore, their biggest single-day sale in two months, and DIIs bought Rs 14,879.40 crore the same day; 11/12 FII -Rs 444.45 cr / DII +Rs 1,272.32 cr; December to date FII -Rs 808.89 cr vs DII +Rs 24,423.84 cr; Nifty +0.86% on the week to 25,921.80 (Friday +0.79%), Sensex +0.96% to 84,605.19, yet 262 of 497 Nifty 500 stocks fell, VIX 14.85 (+2.24%). Tone caution, mood moneystory (paulyudin-motivation). Renderer v2, 60.5 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart (the 11/12 wrap already carried the flow chart). LinkedIn urn:li:ugcPost:7537406669039747072; Instagram STORY ONLY (money story slot) media 17910778428599741. HQ film videos/121226-moneystory-li.mp4, story videos/121226-moneystory-story.mp4."
+ },
+ {
+  "date": "12/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS & MARKETS: the Fed's 9 December 25 bps hike to 4.00-4.25% (dot plot median 4.625% end-2027 = at least two more hikes) and a dollar index at a 21-month high of 105.49 with the US 10-year at 4.88% repriced Indian bullion in the week to 11/12: MCX March silver closed Rs 1,53,624 a kg, down Rs 8,755 (-5.4% on the week) from Rs 1,62,379 on 4/12, and MCX February gold Rs 1,27,688 per 10 g, down Rs 2,554 (-2.0%) from Rs 1,30,242; spot gold $3,726.90 an ounce (weekly -1.7%, intraweek low $3,641), spot silver $43.76. The rupee barely moved (92.76 on 10/12, still 4.7% above the 96.96 record low), so the fall is a dollar story, not an India story. Tone bearish, mood solemn (libertybeats-the-saviour), 60.5 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, MCX weekly-change chart (silver -5.4%, gold -2.0%, baseline 0), icons percent/chart/coins, beat -5.4%. LinkedIn urn:li:ugcPost:7537491614487863296; Instagram STORY ONLY (geopolitics slot) https://www.instagram.com/stories/_assetrama/4050507479287985328 . HQ film videos/121226-geopolitics-li.mp4, story videos/121226-geopolitics-story.mp4."
  }
 ]
