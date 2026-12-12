@@ -405,16 +405,66 @@ def chart_panel(img, chart, pal, top, height=188):
 
 
 # ---------------- helpers ----------------
-def wrap(text, font, maxw):
-    words, lines, cur = text.split(), [], ""
-    for w in words:
-        t = (cur + " " + w).strip()
-        if font.getbbox(t)[2] <= maxw or not cur:
-            cur = t
+# v2.12 (12/12/2026): a figure never loses its currency, or its unit, to a
+# line break. Number-legibility guidance for short-form finance is explicit -
+# keep the number and its unit together on one line, and never leave the
+# currency on one line with the amount on the next - because the reader has to
+# stop and re-attach the two at the exact moment the card wants the figure
+# noticed. The greedy wrap broke anywhere, so a real bullion point shipped as
+# "Gold at Rs 1,31,092 per 10 grams and silver at Rs / 1,57,647 a kilogram",
+# with the rupee sign closing line 1 and its amount opening line 2.
+CURRENCY_TOK = {"Rs", "Rs.", "\u20b9", "$", "US$", "\u20ac", "\u00a3",
+                "USD", "EUR", "GBP"}
+UNIT_TOK = {"crore", "crores", "cr", "lakh", "lakhs", "lac", "billion", "bn",
+            "million", "mn", "trillion", "tn", "gram", "grams", "kg", "bps",
+            "paise"}
+
+
+def _has_digit(tok):
+    return any(c.isdigit() for c in tok)
+
+
+def _groups(words):
+    """Token groups that must not be split by a line break: currency + figure,
+    figure + unit (both steps chain, so "Rs 1,57,647 crore" is one group)."""
+    out, i = [], 0
+    while i < len(words):
+        g = [words[i]]
+        while i + 1 < len(words) and (g[-1] in CURRENCY_TOK or
+                                      (_has_digit(g[-1]) and words[i + 1] in UNIT_TOK)):
+            i += 1
+            g.append(words[i])
+        out.append(g)
+        i += 1
+    return out
+
+
+def _greedy(items, font, maxw):
+    """Greedy fill of `items` (each a list of tokens) into `maxw`-wide lines."""
+    lines, cur = [], []
+    for it in items:
+        if font.getbbox(" ".join(cur + it))[2] <= maxw or not cur:
+            cur.extend(it)
         else:
-            lines.append(cur); cur = w
-    if cur: lines.append(cur)
+            lines.append(" ".join(cur)); cur = list(it)
+    if cur:
+        lines.append(" ".join(cur))
     return lines
+
+
+def wrap(text, font, maxw):
+    words = text.split()
+    plain = _greedy([[w] for w in words], font, maxw)
+    groups = _groups(words)
+    if len(groups) == len(words):
+        return plain            # no currency/figure/unit pair: unchanged
+    if any(font.getbbox(" ".join(g))[2] > maxw for g in groups):
+        return plain            # a group wider than the line: leave it greedy
+    kept = _greedy(groups, font, maxw)
+    # line COUNT can never rise, so no block moves and no point starts being
+    # cut differently - if honouring the rule would need another line, the
+    # greedy result wins and the spec renders exactly as it does today.
+    return kept if len(kept) <= len(plain) else plain
 
 
 def wrap_balanced(text, font, maxw):
@@ -447,8 +497,17 @@ def wrap_balanced(text, font, maxw):
     if font.getbbox(lines[1])[2] >= 0.55 * widest:
         return lines
     words = text.split()
+    # v2.12 (12/12/2026): the re-break may not fall inside a currency/figure/
+    # unit group either, or balancing a caption would undo the wrap() rule one
+    # line above it ("Rs 1,272.32 crore" split across the two lines).
+    cuts, acc = set(), 0
+    for g in _groups(words):
+        acc += len(g)
+        cuts.add(acc)
     best = None
     for k in range(1, len(words)):
+        if k not in cuts:
+            continue
         a, b = " ".join(words[:k]), " ".join(words[k:])
         wa, wb = font.getbbox(a)[2], font.getbbox(b)[2]
         if wa > maxw or wb > maxw:
@@ -1025,12 +1084,21 @@ def hook_plan(spec, hf=None):
     hf = hf or F("Bold", 118)
     words = spec["hook"]["line"].split()
     acc_set = set(spec["hook"].get("accent", "").split())
+    # v2.12 (12/12/2026): the hook is number-led by rule, so it is the frame
+    # most likely to hold "Rs 1,35,884 crore" - it wraps through the same
+    # currency/figure/unit groups the slide does, so a 3-7 word hook can never
+    # open a line on a bare "Rs" or on a stranded "crore". Singleton groups
+    # (a hook with no figure pair) take the identical path as before, and the
+    # kinetic hook imports this function, so its settle stays pixel-identical.
+    groups = _groups(words)
+    if any(hf.getbbox(" ".join(g))[2] > W - 132 for g in groups):
+        groups = [[w] for w in words]
     lines, cur = [], []
-    for w in words:
-        if hf.getbbox(" ".join(cur + [w]))[2] <= W - 132 or not cur:
-            cur.append(w)
+    for g in groups:
+        if hf.getbbox(" ".join(cur + g))[2] <= W - 132 or not cur:
+            cur.extend(g)
         else:
-            lines.append(cur); cur = [w]
+            lines.append(cur); cur = list(g)
     lines.append(cur)
     plan, y = [], 470
     for line in lines[:3]:

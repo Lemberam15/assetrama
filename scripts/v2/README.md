@@ -102,6 +102,15 @@ draw an EMPTY circle.
    returned untouched), both lines must still fit the same width, and the font,
    size and start y are unchanged, so no block can move. Write the caption
    normally; the break is automatic.
+10. **A figure keeps its currency and its unit (12/12/2026).** No line break may
+   fall between a currency token and its figure ("Rs / 1,57,647") or between a
+   figure and its unit word ("1,57,647 / crore"), because the reader has to stop
+   and re-attach them at the moment the card wants the figure noticed - the
+   greedy wrap shipped "…and silver at Rs / 1,57,647 a kilogram". Points,
+   subheadline, beat label, send line and the hook all wrap through one shared
+   rule; if honouring it would need an extra line the greedy break is returned
+   instead, so the line COUNT never rises and no block can move or start being
+   cut differently. Write the figure normally; the glue is automatic.
 
 ## Charts
 
