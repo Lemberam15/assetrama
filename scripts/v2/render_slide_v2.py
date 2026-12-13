@@ -984,12 +984,47 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
             ty += 39
         cy += ch + gap
 
+    # v2.13 (13/12/2026): the slide's disclaimer could leave the frame.
+    # A chart-bearing slide ran 24 px past the bottom edge, so the second
+    # compliance line ("Investments carry risk.") shipped cut in half - the
+    # 188 px chart panel sits in the same vertical stack as the question chip,
+    # the CTA, the contact boxes and the disclaimer, and nothing above it can
+    # give way. The stack is now MEASURED before it is drawn: when it would
+    # overrun, the lift comes out of the three gaps under the question chip
+    # (never out of a drawn element's size), and only as a last resort out of
+    # the chart panel's height. Every gap keeps its shipped value when there
+    # is nothing to lift, so a slide that already fitted renders byte-identical.
+    _df = F("Regular", 19)
+    _dl = wrap(spec["disclaimer"], _df, CW + 20)[:2] or [""]
+    _need = (len(_dl) - 1) * 24 + 22          # last baseline + one glyph box
+    _gap_qc, _gap_cc, _gap_cd = 14, 20, 20    # chip(78)->CTA, CTA(92)->contacts, contacts->disclaimer
+    _chart_h = 188
+    _bottom = (cy + (6 + _chart_h if has_chart else 0) + 14 + 78 + _gap_qc
+               + 92 + _gap_cc + 104 + _gap_cd + _need)
+    _lift = _bottom - (H - 12)
+    # The chart panel gives the first 12 px: its 2-3 bar rows stay >= 34 px, so
+    # the 24 px value size of v2.11 is kept. The gaps then give 6/8/8 px, in
+    # that order, and never below 8/12/12 - the question chip must not touch
+    # the CTA pill. Only a still-overflowing spec shrinks the chart further.
+    if _lift > 0 and has_chart:
+        _t = min(_lift, 12); _chart_h -= _t; _lift -= _t
+    if _lift > 0:
+        _t = min(_lift, 6); _gap_qc -= _t; _lift -= _t
+    if _lift > 0:
+        _t = min(_lift, 8); _gap_cc -= _t; _lift -= _t
+    if _lift > 0:
+        _t = min(_lift, 8); _gap_cd -= _t; _lift -= _t
+    if _lift > 0 and has_chart:
+        _t = min(_lift, _chart_h - 150); _chart_h -= _t; _lift -= _t
+    if _lift > 0:
+        print("WARN: slide furniture overruns the frame by %d px - shorten the subheadline" % _lift)
     if has_chart:
-        img = chart_panel(img, spec["chart"], pal, cy + 6)
-        cy += 6 + 188
+        img = chart_panel(img, spec["chart"], pal, cy + 6, _chart_h)
+        cy += 6 + _chart_h
     # fixed furniture: contacts + disclaimer sit at the same spot in every frame
-    qy, by = cy + 14, cy + 14 + 92
-    ky, kh = by + 112, 104
+    qy = cy + 14
+    by = qy + 78 + _gap_qc
+    ky, kh = by + 92 + _gap_cc, 104
     img = glass(img, (M, ky, W / 2 - 12, ky + kh)); d = ImageDraw.Draw(img)
     icon_badge(img, M + 52, ky + kh / 2, "chat", pal); d = ImageDraw.Draw(img)
     d.text((M + 100, ky + 26), "Questions on any topic I cover?", font=F("Medium", 23), fill=(230, 234, 242, 255))
@@ -999,8 +1034,8 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
     d.text((W / 2 + 112, ky + 22), "EDUCATIONAL QUERIES", font=F("Bold", 20), fill=acc + (255,))
     d.text((W / 2 + 112, ky + 46), "9049547427", font=F("Bold", 36), fill=(255, 255, 255, 255))
     df = F("Regular", 19)
-    dy = ky + kh + 20
-    for line in wrap(spec["disclaimer"], df, CW + 20)[:2]:
+    dy = ky + kh + _gap_cd
+    for line in _dl:
         d.text((W / 2, dy), line, font=df, fill=(148, 156, 170, 235), anchor="ma")
         dy += 24
 
