@@ -150,6 +150,21 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
   crore"`). A baseline of 0 draws nothing (a flow from zero needs no caption),
   and a title too long to share the row skips the caption rather than shrinking
   the title - so any chart without a non-zero baseline renders byte-identical.
+- **Two-way panel (14/12/2026):** a bar carrying a minus now POINTS the other
+  way. Every bar used to be sized |value - baseline| and grown to the right of
+  one origin, so on the FII/DII panel - the chart we ship most often - a
+  -10,230 crore outflow drew as a full bar heading the same way as a +14,879
+  crore inflow and only the colour and the printed minus told them apart: the
+  panel read backwards. When the rows sit on BOTH sides of a zero baseline the
+  plot now carries a zero axis at its midpoint, drawn over the bars so it is
+  never covered: positives grow right, negatives grow left, both scaled off the
+  same |delta| maximum, and each value prints at the TIP of its own bar (inside
+  the bar when the bar can hold the type, otherwise just outside that tip -
+  right of a positive bar, left of a negative one). On a 4-6 bar panel the rows
+  are too short for type inside a bar, so those values stay outside the tip.
+  A one-way panel (all positive, or all negative - every index-close chart)
+  keeps the shipped geometry and renders byte-identical, and so does a panel
+  with a non-zero `baseline`. Nothing to set in a spec: write the signs.
 - Use a chart only when the spread is meaningful, roughly every second or third
   post. Never invent a value to fill a bar.
 
