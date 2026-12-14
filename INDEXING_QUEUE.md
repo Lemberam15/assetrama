@@ -41,6 +41,9 @@
 
 ## Requested (this week)
 
+- [14/12/2026] https://lemberam15.github.io/assetrama/articles/what-is-inflation.html
+- [14/12/2026] https://lemberam15.github.io/assetrama/articles/what-is-an-etf.html
+
 - [09/11/2026] https://lemberam15.github.io/assetrama/hra-calculator.html
 - [09/11/2026] https://lemberam15.github.io/assetrama/articles/fd-vs-debt-funds.html
 - [12/10/2026] https://lemberam15.github.io/assetrama/articles/what-is-emi.html
