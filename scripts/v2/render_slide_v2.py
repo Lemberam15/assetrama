@@ -316,19 +316,46 @@ def chart_panel(img, chart, pal, top, height=188):
     # beat figure already uses) so it reads as data, not a highlight block.
     # Purely additive: no bar width, bar origin, label or value position moved.
     track_w = W - M - 300
+    # v2.14 (14/12/2026): a bar carrying a MINUS now points the other way.
+    # Every bar used to be sized |value - baseline| and grown to the RIGHT of
+    # one origin, so on the FII/DII panel - the chart we ship most often, on
+    # every wrap - a -10,230 crore outflow drew as a full bar heading the same
+    # way as a +14,879 crore inflow, and only the colour and the printed minus
+    # told them apart. The panel read backwards. When the rows straddle zero
+    # the plot now carries a zero axis at its midpoint: positives grow right,
+    # negatives grow left, both scaled off the same |delta| maximum, and each
+    # value prints at the tip of its own bar. Only a panel measured from zero
+    # with rows on BOTH sides is re-laid; an all-positive or all-negative
+    # panel (every index-close chart, every one-way flow) keeps the shipped
+    # geometry and renders byte-identical.
+    _bs = float(base) if base is not None else 0.0
+    _dl = [float(b.get("value", 0)) - _bs for b in bars]
+    _mixed = (not _bs and any(x < 0 for x in _dl) and any(x > 0 for x in _dl))
+    _zero_x = M + 120 + track_w // 2
+    _half = track_w // 2
     if bars:
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ld = ImageDraw.Draw(lay)
-        ld.line([(M + 119, y), (M + 119, y + row * len(bars) - 8)], fill=(255, 255, 255, 44), width=2)
+        if not _mixed:
+            ld.line([(M + 119, y), (M + 119, y + row * len(bars) - 8)],
+                    fill=(255, 255, 255, 44), width=2)
         for _i in range(len(bars)):
             _yy = y + _i * row
             ld.rounded_rectangle([M + 120, _yy, M + 120 + track_w, _yy + row - 10], 6,
                                  fill=(255, 255, 255, 13))
         img.alpha_composite(lay); d = ImageDraw.Draw(img)
-    for b in bars:
+    for _bi, b in enumerate(bars):
         v = float(b.get("value", 0))
-        raw = abs(v - (float(base) if base is not None else 0))
-        bw = max(14, int((W - M - 300) * raw / mx))
+        raw = abs(_dl[_bi])
+        bw = max(14, int((_half if _mixed else (W - M - 300)) * raw / mx))
+        # bar span: same origin for every one-way panel (byte-identical), the
+        # zero axis for a two-way one - negatives to its left, positives right
+        if _mixed and _dl[_bi] < 0:
+            _bx0, _bx1 = _zero_x - bw, _zero_x
+        elif _mixed:
+            _bx0, _bx1 = _zero_x, _zero_x + bw
+        else:
+            _bx0, _bx1 = M + 120, M + 120 + bw
         col = (255, 92, 92) if v < 0 else acc
         # v2.2 (28/11/2026): a label was hard-cut at 8 characters with no
         # ellipsis, so "Bank Nifty" shipped as "Bank Nif". It now shrinks to
@@ -344,7 +371,7 @@ def chart_panel(img, chart, pal, top, height=188):
         d.text((M + 26, y + 2), lab, font=lf, fill=(210, 216, 228, 255))
         _deep = pal["deep"] if v >= 0 else (176, 28, 28)
         _bm = Image.new("L", (W, H), 0)
-        ImageDraw.Draw(_bm).rounded_rectangle([M + 120, y, M + 120 + bw, y + row - 10], 6, fill=255)
+        ImageDraw.Draw(_bm).rounded_rectangle([_bx0, y, _bx1, y + row - 10], 6, fill=255)
         _g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         _gd = ImageDraw.Draw(_g)
         _y1 = y + row - 10
@@ -386,21 +413,51 @@ def chart_panel(img, chart, pal, top, height=188):
         _vcap = 24 if row >= 34 else 22
         _vin = False
         _vf = F("Bold", max(17, min(_vcap, row - 4)))
-        if ((M + 132 + bw) + _vf.getbbox(_vtxt)[2] > _vmax
+        if _mixed:
+            # a two-way panel prints its value at the TIP of its own bar:
+            # inside the bar when the bar can hold it, otherwise just outside
+            # that tip (right of a positive bar, left of a negative one)
+            # only when the bar is TALL enough to hold the type: a 6-bar panel
+            # has 12 px bars under an 18 px value, and printing the value
+            # inside one smears it across the row (measured on the 6-bar
+            # sector panel) - those rows keep the value outside the tip
+            if row >= 30 and (_bx1 - _bx0) >= _vf.getbbox(_vtxt)[2] + 24:
+                _vin = True
+        elif ((_bx1 + 12) + _vf.getbbox(_vtxt)[2] > _vmax
                 and bw >= _vf.getbbox(_vtxt)[2] + 24):
             _vin = True
         else:
-            while _vf.size > 17 and (M + 132 + bw) + _vf.getbbox(_vtxt)[2] > _vmax:
+            while _vf.size > 17 and (_bx1 + 12) + _vf.getbbox(_vtxt)[2] > _vmax:
                 _vf = F("Bold", _vf.size - 1)
         _vw = _vf.getbbox(_vtxt)[2]
         if _vin:
-            _vx = M + 132 + bw - _vw - 14
+            # the inside value sits at its documented 14 px inset from the bar's
+            # own end (the shipped arithmetic used M+132, i.e. 2 px past the
+            # bar end, so a one-way panel's inside value shifts 12 px left into
+            # the inset the v2.11 note already promised - the bar, row and label
+            # column do not move)
+            _vx = (_bx0 + 14) if (_mixed and _dl[_bi] < 0) else (_bx1 - _vw - 14)
             _vcol = (255, 255, 255, 255) if v < 0 else on + (255,)
         else:
-            _vx = min(M + 132 + bw, _vmax - _vw)
+            if _mixed and _dl[_bi] < 0:
+                _vx = max(_bx0 - 12 - _vw, M + 124)
+            else:
+                _vx = min(_bx1 + 12, _vmax - _vw)
             _vcol = col + (255,)
         d.text((_vx, y + (row - 10) / 2), _vtxt, font=_vf, fill=_vcol, anchor="lm")
         y += row
+    if _mixed:
+        # the zero axis is drawn LAST: every two-way row starts or ends on it,
+        # so an axis laid down before the bars was covered at every single row
+        # and the midpoint the lengths are measured from was invisible. It now
+        # runs a few pixels past the first and last row and sits over the bar
+        # edges, which is what makes "left = money out, right = money in" read
+        # at a glance. One-way panels never reach this branch.
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(lay).line([(_zero_x, top + 50),
+                                  (_zero_x, top + 56 + row * len(bars) - 6)],
+                                 fill=(255, 255, 255, 92), width=2)
+        img.alpha_composite(lay); d = ImageDraw.Draw(img)
     return img
 
 
