@@ -1,6 +1,11 @@
 [
  {
   "date": "15/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: two IPOs closed the same window with opposite books - Atomberg (Rs 1,329.57 crore, band Rs 120-127) bid 25.4x overall, retail ~40x, GMP Rs 55 (+43%, indicative Rs 182) against OYO/Oravel Stays (Rs 3,350 crore, band Rs 12-13) at just 1.06x overall, retail ~2x, GMP Rs 0.25 (+2%) - both close 5 PM 15/12, allot 16/12, list 18/12. Angle: subscription is a price signal, not a verdict. Tone caution, mood moneystory (paulyudin-motivation), renderer v2, chart 2 bars (times subscribed ~11 AM), 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538495513164144642. Instagram STORY only, no reel (media 17942296881127440). HQ film videos/151226-moneystory-li.mp4, story videos/151226-moneystory-story.mp4."
+ },
+ {
+  "date": "15/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET (8:45 AM) overnight cues into the 9:15 open - Wall St closed red: Dow 48,499.55 (-1.01%), S&P 500 6,984.58 (-1.15%), Nasdaq 23,308.75 (-1.18%) on renewed AI selling after Oracle's beat failed to reassure; Asia followed lower (Nikkei ~58,240 -0.8%, Hang Seng 22,040 -1.3%, Kospi -3.1%); GIFT Nifty ~26,090 against Nifty's 25,931.50 close (Sensex 84,602.55) implies a gap-up on the India-US interim trade deal - 26,000 is the resistance, 25,800 the support. Tone caution, mood geopolitics (mixkit-deep-urban), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. LinkedIn urn:li:ugcPost:7538437954399137792. Instagram STORY only, no reel (media 18023156921974477). HQ film videos/151226-premarket-li.mp4, story videos/151226-premarket-story.mp4."
  },
@@ -243,10 +248,5 @@
   "date": "10/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET OVERNIGHT CUES: the Fed hiked 25 bps to 4.00-4.25% (unanimous 12-0) and pencilled two more hikes for 2027, yet Wall Street closed flat after a ~600-point Dow swing - Dow 50,735.17 (-3.63, -0.01%), S&P 500 7,258.07 (+0.99, +0.01%), Nasdaq 24,063.38 (+37.28, +0.16%). Asia green (Nikkei ~59,637 +0.5%, Hang Seng 22,514 +0.3%, Kospi +1.7%) while GIFT Nifty sat soft near 25,930 against Nifty's 25,963.35 close and Sensex 84,512.45; levels: resistance 26,000 (heaviest call OI) then 26,150, support 25,800 then 25,700. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart (varied). Instagram story only. LinkedIn urn:li:ugcPost:7536627356719996928"
- },
- {
-  "date": "11/12/2026",
-  "series": "finance101",
-  "topic": "PRE-MARKET OVERNIGHT CUES: Wall Street's worst day since 5 November - Dow 49,148.59 (-1,586.58, -3.13%), S&P 500 7,046.57 (-211.50, -2.91%), Nasdaq 23,334.34 (-729.04, -3.03%) - on AI-infrastructure funding fears (Nscale halted a West Virginia data centre tied to Anthropic) plus a 3.7% y/y November CPI; Asia followed (Kospi down over 4%, Nikkei -2.75%) and GIFT Nifty sat near 25,623 against Nifty's 25,719.45 close (-243.90, -0.94%) and Sensex 83,839.77 (-672.68, -0.80%); levels: support 25,650 (20-DMA) then 25,500, resistance 25,900 then 26,000. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. Instagram story only (no reel per cadence) media 18074127890685550. LinkedIn urn:li:ugcPost:7536989377487466496. HQ film videos/111226-premarket-li.mp4, story videos/111226-premarket-story.mp4."
  }
 ]
