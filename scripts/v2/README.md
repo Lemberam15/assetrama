@@ -107,10 +107,24 @@ draw an EMPTY circle.
    figure and its unit word ("1,57,647 / crore"), because the reader has to stop
    and re-attach them at the moment the card wants the figure noticed - the
    greedy wrap shipped "…and silver at Rs / 1,57,647 a kilogram". Points,
-   subheadline, beat label, send line and the hook all wrap through one shared
-   rule; if honouring it would need an extra line the greedy break is returned
-   instead, so the line COUNT never rises and no block can move or start being
-   cut differently. Write the figure normally; the glue is automatic.
+   subheadline, beat label, send line, the hook AND the headline all wrap
+   through one shared rule; if honouring it would need an extra line the greedy
+   break is returned instead, so the line COUNT never rises and no block can
+   move or start being cut differently. Write the figure normally; the glue is
+   automatic.
+   **The headline is glued too (15/12/2026).** The headline has its own break
+   logic (`fit_lines`, the accent split, the stub rebalance) and it was the one
+   block the 12/12 rule never reached, so a wrap spec shipped "A flat close,
+   but Rs / 2,554 crore came in" - the rupee token closing line 1, its amount
+   opening line 2, on the LARGEST type on the card and on the figure the post
+   is about (and "FIIs sold Rs 10,230 / crore in one session" stranded the
+   unit). All three headline passes now break only on a `_groups()` boundary:
+   an accent split that would cut a currency/figure/unit pair is dropped, and
+   the stub rebalance only considers legal cuts. A headline whose break was
+   already legal keeps its exact break, size and pixels; if no legal two-line
+   split fits at any size the old result is kept, so nothing can move on its
+   own. Measured on 7 headline shapes: 5 byte-identical, 2 differ only inside
+   the headline band (y 196-337), nothing below y 460 moves.
 
 ## Charts
 

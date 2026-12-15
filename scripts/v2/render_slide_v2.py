@@ -701,10 +701,17 @@ def icon_badge(img, cx, cy, kind, pal):
         d.ellipse([cx - 3, cy + 9, cx + 3, cy + 15], fill=wht)
 
 # ---------------- render ----------------
-def fit_lines(words, maxw, style, size, minimum=44):
-    """pick the split (and size) that keeps 2 balanced lines inside maxw"""
+def fit_lines(words, maxw, style, size, minimum=44, cuts=None):
+    """pick the split (and size) that keeps 2 balanced lines inside maxw
+
+    v2.15 (15/12/2026): `cuts` limits the candidate break points, so the
+    headline can be laid out without splitting a currency/figure/unit group.
+    None (the default) keeps the old every-boundary behaviour.
+    """
     best = None
     for k in range(1, len(words)):
+        if cuts is not None and k not in cuts:
+            continue
         l1, l2 = " ".join(words[:k]), " ".join(words[k:])
         s = size
         while s >= minimum:
@@ -868,9 +875,34 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
     words = head.split()
     hiwords = hi.split() if hi else []
     hset = [h.strip(".,:;?!") for h in hiwords]
+    # v2.15 (15/12/2026): the headline keeps a figure with its currency and unit.
+    # The 12/12/2026 glue rule ("a figure never loses its currency or its unit
+    # to a line break") was wired into wrap()/wrap_balanced() - the points, the
+    # subheadline, the beat label, the send line and the hook - but the
+    # HEADLINE has its own break logic (fit_lines, the accent split, the stub
+    # rebalance) and never saw it, so a real wrap spec shipped
+    # "A flat close, but Rs / 2,554 crore came in": the rupee token closing
+    # line 1 and its amount opening line 2, on the LARGEST type on the card and
+    # on the one figure the post is about. The headline now breaks only on a
+    # `_groups()` boundary. A headline whose break is already legal keeps its
+    # exact break, size and pixels, and if no legal two-line split fits at any
+    # size the old result is kept, so nothing can move on its own.
+    _cuts, _acc = set(), 0
+    for _g in _groups(words):
+        _acc += len(_g)
+        _cuts.add(_acc)
+    _cuts.discard(len(words))
     l1, l2, size = fit_lines(words, CW, "Bold", 68)
+    if l2 and len(l1.split()) not in _cuts:
+        _gl1, _gl2, _gls = fit_lines(words, CW, "Bold", 68, cuts=_cuts)
+        if _gl2:
+            print("note: headline break moved off a currency/figure split (%r / %r -> %r / %r)"
+                  % (l1, l2, _gl1, _gl2), file=sys.stderr)
+            l1, l2, size = _gl1, _gl2, _gls
     if hiwords:
         k = next((i for i, w in enumerate(words) if w.strip(".,:;?!") == hset[0]), None)
+        if k is not None and k not in _cuts:
+            k = None          # the accent split would cut a currency/figure pair
         if k:
             c1, c2 = " ".join(words[:k]), " ".join(words[k:])
             for s in range(68, 47, -2):
@@ -898,7 +930,7 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
             _w1, _w2 = f.getbbox(l1)[2], (f.getbbox(l2)[2] if l2 else 0)
             if _w2 and min(_w1, _w2) < 0.55 * max(_w1, _w2):
                 _best = None
-                for _k in range(1, len(words)):
+                for _k in sorted(_cuts):
                     _a, _b = " ".join(words[:_k]), " ".join(words[_k:])
                     _wa, _wb = f.getbbox(_a)[2], f.getbbox(_b)[2]
                     if _wa > CW or _wb > CW:
