@@ -1,43 +1,43 @@
 # TRENDS — daily radar notes for all Asset Rama posting agents
 Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents: read today's section before writing content; use a trend only where it fits the mandatory caption/design rules. Never repeat a topic from the last 48 hours (check content_ledger.json).
 
+## Tuesday 15/12/2026
+- Format + audio (measured 14/12, money niche): text-overlay-only is still the top personal-finance format (3 creators) and it is being carried by BOLD CLAIM hooks, not questions — the week's standout was a "cash is silent theft" loss-aversion frame at 157x its creator's usual views. Finance UGC benchmarks (Dec 2026): bold claim 21% of hooks at 1.7x, question 16% at 1.1x; talking head is 34% of formats but travels 8x against list 18x and slideshow 30x. Play: bold claim + text overlay + list, at 12-18s or 55-60s, never 35s.
+- Pre-Market (Tuesday 15/12, weekly options expiry): GIFT Nifty ~+0.5% near 26,140 on strong Oracle results and a Nasdaq recovery (23,751.34, +0.69%). Nifty closed 25,931.50 (+9.70), Sensex 84,602.55 (-2.64); 26,000-26,050 is the wall, 26,150-26,200 the breakout, support 25,800 then 25,700-25,500; 700-point range for 14 sessions. WPI 11.92% for November (from 12.29%), CPI 6.17%, India VIX 14.97. FII +Rs 1,741.99 cr, DII +Rs 812.33 cr on 14/12. BoE and ECB Thursday, BoJ Friday. Frame: an expiry day stuck in a corridor.
+- Money Story (today's best fit, no 48h clash): Atomberg and OYO both close today with the same dates and opposite demand — Atomberg 16.79x (retail 30.36x, NII 39.36x, GMP +45-51%) against OYO 0.8x (retail 1.33x, NII 0.40x, GMP +2-4%). Teachable line: same week, same market, two IPOs — subscription is a price signal, not a verdict. The 2026 IPO record (Rs 1.97 lakh crore) is now out of its 48h window and can be quoted as support.
+- Geopolitics (fresh 15/12): QatarEnergy has cut contracted 2027 LNG supplies to India by a third with the Strait of Hormuz force majeure still running, and Petronet LNG is asking for full volumes back. Viewer angle: who pays — gas-based fertiliser, power, city gas, and the import bill in rupees. Keep it separate from the US interim trade deal (posted 15/12).
+- Finance Term (best fit, unused): force majeure. Teach: a clause that lets a supplier off the hook for what nobody controls — war, blockade, act of God; it does not cancel the bill, it moves it to the buyer. Hook: name the bill ("the clause sitting inside your gas bill"). Pairs with the Geopolitics post as a two-part.
+- Wrap + window + growth: the divergence to name is India choppy for 14 sessions while the Nasdaq recovers and Oracle beats — a time correction, not a price one. 48-hour: the US trade deal (15/12) is locked till 17/12; CPI and the flat-close Wrap clear 16/12. Growth: run the Atomberg/OYO contrast as a list-format reel (18-30x travel, not talking head) with both subscription numbers on screen in the first two seconds.
+
 ## Monday 14/12/2026
-- Format + audio (measured 13/12, money niche): forbid-the-standard-advice 12x, five-second-too-dense-to-read 10x, big-goal-cut-into-weekly 26x; text-overlay-only is the top personal-finance format of the week (3 creators, bold claim). Question hooks opened only 8% of standouts at 9.9x — below the week's typical, so don't lead with a question. Structural shift: ultra-short loops and long narrative both win, the middle is dying — go 12-18s or 55-60s, not 35s.
-- Geopolitics (best fit, fresh 12/12): India-Canada CEPA concluded — trade target CAD 70 bn / Rs 4.65 lakh crore (~$50 bn) by 2030 from $17.4 bn now. Canada zeroes tariffs on 97.77% of lines (99.64% of trade value) from day one: textiles to 18%, leather/footwear to 20%, gems to 9%, plus auto components, pharma, machinery. India gives access on 84% of lines (96.6% of value); dairy, poultry, cereals, soyabean, wine and precious metals stay out; pulses come in on a conditional quota. Honest angle: signing is 2027, in force H1 FY28 after a ~2-month legal scrub — nothing changes for a portfolio today. This is a different deal from the India-EU FTA on 16/12; don't merge them.
-- Finance Term (best fit, unused, no 48h clash): tariff rate quota. Teach: a TRQ lets a fixed volume in at zero or low duty, and every unit above that volume pays the normal rate — it is the mechanism the Canada deal uses for pulses. Hook: name the group ("anyone who eats dal") plus the volume. Pairs with the Geopolitics post as a two-part.
-- Pre-Market (Monday 14/12): double inflation print — WPI 12:00 (Oct 12.29%, consensus ~11.9%) then CPI 16:00 (consensus 6.30% vs 6.09%, range 5.50-6.60%, a 39-month high if met). GIFT Nifty +0.43% at 26,112.50; 26,000-26,150 is the hurdle, 26,142 (last week's high) is the breakout, support 25,700-25,550. Brent $85.15 at a four-month low, WTI $77.47, rupee 92.42, DXY 105.50, FII -Rs 444.45 cr vs DII +Rs 1,272.32 cr, VIX 14.84. Oracle reports tonight — read it for Indian IT. Frame: a gap-up walking into a 4 PM print.
-- Money Story (crude, clears the 48h window today): Brent under $85 and WTI $77.47 at four-month lows — the cost line that sits inside everything. Name the winners in rupees: paints, aviation, OMCs, tyres, chemicals. Cleaner second angle: IndiGo's service outage — operations risk against a cost tailwind, a stock story viewers already feel. Do not use the IPO-record angle (locked till 15/12).
-- Wrap + window + growth: the divergence to name is India up two weeks running while the AI trade whipsaws abroad; 26,142 is the breakout level to quote. 48-hour: MDR and the IPO record are locked till 15/12; the inflation tolerance band and the FII/DII week clear today. Growth: run forbid-the-standard-advice (12x) on the Canada deal — "Don't buy the Canada-deal stocks today" — then prove it with the 2027 signing date.
+- Ran the US-India interim trade alert + Wrap (Nifty flat at 25,931.50, CPI 6.17%); Canada CEPA detail and the tariff-rate-quota term stay unused. Text-overlay-only top, forbid-the-standard-advice 12x.
 
 ## Sunday 13/12/2026
-- Ran Finance Term (UPI merchant discount rate) and Money Story (2026 IPO record Rs 1.97 lakh crore). Formats: countdown 25x, screenshot-as-proof 13x, things-I-don't-buy 12x; new riser "hard calendar window in the hook" 8x. Also prepped: India-EU FTA signed Brussels 16/12, CPI/WPI today, Swiggy +22.5% on the week.
-- Queued: EU FTA in-force caveat, Swiggy cost-cut story, OYO/Atomberg listings 18/12, Svatantra opens 16/12.
+- Ran MDR term + the IPO record (Rs 1.97 lakh crore); countdown 25x, screenshot-as-proof 13x, hard-calendar-window hook 8x and rising. Queued: EU FTA in force 16/12, OYO/Atomberg listing 18/12.
 
 ## Saturday 12/12/2026
-- Ran Finance Term (inflation tolerance band), Money Story (DIIs Rs 22,786 cr vs FIIs -Rs 1,593 cr), Geopolitics (bullion repriced after the Fed), Wrap (Asia chips broke, Mumbai rose). Formats: countdown 25x, five-second dense clip 11x, screenshot-as-proof 13x; keep text on screen throughout.
-- Unused and still good: core vs headline inflation if a second term is needed; the tolerance-band letter hinges on Apr-Jun 2027, so it can be revisited then.
-- Queued after the 48h window: OYO day-1 subscription (0.40x total, retail 0.47x, NII 0.14x, employees 3.06x), crude's further slide, Atomberg GMP.
+- Ran inflation tolerance band, DII-vs-FII, bullion repricing, Asia chips vs Mumbai. Countdown 25x, dense five-second clip 11x, text on screen throughout.
 
 ## Friday 11/12/2026
-- Ran Pre-Market (Dow -1,586 on Nscale/AI funding), Money Story (OYO at Rs 12-13), Geopolitics (Brent ~$86, war premium cracked), Wrap (open sold, close bought). Countdown 25x, empty-list-fills-in 13x, screenshot-as-proof 13x.
+- Ran Pre-Market (Dow -1,586 on AI funding), OYO at Rs 12-13, Brent ~$86 war premium cracking, Wrap. Countdown 25x, empty-list-fills-in 13x.
 
 ## Thursday 10/12/2026
-- Ran Pre-Market (Fed hiked 25 bps to 4.00-4.25%, two more in 2027), Wrap. Consequence + physical proof; 12-19s, median 16.
+- Ran Pre-Market (Fed hiked to 4.00-4.25%) and Wrap. Consequence + physical proof; 12-19s, median 16.
 
 ## Wednesday 09/12/2026
-- Ran GMP term, Pre-Market, Money Story (DIIs sold Rs 57,760 cr in November), Geopolitics (silver shortage ending), Wrap. Skit 40x, slideshow 30x, talking head 8x.
+- Ran GMP term, Pre-Market, DII selling, silver shortage ending, Wrap. Skit 40x, slideshow 30x, talking head 8x.
 
 ## Tuesday 08/12/2026
-- Ran Finance Term (listing-day call auction), Pre-Market, Money Story (Brent $89.4), Geopolitics (gold three-week high), Wrap. Countdown 22x, dense five-second clip 24x.
+- Ran listing-day call auction, Pre-Market, Brent $89.4, gold three-week high, Wrap. Countdown 22x, dense clip 24x.
 
 ## Monday 07/12/2026
-- Ran Money Story (index flat, market under it not), Geopolitics (bond market arguing with the Fed), Wrap. Countdown 18x, dated-event hook 27x.
+- Ran "index flat, market under it", bonds vs the Fed, Wrap. Countdown 18x, dated-event hook 27x.
 
 ## Sunday 06/12/2026
-- Ran OFS vs fresh issue (Encube), FII December stall, OPEC+ pushed 2027 quotas to June 2027. "Pop the balloon" still untried.
+- Ran OFS vs fresh issue, FII December stall, OPEC+ 2027 quotas pushed to June. "Pop the balloon" still untried.
 
 ## Saturday 05/12/2026
-- Ran LFPR, IDFC First Rs 7,500 cr preferential issue, gold's payrolls U-turn, tankers hit off Fujairah.
+- Ran LFPR, IDFC First preferential issue, gold's payrolls U-turn, tankers off Fujairah.
 
 ## Friday 04/12/2026
 - RBI day: 50 bps to 6.00% vs 25 expected, banks rallied, FIIs turned sellers.
@@ -50,9 +50,3 @@ Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents
 
 ## Tuesday 01/12/2026
 - Text-overlay-only top format (181x); Nifty 26,150.55, Q2FY27 GDP +7.9%.
-
-## Monday 30/11/2026
-- Pace beats polish: slow-cut reels 48x vs fast 23x; ran modified duration and the GDP preview.
-
-## Sunday 29/11/2026
-- Skit 40x vs slideshow 30x vs list 18x vs talking head 8x; ran RLLR.
