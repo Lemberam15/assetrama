@@ -1,10 +1,5 @@
 [
  {
-  "date": "15/12/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (6:30 AM monitor): India and the US announced the substantial conclusion of negotiations for an Interim Bilateral Trade Agreement at the G20 summit in Miami on 14/12/2026 - eligible Indian goods to face a 17% US tariff once in force, below 18% for Bangladesh and Indonesia and 20% for Vietnam and China; 1,850+ product categories worth about $16 billion (Rs 1.48 lakh crore) exempt from the extra tariff (diamonds, cotton dresses, machinery, toys, leather, carpets); target $500 billion annual trade by 2030 from about $240 billion now; generic drugs keep duty-free access, additional Section 232 tariffs removed on certain aircraft and parts, auto parts get a tariff-rate quota; sensitive dairy, cereals, soy, maize, ethanol and GM food shielded; not yet in force - legal scrubbing and domestic approvals 2-3 months, USTR Section 301 decision pending. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7538409297001541632, IG reel https://www.instagram.com/reel/Dg80VbAOIh9/ + story https://www.instagram.com/stories/_assetrama/4052344200468053775"
- },
- {
   "date": "14/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 84,602.55 (-2.64 pts, flat) and Nifty 25,931.50 (+9.70 pts, +0.04%) on 14/12/2026 - a flat close after the Sensex fell 507 pts to 84,098 intraday and was bought back; IT, PSU banks and FMCG sold, pharma and financials held; FIIs net bought Rs 1,741.99 crore and DIIs Rs 812.33 crore (NSE provisional cash, Rs 2,554 crore together); November CPI 6.17% (October 6.09%), food 9.04%, second month above the 6% band. Tone caution, mood calm (mixkit-deep-urban), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7538253157987020802, IG reel https://www.instagram.com/reel/Dg7tf1XzfvA/"
@@ -248,5 +243,10 @@
   "date": "16/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: Tier 1 capital and the CRAR rule - a lender's fresh issue is raw material, not capex. Svatantra Microfin's Rs 2,115 cr IPO (Rs 1,365 cr fresh + Rs 750 cr OFS) opened 16/12 at Rs 104-110, closes 18/12, Rs 10,200 cr valuation; RHP says net proceeds go to augmenting the Tier I capital base for onward lending. RBI: banks hold minimum CRAR 9% of RWAs (CET1 5.5%, Tier 1 7.0%, total 9.0%) plus 2.5% capital conservation buffer = 11.5%; NBFC-MFI minimum CRAR 15% with Tier 1 7.5%. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook SFX, chart = capital ladder. LinkedIn urn:li:ugcPost:7538783181727100928, IG reel https://www.instagram.com/reel/Dg_eH-ghiva/, IG story 4053091248805473788"
+ },
+ {
+  "date": "16/12/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET: Overnight global cues 16/12/2026 - Dow -786.04 (-1.62%) to 47,713.51, S&P 500 -91.12 (-1.30%) to 6,893.46, Nasdaq -202.32 (-0.87%) to 23,106.43; Dow and Nasdaq now negative for 2026 (first Dow close below its 2026 start since 10/04). Asia sold: Nikkei -1.9% (~57,096), Hang Seng -1.44% (21,808), Kospi -2.29%; GIFT Nifty ~25,847, -179.5 pts (-0.69%) vs the Nifty futures close -> gap-down open. Nifty prev close 25,900.60 (-30.90), Sensex 84,459.91 (-142.64); support 25,800 then 25,700-25,600, resistance 26,000 then 26,100; India VIX 14.24 (-5%). Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = 3 US index % moves. LinkedIn urn:li:ugcPost:7538800108256092160, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4053124714724603973. HQ film videos/161226-premarket-li.mp4, story videos/161226-premarket-story.mp4."
  }
 ]
