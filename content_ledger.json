@@ -1,10 +1,5 @@
 [
  {
-  "date": "14/12/2026",
-  "series": "finance101",
-  "topic": "MARKET WRAP: Sensex 84,602.55 (-2.64 pts, flat) and Nifty 25,931.50 (+9.70 pts, +0.04%) on 14/12/2026 - a flat close after the Sensex fell 507 pts to 84,098 intraday and was bought back; IT, PSU banks and FMCG sold, pharma and financials held; FIIs net bought Rs 1,741.99 crore and DIIs Rs 812.33 crore (NSE provisional cash, Rs 2,554 crore together); November CPI 6.17% (October 6.09%), food 9.04%, second month above the 6% band. Tone caution, mood calm (mixkit-deep-urban), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7538253157987020802, IG reel https://www.instagram.com/reel/Dg7tf1XzfvA/"
- },
- {
   "date": "13/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: India's IPO fundraising hit a record Rs 1.97 lakh crore ($21.3 bn) in 2026, a third straight annual high and past 2025's Rs 1.95 lakh crore (Bloomberg data) - Jio Platforms' Rs 30,188 crore was the largest Indian IPO ever, 33 of 38 big IPOs trade above offer price, 116 companies approved and 90 awaiting clearance; Svatantra Microfin opens 16/12 at Rs 104-110 (lot 136 = Rs 14,960 retail minimum), lists 23/12. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7537770375439544320, IG story https://www.instagram.com/stories/_assetrama/4051065218577376294"
@@ -248,5 +243,10 @@
   "date": "16/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET: Overnight global cues 16/12/2026 - Dow -786.04 (-1.62%) to 47,713.51, S&P 500 -91.12 (-1.30%) to 6,893.46, Nasdaq -202.32 (-0.87%) to 23,106.43; Dow and Nasdaq now negative for 2026 (first Dow close below its 2026 start since 10/04). Asia sold: Nikkei -1.9% (~57,096), Hang Seng -1.44% (21,808), Kospi -2.29%; GIFT Nifty ~25,847, -179.5 pts (-0.69%) vs the Nifty futures close -> gap-down open. Nifty prev close 25,900.60 (-30.90), Sensex 84,459.91 (-142.64); support 25,800 then 25,700-25,600, resistance 26,000 then 26,100; India VIX 14.24 (-5%). Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = 3 US index % moves. LinkedIn urn:li:ugcPost:7538800108256092160, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4053124714724603973. HQ film videos/161226-premarket-li.mp4, story videos/161226-premarket-story.mp4."
+ },
+ {
+  "date": "16/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: Nifty IT fell 2.46% to 33,034 by 11:37 AM IST on 16/12/2026, worst sector and fourth straight fall, all 10 stocks red (HCL Tech -3.7%, Infosys and LTM about -3%). Rupee at 92 to the dollar from about 97 in mid-October (roughly 5% stronger) and Jefferies' rule that every 1% of rupee strength takes 2-4% off FY28 EPS for large IT and 3.5-5% for midcaps. Jefferies cut IT to underweight after a 32% rally from early July; CLSA downgraded five names (TCS, Infosys, HCL Tech, Tech Mahindra, Persistent). Nifty 25,755 (-0.56%), Sensex 83,899 (-0.66%), India VIX 14.51 (+1.8%). Tone bearish, mood solemn (libertybeats-the-saviour), renderer v2, no chart, 60 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538857588449402880, IG story only (no reel) media 18119649011187604 https://www.instagram.com/stories/_assetrama/4053239269817615971. HQ film videos/161226-moneystory-li.mp4, story videos/161226-moneystory-story.mp4."
  }
 ]
