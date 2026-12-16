@@ -179,6 +179,19 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
   A one-way panel (all positive, or all negative - every index-close chart)
   keeps the shipped geometry and renders byte-identical, and so does a panel
   with a non-zero `baseline`. Nothing to set in a spec: write the signs.
+- **Gray-first bars (16/12/2026):** the panel now has a focal point. Every bar
+  used to draw at full accent saturation, so a 3-bar chart read as three equally
+  heavy bricks and the reader had to compare lengths to find the story - 2026
+  data-slide practice is "start in gray, highlight only the key data point", and
+  v9's renderer has shipped it since v34. The KEY row (largest |value -
+  baseline|) keeps the full tone gradient; every supporting bar is blended 62 %
+  toward the panel's own track colour (same hue, stepped back by LIGHTNESS,
+  lightened until it still clears WCAG 2.2's 3:1 against the track) so it can
+  never fade away. A loss stays red, a gain stays green - only the fill steps
+  back, no bar, label, value, row or geometry moves, and a single-bar chart
+  (its only bar is the key bar) renders byte-identical. On a panel where the
+  largest flow is not the story (FII/DII), mark the story row with `"key": true`
+  on that bar.
 - Use a chart only when the spread is meaningful, roughly every second or third
   post. Never invent a value to fill a bar.
 
