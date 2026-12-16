@@ -1,15 +1,5 @@
 [
  {
-  "date": "13/12/2026",
-  "series": "finance101",
-  "topic": "FINANCE TERM: MDR (merchant discount rate) on UPI - 0.4% on eligible merchant payments above Rs 2,000, capped at Rs 300, Rs 5 flat on essentials, paid by the merchant and never the customer; 15 Oct start deferred, reports on 3-4/12 point to 1 April 2027, no NPCI date notified (NPCI: ~96% of P2M volume stays outside)"
- },
- {
-  "date": "30/11/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (6:30 PM monitor): Nifty's best month in over six years - Nifty +543.35 pts (+2.12%) to 26,150.55 and Sensex +1,681.76 pts (+2.02%) to 85,021.02 on 30/11/2026, with Nifty +13.44% and Sensex +14.18% for November, its best November in 21 years and Sensex's best month since April 2020; a record ~$16.7 bn (Rs 1.54 trillion) of FPI money came in during November and the Nifty turned marginally positive for 2026 (+0.1%, Sensex -0.2%); Bank Nifty +2.77% to 64,787.15, Nifty Realty +2.73%, PSU Bank +2.70%, MSCI November review buying in the closing auction session. Tone bullish, mood uplifting (clip20-driving-ambition). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533156416019197952, IG reel https://www.instagram.com/reel/DgXffU2MkUf/ + story https://www.instagram.com/stories/_assetrama/4041838203272291895"
- },
- {
   "date": "30/11/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 85,021.02 (+1,681.76 pts, +2.02%) and Nifty 26,150.55 (+543.35 pts, +2.12%) on 30/11/2026, best close in 11 months; FIIs net bought Rs 6,305.37 crore in cash and DIIs net sold Rs 2,305.55 crore (NSE provisional); Bank Nifty +2.77% to 64,787.15, ICICI Bank +4.39% top Sensex gainer"
@@ -253,5 +243,10 @@
   "date": "16/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 83,537.32 (-922.59 pts, -1.09%) and Nifty 25,666.70 (-233.90 pts, -0.90%) on 16/12/2026, a second straight fall led by Nifty PSU Bank 9,231.45 (-3.75%) and Nifty IT 32,949.80 (-2.71%), with Nifty FMCG the only sector green (+0.28%); DIIs net sold Rs 426.36 crore (bought 16,890.94, sold 17,317.30) while FIIs net bought Rs 1,984.41 crore (bought 15,165.96, sold 13,181.55) - a third straight session of FII buying into a falling market; both from NSE provisional cash-market data. Tone bearish, mood tense (geronic-the-punisher). Renderer v2 with a two-way FII/DII chart (baseline 0), 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538977847948754945, IG reel https://www.instagram.com/reel/DhA2mx4v68k/, IG story 18120890276520473"
+ },
+ {
+  "date": "16/12/2026",
+  "series": "event",
+  "topic": "MARKET ALERT: India and the EU signed the world's largest free trade agreement in Brussels on 16/12/2026 (signed ~20:35-20:47 IST) - a free trade zone of about 2 billion people and a quarter of world GDP. EU eliminates duties immediately on 90.7% of India's exports by value (70.4% of tariff lines) and covers 99.5% within 7 years; India's offer covers 97.5% of EU export value (30.6% immediate, 63.1% phased, ~93% by year 10), opening cars, machinery, chemicals, pharma and wine (wine 150% to 20-30% after 7 years, olive oil 40% to 0). No relief won on the EU carbon tax CBAM; ratification takes 3-4 months, so implementation lands in 2027. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel), renderer v2, 60 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. LinkedIn urn:li:ugcPost:7539013403445534720, IG reel https://www.instagram.com/reel/DhBG6HXMhRr/, IG story 4053551834082910398. HQ film videos/161226-event-li.mp4."
  }
 ]
