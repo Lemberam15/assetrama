@@ -269,6 +269,48 @@ def festival_layer(img, spec):
 
 
 
+# ---- v2.16 (16/12/2026): gray-first bar hierarchy in the chart panel ----
+# 2026 data-slide practice is one sentence: "start in gray, highlight only the
+# key data point" - salience is RELATIVE, so a panel where every bar is equally
+# vivid has no focal point and the reader has to compare lengths to find the
+# story. v9's render_slide.py has shipped this since v34 (27/10/2026); the v2
+# glass panel never carried it, so every v2 chart drew all its bars at full
+# accent saturation. mute_bar() blends a supporting bar toward the panel's own
+# track colour - same hue, lower lightness, so the hierarchy reads by LIGHTNESS
+# (which survives video compression and colour-vision deficiency) - and steps
+# the blend back up until the bar still clears WCAG 2.2's 3:1 non-text contrast
+# against that track, so a supporting bar can never fade away.
+# Only the bar FILL changes: no bar, label, value, row or geometry moves, the
+# values keep their semantic colour (a loss stays red), and a single-bar chart
+# (its only bar IS the key bar) renders byte-identical.
+BAR_TRACK_V2 = (38, 40, 45)     # the glass track over the plate, sampled 16/12
+
+
+def _rel_lum(c):
+    def f(v):
+        v = v / 255.0
+        return v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+    return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2])
+
+
+def _contrast(a, b):
+    la, lb = _rel_lum(a), _rel_lum(b)
+    hi, lo = max(la, lb), min(la, lb)
+    return (hi + 0.05) / (lo + 0.05)
+
+
+def mute_bar(col, track=BAR_TRACK_V2, frac=0.62, min_contrast=3.0):
+    """A supporting (non-key) bar colour: same hue, stepped back toward the
+    track, lightened until it clears min_contrast against it (never invisible).
+    Mirrors the v34 helper in render_slide.py so the v9 and v2 charts agree."""
+    f = frac
+    while True:
+        c = tuple(int(round(f * col[i] + (1 - f) * track[i])) for i in range(3))
+        if _contrast(c, track) >= min_contrast or f >= 0.98:
+            return c
+        f = min(0.98, f + 0.02)
+
+
 def chart_panel(img, chart, pal, top, height=188):
     """branded horizontal-bar panel: title + 2-6 bars, negatives red"""
     acc, on = pal["accent"], pal["on"]
@@ -279,6 +321,17 @@ def chart_panel(img, chart, pal, top, height=188):
            fill=(198, 206, 220, 255))
     bars = chart.get("bars", [])[:6]
     base = chart.get("baseline")
+    # v2.16: the KEY row is the largest move in the panel (|value - baseline|),
+    # the same rule render_slide.py uses - it is the bar the panel is about,
+    # and it is the only one that stays at full saturation.
+    # A spec may name the story row with `"key": true` on that bar - on a
+    # FII/DII panel the largest flow is often NOT the figure the post is about.
+    # Nothing to set normally: without the flag the largest move wins.
+    _dl0 = [abs(float(_b.get("value", 0)) - (float(base) if base is not None else 0))
+            for _b in bars]
+    _key_i = next((_j for _j, _b in enumerate(bars) if _b.get("key")), -1)
+    if _key_i < 0 and _dl0:
+        _key_i = max(range(len(_dl0)), key=lambda _j: _dl0[_j])
     # v2.10 (10/12/2026): the axis origin is now PRINTED. With a `baseline`,
     # every bar is sized as |value - baseline|, so three index closes around
     # 85,000 drew as one stub and two full bars and the panel read "Sensex is
@@ -357,6 +410,10 @@ def chart_panel(img, chart, pal, top, height=188):
         else:
             _bx0, _bx1 = M + 120, M + 120 + bw
         col = (255, 92, 92) if v < 0 else acc
+        # v2.16: a supporting bar steps back; the key bar keeps full saturation.
+        # `col` itself is untouched, so every printed value keeps its semantic
+        # colour (accent for a gain, red for a loss) exactly as shipped.
+        _bcol = col if _bi == _key_i else mute_bar(col)
         # v2.2 (28/11/2026): a label was hard-cut at 8 characters with no
         # ellipsis, so "Bank Nifty" shipped as "Bank Nif". It now shrinks to
         # 17 px, then ellipsizes, and the 8-char cut is gone.
@@ -370,6 +427,7 @@ def chart_panel(img, chart, pal, top, height=188):
             lab = lab.rstrip(" .,-") + "\u2026"
         d.text((M + 26, y + 2), lab, font=lf, fill=(210, 216, 228, 255))
         _deep = pal["deep"] if v >= 0 else (176, 28, 28)
+        _bdeep = _deep if _bi == _key_i else mute_bar(_deep)
         _bm = Image.new("L", (W, H), 0)
         ImageDraw.Draw(_bm).rounded_rectangle([_bx0, y, _bx1, y + row - 10], 6, fill=255)
         _g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -377,7 +435,7 @@ def chart_panel(img, chart, pal, top, height=188):
         _y1 = y + row - 10
         for _yy in range(y, _y1 + 1):
             _t = (_yy - y) / max(1, _y1 - y)
-            _gd.line([(0, _yy), (W, _yy)], fill=lerp(col, _deep, 0.45 * _t) + (235,))
+            _gd.line([(0, _yy), (W, _yy)], fill=lerp(_bcol, _bdeep, 0.45 * _t) + (235,))
         _g.putalpha(_bm)
         img.alpha_composite(_g); d = ImageDraw.Draw(img)
         # v2.7 (03/12/2026): the chart's own numbers were the SMALLEST type on
@@ -437,7 +495,18 @@ def chart_panel(img, chart, pal, top, height=188):
             # the inset the v2.11 note already promised - the bar, row and label
             # column do not move)
             _vx = (_bx0 + 14) if (_mixed and _dl[_bi] < 0) else (_bx1 - _vw - 14)
-            _vcol = (255, 255, 255, 255) if v < 0 else on + (255,)
+            # v2.16: a muted supporting bar is darker than the accent, so the
+            # tone's `on` colour (built for the full accent) can fall under 3:1
+            # on it. The key bar keeps the shipped colour; a supporting bar
+            # takes whichever of the two reads better on its own fill. Font,
+            # size and x are untouched - only the ink colour can change.
+            if _bi == _key_i:
+                _vcol = (255, 255, 255, 255) if v < 0 else on + (255,)
+            else:
+                _mid = lerp(_bcol, _bdeep, 0.225)
+                _vcol = ((255, 255, 255, 255)
+                         if _contrast((255, 255, 255), _mid) >= _contrast(on, _mid)
+                         else on + (255,))
         else:
             if _mixed and _dl[_bi] < 0:
                 _vx = max(_bx0 - 12 - _vw, M + 124)
