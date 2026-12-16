@@ -1,15 +1,5 @@
 [
  {
-  "date": "16/12/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (2:30 PM monitor): India and the EU sign their free trade agreement in Brussels on 16/12/2026 at about 8:30 pm IST, in PM Modi's meeting with von der Leyen and Costa - the largest trade agreement either side has ever concluded, covering about EUR 180 bn of trade a year and a market of about 2 bn people / close to a quarter of global GDP (Council of the EU). EU fully liberalises 91.4% of its imports from India (India's commerce ministry: 90.7% of India's exports duty-free from day one), almost 99% with partial cuts; India fully liberalises 93% of the import value from the EU plus 3.6% partial = 96.6%; India cuts duty on EU cars from up to 110% to 10% inside an annual quota (100,000 units rising to 160,000 by year 10), machinery up to 44% to 0; EU exporters save about EUR 4 bn a year. NOT in force yet: European Parliament consent first, provisional application after internal procedures, full force expected by mid-2027; the parallel investment protection pact and the GI agreement failed to conclude (Reuters 15/12). Market on the day: Sensex -908 pts (-1.07%) to 83,552 and Nifty -239 pts (-0.92%) to 25,662 at 2:15 pm IST. Tone caution, mood tense (geronic-the-punisher), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538893228297805824, IG reel https://www.instagram.com/reel/DhAQAIguDW0/ + story https://www.instagram.com/stories/_assetrama/4053310403753690415"
- },
- {
-  "date": "13/12/2026",
-  "series": "moneystory",
-  "topic": "MONEY STORY: India's IPO fundraising hit a record Rs 1.97 lakh crore ($21.3 bn) in 2026, a third straight annual high and past 2025's Rs 1.95 lakh crore (Bloomberg data) - Jio Platforms' Rs 30,188 crore was the largest Indian IPO ever, 33 of 38 big IPOs trade above offer price, 116 companies approved and 90 awaiting clearance; Svatantra Microfin opens 16/12 at Rs 104-110 (lot 136 = Rs 14,960 retail minimum), lists 23/12. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7537770375439544320, IG story https://www.instagram.com/stories/_assetrama/4051065218577376294"
- },
- {
   "date": "13/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: MDR (merchant discount rate) on UPI - 0.4% on eligible merchant payments above Rs 2,000, capped at Rs 300, Rs 5 flat on essentials, paid by the merchant and never the customer; 15 Oct start deferred, reports on 3-4/12 point to 1 April 2027, no NPCI date notified (NPCI: ~96% of P2M volume stays outside)"
@@ -253,5 +243,10 @@
   "date": "16/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: Nifty IT fell 2.46% to 33,034 by 11:37 AM IST on 16/12/2026, worst sector and fourth straight fall, all 10 stocks red (HCL Tech -3.7%, Infosys and LTM about -3%). Rupee at 92 to the dollar from about 97 in mid-October (roughly 5% stronger) and Jefferies' rule that every 1% of rupee strength takes 2-4% off FY28 EPS for large IT and 3.5-5% for midcaps. Jefferies cut IT to underweight after a 32% rally from early July; CLSA downgraded five names (TCS, Infosys, HCL Tech, Tech Mahindra, Persistent). Nifty 25,755 (-0.56%), Sensex 83,899 (-0.66%), India VIX 14.51 (+1.8%). Tone bearish, mood solemn (libertybeats-the-saviour), renderer v2, no chart, 60 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538857588449402880, IG story only (no reel) media 18119649011187604 https://www.instagram.com/stories/_assetrama/4053239269817615971. HQ film videos/161226-moneystory-li.mp4, story videos/161226-moneystory-story.mp4."
+ },
+ {
+  "date": "16/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS & MARKETS: a central bank sold half its gold - the RBA sold ~36 tonnes (a little under half its holdings) for A$7.2 billion at an average US$4,140/oz, its first gold sale since 1997, and set a new 10% benchmark for gold in its unhedged reserves, so it will now buy AND sell to rebalance (not a call on price). Counterweight: PBOC bought a 19.9 t 25th straight month in November (2,455.3 t total); central banks net +321 t in Q3, +42% YoY, 675 t in 9M. Spot gold US$3,659/oz on 16/12/2026, 34% below the 28/01/2026 record US$5,589.38, as the dollar index hit 106.2 (highest since March 2025) and the Fed hiked to 4.00-4.25% on 9/12 with ~50bp more pencilled for 2027. MCX Feb gold Rs 1,25,500/10g (-1.3%), rupee 92.11/$. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538940908164214784, IG story only (no reel, per cadence rule)."
  }
 ]
