@@ -125,6 +125,24 @@ draw an EMPTY circle.
    split fits at any size the old result is kept, so nothing can move on its
    own. Measured on 7 headline shapes: 5 byte-identical, 2 differ only inside
    the headline band (y 196-337), nothing below y 460 moves.
+11. **The point's body words are soft white, not pure white (17/12/2026).**
+   The three point cards drew their ordinary words at `#FFFFFF` while the hero
+   figure - the one number the point exists to make you remember - is the tone
+   accent, which is DARKER on the glass plate: measured against it, the body sat
+   at 18.4:1 and the hero at 6.1:1 (bearish) to 10.8:1 (bullish), so the
+   plainest words in every card out-shouted its own figure. 2026 dark-theme
+   practice is the opposite: reserve the brightest treatment for the one number
+   you want remembered, and keep body copy off pure white because it glares and
+   halates on a dark plate. The body now uses the template's OWN soft white
+   `#E6EAF2` (the token the question strip has carried since v2), measured
+   15.3:1 on the plate - far above WCAG AA's 4.5:1 at 29 px, and 2.5x the
+   hero's floor - so nothing gets harder to read. Colour only: same font, size,
+   baseline and advance width, so no line can reflow and no block can move.
+   Measured on a bearish chart slide and a bullish no-chart slide: max channel
+   delta 25 (= 255 -> 230), every changed pixel inside x 288-987 / y 449-769
+   (the point-card text only), 0.84-0.97 % of the frame, and the hook, beat and
+   send cards byte-identical. The headline, beat figure, send card and every
+   number keep their exact colours.
 
 ## Charts
 

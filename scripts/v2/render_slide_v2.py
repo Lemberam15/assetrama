@@ -1119,7 +1119,24 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
                     row.append((w, acc if fig_seen == 0 else acc2, fig_seen == 0))
                     fig_seen += 1
                 else:
-                    row.append((w, (255, 255, 255), False))
+                    # v2.17 (17/12/2026): the point's BODY words are soft white,
+                    # not pure white. They were #FFFFFF at 29 px while the hero
+                    # figure - the number the point exists to make you remember -
+                    # is the tone accent, which is DARKER: measured against the
+                    # glass plate, the body sat at 18.4:1 and the hero at 6.1:1
+                    # (bearish) to 10.8:1 (bullish). So the plainest words in
+                    # every card out-shouted its own figure, which is the
+                    # opposite of the 2026 dark-theme rule ("reserve the
+                    # brightest treatment for the one number you want
+                    # remembered"; pure-white body copy also glares/halates on
+                    # a dark plate). The body now uses the template's OWN soft
+                    # white, #E6EAF2 - the exact token the question strip has
+                    # carried since v2 - measured 15.3:1 on the plate, still
+                    # far above WCAG AA (4.5:1) for 29 px, and 2.5x the hero's
+                    # floor, so nothing becomes hard to read. Colour only: same
+                    # font, size, baseline and advance width, so no line can
+                    # reflow and no block can move.
+                    row.append((w, (230, 234, 242), False))
             _plan.append(row)
         _asc = pf.getmetrics()[0]
         for row in _plan:
