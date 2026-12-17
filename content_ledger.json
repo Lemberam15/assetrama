@@ -1,11 +1,6 @@
 [
  {
   "date": "01/12/2026",
-  "series": "finance101",
-  "topic": "PRE-MARKET: Wall Street closed green on 30/11 (Dow 50,823.73 +0.10%, S&P 500 7,344.73 +0.65%, Nasdaq 24,479.21 +1.45%, AI rebound) but Asia split on 01/12 - Nikkei 60,454 +0.6%, Hang Seng 22,734 -0.7% on Alibaba -3%; GIFT Nifty 26,058 (-0.13%) at 8:22 IST points to a soft open after Nifty 26,150.55 (+543.35, +2.12%) and Sensex 85,021.02 (+1,681.76, +2.02%) closed at 11-month highs; support 26,000 then 25,800, resistance 26,300 and the 26,373 record, Sensex shelf 84,300-84,500; RBI MPC 2-4 Dec. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533364664358039552, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042254000404588973"
- },
- {
-  "date": "01/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: the rupee's best month in 8 years is now an IT bill - rupee 91.70 (+70 paise, first time below 92 since March 2026) while Sensex fell 712 pts to 84,309 and Nifty 268 to 25,883 on 01/12/2026, IT the worst sector at -1.5% (Tech Mahindra -3.2%, Infosys -1.9%, TCS -1.1%); SBI Securities puts every 1% of rupee appreciation at 30-60 bps of IT operating margin; Nomura and Citi see a 50 bps RBI hike on 4 Dec. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533422951103193088, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042370163709119851"
  },
@@ -248,5 +243,10 @@
   "date": "17/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: the put-call ratio - put open interest divided by call open interest, a map of where option writers sit, not a forecast. Nifty 22 Dec 2026 expiry, 16/12 close: PCR (OI) 0.60 on the whole chain, call OI 17.45 crore shares vs put OI 10.40 crore (1.7 calls per put); volume PCR 1.06 vs 20-day 0.98; max pain 25,800; highest call OI 27,500 and highest put OI 25,200; ATM IV 13.5%; spot Nifty 25,666.70 (-233.90). Fresh call writing on the day: 25,800 +84.36 lakh shares, 25,900 +49.01 lakh (75,402 lots), 25,850 +36.68 lakh - a wall right above spot. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = calls added by strike. LinkedIn urn:li:ugcPost:7539144643175739393, IG reel https://www.instagram.com/reel/DhCCefNOuxC/, IG story 4053814059822658089"
+ },
+ {
+  "date": "17/12/2026",
+  "series": "finance101",
+  "topic": "PRE-MARKET: overnight global cues 17/12/2026 - the tech rally India could not import: Dow 47,916.42 (+0.43%, first gain since 8 Dec), S&P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%) on a chip rebound (Micron +7.9% on an $8.5bn Apple deal, Philly semis +6%); Asia followed with Nikkei 59,525.08 (+2.57%), KOSPI +1.9%, Taiwan +3.3%, Hang Seng 21,893.08 (-0.29%); yet GIFT Nifty 25,630 (-0.2%) at 8:21 IST pointed to a soft open (~25,610) after Nifty 25,666.70 (-233.90, -0.90%) and Sensex 83,537.32 (-922.59, -1.09%) on 16/12, because Brent is back near $87 and the US 10-year sits at 4.92%; Nifty support 25,500-25,550 (20-DEMA 25,605), wall 25,800 then 25,900-26,000 (PCR 1.01), Sensex floor 83,000 (top put OI), wall 84,000 (1.12 lakh CE added); India VIX 14.58. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, no chart. LinkedIn urn:li:ugcPost:7539163137548181504, IG story only (no reel) id 18127405006939165"
  }
 ]
