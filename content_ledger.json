@@ -1,10 +1,5 @@
 [
  {
-  "date": "01/12/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: the freight bill, not the barrel - OPEC+'s seven biggest producers said on 29/11/2026 that shipping and insurance now run above one-third of a cargo's value, a level they called unprecedented; empty tankers sailing into the Gulf down ~40% since late August (Moomoo's Tapas Strickland via Reuters), UKMTO incidents 7 in the past week vs 4, Iran now targeting the tugboats keeping Hormuz open and two tankers mined near Oman's Khasab on 01/12; Brent -19% and WTI -21% in November, Feb Brent settled $90.44 on 30/11 and traded $91.07 at 0915 GMT on 01/12; India imports ~88% of its crude, so freight sits in the landed cost. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film. LinkedIn urn:li:ugcPost:7533504949348044800, IG story 18061236557568996"
- },
- {
   "date": "02/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 83,630.69 (-852.39 pts, -1.01%) and Nifty 25,670.00 (-223.25 pts, -0.86%) on 02/12/2026, second straight fall, IT led the slide (TCS ~-3%); yet FIIs net bought Rs 1,288.40 crore and DIIs net bought Rs 2,268.03 crore in cash (NSE provisional); crude and US yields up, RBI decision Friday 4 Dec. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533913973784485888, IG reel https://www.instagram.com/reel/Dgc4I1Ove7q/ + story 17881680867566097"
@@ -248,5 +243,10 @@
   "date": "17/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: the foreign money came in and the rupee still fell - FIIs net bought $19.5 bn of Indian stocks since early November, yet the rupee was 92.18 to the dollar at 11:30 IST on 17/12/2026 (previous close 92.09) as the dollar index sat at a 21-month high (up 0.7% on 16/12) and Brent climbed back above $88 after fresh tanker attacks in the Middle East; November goods trade deficit a record $49.63 bn on a record $91.71 bn import bill (oil imports +90% to $26.8 bn, gold +141% to $9.68 bn); India imports nearly 85% of its oil; ANZ sees the rupee at 94 next year. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = goods trade deficit Oct 39.88 vs Nov 49.63 $ bn. LinkedIn urn:li:ugcPost:7539220417941745664, IG story only (no reel) id 17903303820393277"
+ },
+ {
+  "date": "17/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS & MARKETS: copper is scarce where the factories are - LME copper $11,958/t on 17/12 (+2.4% from the 16/12 close $11,681.25), still 20% below the 10/09 record $14,875 after a 12-month low of $11,479.50 on 15/12; the US holds about 70% of the world's visible copper after tariff front-running, DR Congo's customs froze exports from 45 copper-belt miners on 16/12 and SHFE eased a second squeeze; India mines only ~4% of its copper needs and imported 0.51 million tonnes of refined copper in FY26, MCX copper Rs 1,143.15/kg (+2.17%, prev close Rs 1,118.90) at 17:13 IST. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, no chart, beat card = Rs 1,143. LinkedIn urn:li:ugcPost:7539303705813282816, IG story 18420229423085647 (story only, no reel per cadence)."
  }
 ]
