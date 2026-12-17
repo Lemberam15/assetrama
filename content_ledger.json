@@ -1,10 +1,5 @@
 [
  {
-  "date": "17/12/2026",
-  "series": "event",
-  "topic": "MARKET ALERT: the Bank of England surprised the market and held Bank Rate at 4.00% on 17/12/2026 (announced 12:00 GMT / 5:30 PM IST) by a 5-4 majority, with Greene, Lombardelli, Mann and Pill voting for 4.25% and Bailey, Breeden, Dhingra, Ramsden and Taylor for a hold, against roughly 80% market pricing of a 25 bps hike; sterling fell to a 2026 low near $1.2710 (-0.2% vs dollar, euro +0.5% at 84.03p), 10-year gilt briefly dipped under 5% (4.94%) before returning to ~5.00%, 2-year gilt 4.64% (from 4.67% pre-decision), FTSE 100 +0.7% above 10,500 with housebuilders leading (Taylor Wimpey +3.2%); UK CPI 3.6% in November, BoE now sees the peak near 4% in mid-2027 instead of 5%; statement kept a further hike open as soon as February, next decision 4 February 2027 - a pause, not a pivot, while the RBI had already hiked 50 bps to 6.00% on 4/12. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7539315982369087489, IG reel https://www.instagram.com/reel/DhDQZUDNfmB/ + story https://www.instagram.com/stories/_assetrama/4054156481078117516"
- },
- {
   "date": "02/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 83,630.69 (-852.39 pts, -1.01%) and Nifty 25,670.00 (-223.25 pts, -0.86%) on 02/12/2026, second straight fall, IT led the slide (TCS ~-3%); yet FIIs net bought Rs 1,288.40 crore and DIIs net bought Rs 2,268.03 crore in cash (NSE provisional); crude and US yields up, RBI decision Friday 4 Dec. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533913973784485888, IG reel https://www.instagram.com/reel/Dgc4I1Ove7q/ + story 17881680867566097"
@@ -248,5 +243,10 @@
   "date": "17/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: the foreign money came in and the rupee still fell - FIIs net bought $19.5 bn of Indian stocks since early November, yet the rupee was 92.18 to the dollar at 11:30 IST on 17/12/2026 (previous close 92.09) as the dollar index sat at a 21-month high (up 0.7% on 16/12) and Brent climbed back above $88 after fresh tanker attacks in the Middle East; November goods trade deficit a record $49.63 bn on a record $91.71 bn import bill (oil imports +90% to $26.8 bn, gold +141% to $9.68 bn); India imports nearly 85% of its oil; ANZ sees the rupee at 94 next year. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = goods trade deficit Oct 39.88 vs Nov 49.63 $ bn. LinkedIn urn:li:ugcPost:7539220417941745664, IG story only (no reel) id 17903303820393277"
+ },
+ {
+  "date": "17/12/2026",
+  "series": "finance101",
+  "topic": "MARKET WRAP: a flat close but the money moved - Sensex 83,586.55 (+49.23, +0.06%), Nifty 25,660.25 (-6.45, -0.03%) third straight fall after recovering 200+ pts from the 25,455.90 low; IT fell again, banks and pharma held. FIIs net bought Rs 1,472.66 cr (4th straight session; bought 14,220.80, sold 12,748.14) and DIIs flipped to net buyers of Rs 1,350.49 cr (bought 15,790.01, sold 14,439.52) after selling Rs 426.36 cr on 16/12 - combined Rs 2,823.15 cr in. NSE provisional cash-market figures. Tone caution, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = net flows FII +1,473 / DII +1,350 / DII 16 Dec -426. LinkedIn urn:li:ugcPost:7539341967785205760, IG reel https://www.instagram.com/reel/DhDcOnyBTgf/, IG story 4054208553152726555"
  }
 ]
