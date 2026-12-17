@@ -2,11 +2,6 @@
  {
   "date": "01/12/2026",
   "series": "finance101",
-  "topic": "FINANCE TERM: real vs nominal GDP - Q2FY27 real GDP +7.9% (Rs 81.39 lakh crore, constant 2022-23 prices) vs nominal +12.5% (Rs 89.84 lakh crore, current prices), real GVA +7.8%, nominal GVA +12.9% (MoSPI, 30/11/2026); the 4.6-point gap is the GDP deflator - prices, not extra output. Tone neutral, mood finance101 (atlasaudio-motivation-corporate). LinkedIn urn:li:ugcPost:7533347789913804800, IG reel https://www.instagram.com/reel/DgY2ry7xj92/, IG story 4042221460533013198"
- },
- {
-  "date": "01/12/2026",
-  "series": "finance101",
   "topic": "PRE-MARKET: Wall Street closed green on 30/11 (Dow 50,823.73 +0.10%, S&P 500 7,344.73 +0.65%, Nasdaq 24,479.21 +1.45%, AI rebound) but Asia split on 01/12 - Nikkei 60,454 +0.6%, Hang Seng 22,734 -0.7% on Alibaba -3%; GIFT Nifty 26,058 (-0.13%) at 8:22 IST points to a soft open after Nifty 26,150.55 (+543.35, +2.12%) and Sensex 85,021.02 (+1,681.76, +2.02%) closed at 11-month highs; support 26,000 then 25,800, resistance 26,300 and the 26,373 record, Sensex shelf 84,300-84,500; RBI MPC 2-4 Dec. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533364664358039552, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042254000404588973"
  },
  {
@@ -248,5 +243,10 @@
   "date": "17/12/2026",
   "series": "event",
   "topic": "MARKET ALERT: the war premium is back in crude - Brent February settled $86.18 (+3.6%, +$3.01 from $83.17) on 16/12/2026, its biggest one-day gain since 25/11, after drone attacks hit two tankers near Iraq's Basra loading port (one ablaze, crews evacuated) and a third tanker was struck by a projectile 96 nm east of Ras Al Khafji, Saudi Arabia (UKMTO); EIA US crude stocks -2.1 mn bbl to 422.5 mn vs a forecast +860k build; IRGC claimed four tankers on fire in Hormuz (unverified by Reuters); WTI Jan settled $78.34 (+3.0%). Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7539074234782801920, IG reel https://www.instagram.com/reel/DhBie3VBBQx/, IG story 4053673110396727447"
+ },
+ {
+  "date": "17/12/2026",
+  "series": "finance101",
+  "topic": "FINANCE TERM: the put-call ratio - put open interest divided by call open interest, a map of where option writers sit, not a forecast. Nifty 22 Dec 2026 expiry, 16/12 close: PCR (OI) 0.60 on the whole chain, call OI 17.45 crore shares vs put OI 10.40 crore (1.7 calls per put); volume PCR 1.06 vs 20-day 0.98; max pain 25,800; highest call OI 27,500 and highest put OI 25,200; ATM IV 13.5%; spot Nifty 25,666.70 (-233.90). Fresh call writing on the day: 25,800 +84.36 lakh shares, 25,900 +49.01 lakh (75,402 lots), 25,850 +36.68 lakh - a wall right above spot. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = calls added by strike. LinkedIn urn:li:ugcPost:7539144643175739393, IG reel https://www.instagram.com/reel/DhCCefNOuxC/, IG story 4053814059822658089"
  }
 ]
