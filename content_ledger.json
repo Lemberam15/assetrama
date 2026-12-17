@@ -1,11 +1,6 @@
 [
  {
   "date": "01/12/2026",
-  "series": "moneystory",
-  "topic": "MONEY STORY: the rupee's best month in 8 years is now an IT bill - rupee 91.70 (+70 paise, first time below 92 since March 2026) while Sensex fell 712 pts to 84,309 and Nifty 268 to 25,883 on 01/12/2026, IT the worst sector at -1.5% (Tech Mahindra -3.2%, Infosys -1.9%, TCS -1.1%); SBI Securities puts every 1% of rupee appreciation at 30-60 bps of IT operating margin; Nomura and Citi see a 50 bps RBI hike on 4 Dec. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533422951103193088, IG story only (no reel) https://www.instagram.com/stories/_assetrama/4042370163709119851"
- },
- {
-  "date": "01/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS: the freight bill, not the barrel - OPEC+'s seven biggest producers said on 29/11/2026 that shipping and insurance now run above one-third of a cargo's value, a level they called unprecedented; empty tankers sailing into the Gulf down ~40% since late August (Moomoo's Tapas Strickland via Reuters), UKMTO incidents 7 in the past week vs 4, Iran now targeting the tugboats keeping Hormuz open and two tankers mined near Oman's Khasab on 01/12; Brent -19% and WTI -21% in November, Feb Brent settled $90.44 on 30/11 and traded $91.07 at 0915 GMT on 01/12; India imports ~88% of its crude, so freight sits in the landed cost. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film. LinkedIn urn:li:ugcPost:7533504949348044800, IG story 18061236557568996"
  },
@@ -248,5 +243,10 @@
   "date": "17/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET: overnight global cues 17/12/2026 - the tech rally India could not import: Dow 47,916.42 (+0.43%, first gain since 8 Dec), S&P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%) on a chip rebound (Micron +7.9% on an $8.5bn Apple deal, Philly semis +6%); Asia followed with Nikkei 59,525.08 (+2.57%), KOSPI +1.9%, Taiwan +3.3%, Hang Seng 21,893.08 (-0.29%); yet GIFT Nifty 25,630 (-0.2%) at 8:21 IST pointed to a soft open (~25,610) after Nifty 25,666.70 (-233.90, -0.90%) and Sensex 83,537.32 (-922.59, -1.09%) on 16/12, because Brent is back near $87 and the US 10-year sits at 4.92%; Nifty support 25,500-25,550 (20-DEMA 25,605), wall 25,800 then 25,900-26,000 (PCR 1.01), Sensex floor 83,000 (top put OI), wall 84,000 (1.12 lakh CE added); India VIX 14.58. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, no chart. LinkedIn urn:li:ugcPost:7539163137548181504, IG story only (no reel) id 18127405006939165"
+ },
+ {
+  "date": "17/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: the foreign money came in and the rupee still fell - FIIs net bought $19.5 bn of Indian stocks since early November, yet the rupee was 92.18 to the dollar at 11:30 IST on 17/12/2026 (previous close 92.09) as the dollar index sat at a 21-month high (up 0.7% on 16/12) and Brent climbed back above $88 after fresh tanker attacks in the Middle East; November goods trade deficit a record $49.63 bn on a record $91.71 bn import bill (oil imports +90% to $26.8 bn, gold +141% to $9.68 bn); India imports nearly 85% of its oil; ANZ sees the rupee at 94 next year. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = goods trade deficit Oct 39.88 vs Nov 49.63 $ bn. LinkedIn urn:li:ugcPost:7539220417941745664, IG story only (no reel) id 17903303820393277"
  }
 ]
