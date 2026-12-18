@@ -1,11 +1,6 @@
 [
  {
   "date": "03/12/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: crude's three-session rebound is a rupee story - Brent $90.44 on 30/11 to a $95.33 settle on 2/12 (+5.4%) on Iranian tanker attacks near Hormuz, ~$93.8 on 3/12; RBI now lets state refiners buy 50% of daily dollars in the open market so OMCs are back as rupee buyers, rupee closed 92.97 with the dollar near a 21-month high; every $1/bbl adds Rs 18,000 crore a year to the import bill, and the RBI decides at 10 AM on 4/12 between 25 and 50 bps"
- },
- {
-  "date": "03/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: Sensex 83,367.37 (-263.32 pts, -0.31%) and Nifty 25,648.50 (-21.50 pts, -0.08%) on 03/12/2026, third straight fall, Nifty recovered ~170 pts from its 25,480.75 low; FIIs net SOLD Rs 1,096.08 crore in cash (first net selling since 29/10) and DIIs net bought only Rs 18.03 crore, combined -Rs 1,078.05 crore (NSE provisional); RBI policy decision tomorrow 04/12 10:00 IST. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7534270063688970240, IG reel https://www.instagram.com/reel/DgfcfaSpGJo/ (story not published - Instagram API app request limit reached after the reel went live)"
  },
@@ -248,5 +243,10 @@
   "date": "18/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: two IPOs listed at 10 AM on 18/12/2026 and the queue did not decide the price - Atomberg (Rs 1,329.36 cr, band Rs 120-127, subscribed 132.64x, bids closed 15/12) opened at Rs 166 on the NSE (+30.71% over the Rs 127 issue) and Rs 164.90 on the BSE (+29.84%), touched Rs 189.35 and traded Rs 185.40 at 10:51 IST (+45.98%), mcap Rs 9,048.5 cr at the BSE open; OYO parent Oravel Stays/PRISM (Rs 3,350 cr all-fresh, band Rs 12-13, subscribed 1.74x) opened at Rs 13.50 on both exchanges (+3.85%), mcap Rs 23,840 cr, and was Rs 14.93 on the NSE by 11:44 (+17.46%). Grey market had priced Atomberg at a 37-40% premium and OYO at zero, so it missed both. Tone bullish, mood uplifting (studiokolomna-cant-stop-electronic-travel via music_lib, hook_sfx riser + impact). Renderer v2, 60 s film (60.5 s with the builder's 0.5 s tail), hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, chart = listing gain (Atomberg +31%, OYO +4%), beat card = 132x, icons up/rupee/chart. LinkedIn urn:li:ugcPost:7539582984916463617, IG STORY ONLY (money-story slot, no reel) https://www.instagram.com/stories/_assetrama/4054690913879653782 . HQ film videos/181226-moneystory-li.mp4, story videos/181226-moneystory-story.mp4."
+ },
+ {
+  "date": "18/12/2026",
+  "series": "geopolitics",
+  "topic": "GEOPOLITICS & MARKETS: gold ignored the war and lost ~2% this week - its second straight weekly fall - with spot gold $3,653.57/oz (-1.1% on 18/12), spot silver $42.61 (-1.9%), MCX Feb gold near Rs 1,25,300/10g (-1.4%) and MCX silver Rs 1,50,063/kg (-1.74%); the dollar index at 106.09 (21-month high 106.65 on 16/12), US 10-yr near 5% and an ~85% priced chance of a January Fed hike beat the Middle East war risk, while the rupee at 92.35 (-8 paise, third straight fall) cushioned the rupee price."
  }
 ]
