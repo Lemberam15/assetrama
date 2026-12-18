@@ -210,6 +210,21 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
   (its only bar is the key bar) renders byte-identical. On a panel where the
   largest flow is not the story (FII/DII), mark the story row with `"key": true`
   on that bar.
+- **Measured label column (18/12/2026):** the row labels now get the width they
+  need instead of a fixed 86 px. At 86 px the labels that name the row had to
+  shrink to 17-18 px ("Bank Nifty" 101 px, "Dow Jones" 109, "Midcap 100" 113,
+  "Smallcap" 96, "DII 16 Dec" 94) or be ellipsized ("Nifty PSU Bank" 144 px
+  shipped as "Nifty PSU..."), so on the sector panel and every pre-market panel
+  the row was identified by the smallest type on the card - and since the value
+  is already printed on its bar, the label is the only thing saying which row
+  it is. 2026 data-slide practice: a label that carries meaning is content, not
+  decoration. The column is now measured from the panel's own longest label at
+  its full size, capped at 118 px, and the track gives up exactly that many
+  pixels off its right end (panel edge, 92 px value room and row pitch do not
+  move); a label still too wide shrinks and ellipsizes as before. A 5-6 bar
+  panel (22 px rows) keeps its 16 px labels so a bigger label cannot collide
+  with the row beneath it. A panel whose labels already fit 86 px computes a
+  0 px shift and renders byte-identical (FII/DII, Nov/Oct, Sensex/Nifty).
 - Use a chart only when the spread is meaningful, roughly every second or third
   post. Never invent a value to fill a bar.
 

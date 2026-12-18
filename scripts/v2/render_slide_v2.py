@@ -368,7 +368,35 @@ def chart_panel(img, chart, pal, top, height=188):
     # gradient (accent -> 45 % toward the tone's deep shade, the same ramp the
     # beat figure already uses) so it reads as data, not a highlight block.
     # Purely additive: no bar width, bar origin, label or value position moved.
-    track_w = W - M - 300
+    # v2.18 (18/12/2026): the label column is MEASURED from the panel's own
+    # labels instead of being a fixed 86 px. At 86 px the labels that carry the
+    # panel's meaning had to shrink to 17-18 px ("Bank Nifty" 101, "Dow Jones"
+    # 109, "Midcap 100" 113, "Smallcap" 96, "DII 16 Dec" 94) or be ellipsized
+    # ("Nifty PSU Bank" 144 shipped as "Nifty PSU..."), so on the sector panel
+    # and every pre-market panel the row was identified by the smallest type on
+    # the card - 2026 data-slide practice is the opposite ("labels carrying
+    # meaning are content, not decoration: set them at least as large as your
+    # captions"), and the value is already printed on its bar, so the label is
+    # the only thing naming the row. The column now widens to whatever the
+    # panel's longest label needs at its full 20 px, capped at 118 px, and the
+    # track gives up exactly that many pixels off its right end (the panel's
+    # right edge, the 92 px value room and the row pitch do not move). A panel
+    # whose labels already fitted 86 px computes a 0 px shift and renders
+    # byte-identical, so FII/DII, Nov/Oct, Sensex/Nifty and every short-label
+    # panel keep every pixel they shipped with.
+    # v2.18: the label size is capped by the ROW height, the way the value
+    # already is. A 5-6 bar panel has 22 px rows, where a 20 px label collides
+    # with the row beneath it, so those keep the 16 px their long labels
+    # effectively shipped at before (only the truncation goes away); every
+    # other panel keeps the shipped 20 px, including a 4-bar panel whose chart
+    # was lifted a few pixels by the v2.13 stack fit.
+    _lab_size = 20 if row >= 24 else 16
+    _lf20 = F("Medium", _lab_size)
+    _lab_need = max([_lf20.getbbox(str(_b.get("label", "")))[2] for _b in bars] or [0])
+    _lab_w = 86 if _lab_need <= 86 else min(118, _lab_need)
+    _shift = _lab_w - 86
+    _track_x = M + 120 + _shift
+    track_w = W - M - 300 - _shift
     # v2.14 (14/12/2026): a bar carrying a MINUS now points the other way.
     # Every bar used to be sized |value - baseline| and grown to the RIGHT of
     # one origin, so on the FII/DII panel - the chart we ship most often, on
@@ -384,23 +412,23 @@ def chart_panel(img, chart, pal, top, height=188):
     _bs = float(base) if base is not None else 0.0
     _dl = [float(b.get("value", 0)) - _bs for b in bars]
     _mixed = (not _bs and any(x < 0 for x in _dl) and any(x > 0 for x in _dl))
-    _zero_x = M + 120 + track_w // 2
+    _zero_x = _track_x + track_w // 2
     _half = track_w // 2
     if bars:
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ld = ImageDraw.Draw(lay)
         if not _mixed:
-            ld.line([(M + 119, y), (M + 119, y + row * len(bars) - 8)],
+            ld.line([(_track_x - 1, y), (_track_x - 1, y + row * len(bars) - 8)],
                     fill=(255, 255, 255, 44), width=2)
         for _i in range(len(bars)):
             _yy = y + _i * row
-            ld.rounded_rectangle([M + 120, _yy, M + 120 + track_w, _yy + row - 10], 6,
+            ld.rounded_rectangle([_track_x, _yy, _track_x + track_w, _yy + row - 10], 6,
                                  fill=(255, 255, 255, 13))
         img.alpha_composite(lay); d = ImageDraw.Draw(img)
     for _bi, b in enumerate(bars):
         v = float(b.get("value", 0))
         raw = abs(_dl[_bi])
-        bw = max(14, int((_half if _mixed else (W - M - 300)) * raw / mx))
+        bw = max(14, int((_half if _mixed else track_w) * raw / mx))
         # bar span: same origin for every one-way panel (byte-identical), the
         # zero axis for a two-way one - negatives to its left, positives right
         if _mixed and _dl[_bi] < 0:
@@ -408,7 +436,7 @@ def chart_panel(img, chart, pal, top, height=188):
         elif _mixed:
             _bx0, _bx1 = _zero_x, _zero_x + bw
         else:
-            _bx0, _bx1 = M + 120, M + 120 + bw
+            _bx0, _bx1 = _track_x, _track_x + bw
         col = (255, 92, 92) if v < 0 else acc
         # v2.16: a supporting bar steps back; the key bar keeps full saturation.
         # `col` itself is untouched, so every printed value keeps its semantic
@@ -418,11 +446,11 @@ def chart_panel(img, chart, pal, top, height=188):
         # ellipsis, so "Bank Nifty" shipped as "Bank Nif". It now shrinks to
         # 17 px, then ellipsizes, and the 8-char cut is gone.
         lab = str(b.get("label", ""))
-        lf = F("Medium", 20)
-        while lf.size > 16 and lf.getbbox(lab)[2] > 86:
+        lf = F("Medium", _lab_size)
+        while lf.size > 16 and lf.getbbox(lab)[2] > _lab_w:
             lf = F("Medium", lf.size - 1)
-        if lf.getbbox(lab)[2] > 86:
-            while lab and lf.getbbox(lab + "\u2026")[2] > 86:
+        if lf.getbbox(lab)[2] > _lab_w:
+            while lab and lf.getbbox(lab + "\u2026")[2] > _lab_w:
                 lab = lab[:-1]
             lab = lab.rstrip(" .,-") + "\u2026"
         d.text((M + 26, y + 2), lab, font=lf, fill=(210, 216, 228, 255))
@@ -509,7 +537,7 @@ def chart_panel(img, chart, pal, top, height=188):
                          else on + (255,))
         else:
             if _mixed and _dl[_bi] < 0:
-                _vx = max(_bx0 - 12 - _vw, M + 124)
+                _vx = max(_bx0 - 12 - _vw, M + 124 + _shift)
             else:
                 _vx = min(_bx1 + 12, _vmax - _vw)
             _vcol = col + (255,)
