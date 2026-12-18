@@ -1,10 +1,5 @@
 [
  {
-  "date": "02/12/2026",
-  "series": "finance101",
-  "topic": "MARKET WRAP: Sensex 83,630.69 (-852.39 pts, -1.01%) and Nifty 25,670.00 (-223.25 pts, -0.86%) on 02/12/2026, second straight fall, IT led the slide (TCS ~-3%); yet FIIs net bought Rs 1,288.40 crore and DIIs net bought Rs 2,268.03 crore in cash (NSE provisional); crude and US yields up, RBI decision Friday 4 Dec. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7533913973784485888, IG reel https://www.instagram.com/reel/Dgc4I1Ove7q/ + story 17881680867566097"
- },
- {
   "date": "03/12/2026",
   "series": "finance101",
   "topic": "FINANCE TERM: neutral real rate - the inflation-adjusted rate where policy neither boosts nor brakes the economy; RBI Bulletin estimate 1.4-1.9% for India vs real repo rate of -0.59% today (repo 5.50% since 7/10/2026 minus Oct CPI 6.09%), -0.34% even after a 25 bps hike to 5.75% at tomorrow's 4/12 decision (Reuters poll 56/61 for 25 bps, Moneycontrol 7/14 for 50 bps, median terminal 6.25%); Q2FY27 GDP 7.9%. Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, mood tense (the-mountain-simulation-worlds). LinkedIn urn:li:ugcPost:7534071314228252673, IG reel https://www.instagram.com/reel/Dgd_uNhB-jz/ + story https://www.instagram.com/stories/_assetrama/4043668614061650137"
@@ -248,5 +243,10 @@
   "date": "17/12/2026",
   "series": "finance101",
   "topic": "MARKET WRAP: a flat close but the money moved - Sensex 83,586.55 (+49.23, +0.06%), Nifty 25,660.25 (-6.45, -0.03%) third straight fall after recovering 200+ pts from the 25,455.90 low; IT fell again, banks and pharma held. FIIs net bought Rs 1,472.66 cr (4th straight session; bought 14,220.80, sold 12,748.14) and DIIs flipped to net buyers of Rs 1,350.49 cr (bought 15,790.01, sold 14,439.52) after selling Rs 426.36 cr on 16/12 - combined Rs 2,823.15 cr in. NSE provisional cash-market figures. Tone caution, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = net flows FII +1,473 / DII +1,350 / DII 16 Dec -426. LinkedIn urn:li:ugcPost:7539341967785205760, IG reel https://www.instagram.com/reel/DhDcOnyBTgf/, IG story 4054208553152726555"
+ },
+ {
+  "date": "18/12/2026",
+  "series": "finance101",
+  "topic": "FINANCE TERM: the windfall tax (Special Additional Excise Duty) on fuel exports - cut on 17/12/2026 to 50 paise a litre on diesel exports (from Rs 8) and to nil on ATF (from Rs 7.50), petrol already nil; first imposed July 2022, withdrawn two years later, reintroduced 27/03/2026 as crude jumped during the US-Israeli war on Iran, reviewed every fortnight (diesel Rs 14 until 30/11, Rs 8 from 1/12); export duty only, no change to domestic pump prices. Tone neutral, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, chart = diesel export duty Rs 14 / Rs 8 / Rs 0.50 a litre. LinkedIn urn:li:ugcPost:7539507870556557313, IG reel https://www.instagram.com/reel/DhEn-gOTIO4/, IG story 4054542011524204289"
  }
 ]
