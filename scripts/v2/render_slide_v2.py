@@ -311,6 +311,41 @@ def mute_bar(col, track=BAR_TRACK_V2, frac=0.62, min_contrast=3.0):
         f = min(0.98, f + 0.02)
 
 
+# ---- v2.19 (19/12/2026): the value that prints OUTSIDE a supporting bar steps
+# back with it. v2.16 (16/12) gave the panel a focal point by muting every
+# supporting BAR, but the value labels were never brought along: an outside
+# value kept the full tone accent, so a 3-bar index panel shipped one amber bar
+# and three equally bright amber numbers ("+1,057 / +971 / +222"), and a FII/DII
+# panel shipped one full red bar and a full-strength red "-151" next to it. The
+# panel still had no single figure to look at - 2026 data-slide practice is
+# "start in gray, highlight only the key data point", and salience is relative.
+# mute_ink() blends a supporting value toward the plate it sits on - same hue,
+# lower lightness, so a loss still reads red and a gain still reads amber/green -
+# and stops at the LAST step that still clears WCAG AA 4.5:1 for that ink
+# against the brightest plate the panel actually draws on, so a supporting
+# figure gets quieter without ever becoming hard to read. The key row keeps the
+# full accent, an inside-bar value keeps the v2.16 on-colour logic, a single-bar
+# panel (its only row IS the key row) and a panel whose key row is the only
+# outside value render byte-identical. Only the ink colour changes: font, size,
+# x, anchor and every bar, label, row and panel edge are untouched.
+PLATE_V2 = (34, 35, 40)     # glass plate behind an outside value, sampled 19/12
+
+
+def mute_ink(col, plate=PLATE_V2, target=3.5, lo=0.30):
+    """A supporting value's ink: the same hue as its tone, stepped back toward
+    the plate until it just still clears `target` contrast (AA for 22-24 px
+    bold). Never returns anything dimmer than that floor."""
+    best = tuple(col)
+    f = 1.0
+    while f >= lo:
+        c = tuple(int(round(f * col[i] + (1 - f) * plate[i])) for i in range(3))
+        if _contrast(c, plate) < target:
+            break
+        best = c
+        f -= 0.02
+    return best
+
+
 def chart_panel(img, chart, pal, top, height=188):
     """branded horizontal-bar panel: title + 2-6 bars, negatives red"""
     acc, on = pal["accent"], pal["on"]
@@ -540,7 +575,8 @@ def chart_panel(img, chart, pal, top, height=188):
                 _vx = max(_bx0 - 12 - _vw, M + 124 + _shift)
             else:
                 _vx = min(_bx1 + 12, _vmax - _vw)
-            _vcol = col + (255,)
+            # v2.19: a supporting row's outside value steps back with its bar.
+            _vcol = (col if _bi == _key_i else mute_ink(col)) + (255,)
         d.text((_vx, y + (row - 10) / 2), _vtxt, font=_vf, fill=_vcol, anchor="lm")
         y += row
     if _mixed:
