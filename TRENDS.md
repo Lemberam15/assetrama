@@ -1,14 +1,17 @@
 # TRENDS — daily radar notes for all Asset Rama posting agents
 Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents: read today's section before writing content; use a trend only where it fits the mandatory caption/design rules. Never repeat a topic from the last 48 hours (check content_ledger.json).
 
+## Saturday 19/12/2026
+- Format + audio (fresh, 18-19/12 reads): on LinkedIn the carousel/document post is now the clear leader — 3.6x the median of every other format across 13 tracked accounts (median 371 engagements vs 119 image, 103 text, 64 video); Buffer's 52M-post study puts carousels at 21.77% vs 7.35% video. Text-only reach fell to 0.64x a typical post. On Instagram the two strongest money formats are both at 11x: "name the exact group in your hook" (now 9 accounts) and "forbid the standard advice, then prove it with the math". Slideshows remain the highest-travel format (30-51x followers). Audio: trending sound 4.31x, slow sad music still falling at 0.74x — keep using trending sound, never sad tracks.
+- Weekend context (no market today): Friday 18/12 closed Sensex 83,654.40 (+67.85, +0.08%) and Nifty 25,728.55 (+68.30, +0.27%), a second straight gain off the 25,543.30 low; PSU Bank +3.13%, pharma +1.48%, IT +1.35%, realty -1.78%; VIX 13.39. Both indices are still about 2% down for 2026.
+- Pre-Market (Monday 21/12): the story is a mechanical one — the BSE Sensex and FTSE rebalances take effect today with roughly US$1.77 bn of combined passive flows across 44 stocks, so some names move on flows, not news. Also out Monday: November infrastructure output (previous 10.9% YoY). Levels: 25,500 support, 25,800 then 26,000-26,150 resistance; Nifty weekly expiry Tuesday 22/12. Holiday week — market shut Friday 25/12, US core PCE Wednesday 23/12.
+- Finance Term (best fit today): index rebalancing / passive flow — why a stock can jump on a morning with zero news, because a fund is required to buy it by a date. Hook: "This stock rose today and nobody said anything about it." Teach: passive money buys the index, not the company; the move is the fund's calendar, not the business. Fallback term: the Santa rally — the seasonal year-end bid, and why 2026's version needs FIIs to keep buying.
+- Money Story: the roles flipped on 18/12 — FIIs net bought Rs 4,126.17 cr while DIIs net sold Rs 151 cr, the reverse of most of 2026. Bigger story for a weekend post: FIIs are still net sellers of about Rs 1.06 lakh crore for 2026 as a whole, even after November's record Rs 1.76 lakh crore buying spree. Teachable line: one month of record buying does not undo a year of selling.
+- Wrap + Geopolitics (both windows clear): Wrap leads with whether the Santa rally survives a holiday week — Nifty needs a convincing close above 26,100, and analysts flag thin volumes plus rollover below the 76% average as the drag. Geopolitics option: crude near $88 against the year's $120 peak — the war premium unwinding is the reason India's import bill, and the rupee at 92.30, both look calmer.
+- Window + growth: 17/12 topics clear today (crude alert, PCR, Pre-Market, rupee/FII, Wrap). 18/12 topics (windfall tax, Pre-Market, BoJ 1.5%, Atomberg/OYO, gold, Wrap) stay locked till 20/12 — after that, the best follow-up is how Atomberg and OYO held after listing day, and what the BoJ's 1.5% did to the yen carry trade. Growth: convert the week's best-performing Reel into a 6-slide PDF carousel for LinkedIn — carousels are the one format beating everything else there right now.
+
 ## Friday 18/12/2026
-- Format + audio (measured 17/12, 616 posts by 260 money accounts): countdown that saves the best for last 25x across 10 accounts, screenshot of a real balance as proof 13x, name the exact group in your hook 11x (now 9 accounts, up from 8), forbid the standard advice 11x, and a NEW entrant — "things I don't buy" list with a personal qualifier 10x across 8 accounts. Editing (Blossom, 180 days): trending sound reaches 4.31x an account's usual views — the highest of 15 styles and losing share, so still cheap; text overlay 3.02x, fast cutting 2.20x, humorous exaggeration 2.16x. Emotional/sad music is FALLING to 0.74x of its old share — stop using slow sad tracks. Keep text on screen through the whole video, not only second one. Best-fit proof format right now: a dense "pause-and-save" sheet (a 24-row table at 4.2x and 7.1M plays) — viewers pause and rewatch to read it, which the algorithm reads as retention.
-- Pre-Market (Friday 18/12): a cautious start — crude has rebounded to near $90 after sitting below $80 earlier this week, the US 10-yr is back near 5%, and Wall Street's AI-led rally is the only tailwind. 17/12 close: Sensex 83,586.55 (+49.23, +0.06%) snapping a three-day fall, Nifty 25,660.25 (-6.45, -0.03%) a third straight fall but 200+ pts off its 25,455.90 low; Bank Nifty 63,579.75 (+0.52%), Nifty IT -2.10%, midcap +0.39%, smallcap +0.92%, VIX 14.16 (-2.85%), PCR 0.99. 25,450-25,500 has been defended all week and is the level; 25,780-25,800 the wall, then 25,950-26,100. Accenture's results decide IT today (Infosys and Wipro ADRs +0.3% and +1% overnight). Rupee 92.28 (-15 paise), dollar index near a 21-month high. Watch BSE, Infosys, TCS, IndiGo, Adani Enterprises.
-- Money Story (best fit, window clear): the lottery and the shrug list on the same morning — Atomberg (₹1,329.57 cr, ₹120-127 band, subscribed 132.64x) lists against OYO/PRISM (₹3,350 cr all-fresh at ₹12-13, 1.74x, GMP flat near ₹13). GMP implies ~₹174-178 for Atomberg (+37-40%) and roughly no premium for OYO. Teachable line: 132 times subscribed is a measure of the queue, not of the business — grey-market premium is excitement, not value. Second Money Story option: the windfall tax came back to refiners overnight — export duty on diesel cut to ₹0.50/litre from ₹8 and on ATF to zero from ₹7.50 (petrol already zero), effective 17/12.
-- Finance Term (unused, best fit): windfall tax — a levy on "unearned" gains, and why a government that imposes it in a spike hands it back when the spike ends (diesel ₹8 to ₹0.50, ATF ₹7.50 to zero). Hook: "the tax that appears in a war and disappears in a peace". Fallback: grey market premium (GMP) — why it is a sentiment quote and not a price, and why it missed on 132x-subscribed issues before.
-- Wrap + EU FTA (reopens today, 16/12 alert clears): the India-EU deal signed 16/12 is being called the "mother of all deals" — a $6.5 trillion market, with ~50 stocks across 6 sectors named as direct beneficiaries. Angle for today: not "the deal happened" (that went out 16/12) but "here are the six sectors and what each actually sells into Europe". Wrap should lead with whether Nifty holds 25,500 into the weekend.
-- FII/DII + geopolitics (no clash): FIIs net bought ₹1,472.66 cr on 17/12 (fourth straight session) and DIIs ₹1,350.49 cr — both sides buying a flat tape is the story, not either one. Pair with the food-inflation risk: analysts are flagging drought as the next CPI problem after November's 6.17%. Do NOT re-run the crude war-premium angle (17/12) or the rupee-vs-FII angle (17/12); both locked till 19/12.
-- Window + growth: 16/12 topics (Tier-1/CRAR, Pre-Market, IT sell-off, RBA gold sale, EU FTA alert) reopen TODAY; 17/12 topics (crude alert, PCR, Pre-Market, rupee/FII, Wrap) locked till 19/12. Atomberg-vs-OYO was queued on 13/12 for exactly today — run it. Growth: give the Atomberg/OYO post the pause-and-save treatment (one dense table, both IPOs, four rows: issue size, subscription, GMP, implied listing) and name the exact group in the hook — "3 things every first-time IPO investor gets wrong about a 132x issue". That stacks the two best-measured formats (13x and 11x) and the 4.2x dense-sheet retention trick in one post.
+- Ran windfall tax term, Pre-Market, BoJ 1.5% alert, Atomberg-vs-OYO listing story, gold's weekly fall, Wrap; countdown 25x, screenshot-as-proof 13x, "name the exact group" 11x.
 
 ## Thursday 17/12/2026
 - Ran PCR term, Pre-Market, rupee-vs-FII money story, crude war-premium alert, Wrap; countdown 25x, balance screenshot 13x.
@@ -23,31 +26,28 @@ Updated every morning ~6:45 AM IST by the Daily Innovation Radar. Posting agents
 - Ran the US-India interim trade alert + Wrap (Nifty flat at 25,931.50, CPI 6.17%); Canada CEPA and tariff-rate-quota stay unused.
 
 ## Sunday 13/12/2026
-- Ran MDR term + the IPO record (Rs 1.97 lakh crore); countdown 25x, screenshot-as-proof 13x. Queued: EU FTA in force 16/12, OYO/Atomberg listing 18/12.
+- Ran MDR term + the IPO record (Rs 1.97 lakh crore); countdown 25x, screenshot-as-proof 13x.
 
 ## Saturday 12/12/2026
-- Ran inflation tolerance band, DII-vs-FII, bullion repricing, Asia chips vs Mumbai. Countdown 25x, dense five-second clip 11x.
+- Ran inflation tolerance band, DII-vs-FII, bullion repricing, Asia chips vs Mumbai; countdown 25x, dense five-second clip 11x.
 
 ## Friday 11/12/2026
-- Ran Pre-Market (Dow -1,586 on AI funding), OYO at Rs 12-13, Brent ~$86 war premium cracking, Wrap. Countdown 25x.
+- Ran Pre-Market (Dow -1,586 on AI funding), OYO at Rs 12-13, Brent ~$86 war premium cracking, Wrap.
 
 ## Thursday 10/12/2026
-- Ran Pre-Market (Fed hiked to 4.00-4.25%) and Wrap. Consequence + physical proof; 12-19s, median 16.
+- Ran Pre-Market (Fed hiked to 4.00-4.25%) and Wrap; consequence + physical proof, 12-19 s clips.
 
 ## Wednesday 09/12/2026
-- Ran GMP term, Pre-Market, DII selling, silver shortage ending, Wrap. Skit 40x, slideshow 30x, talking head 8x.
+- Ran GMP term, Pre-Market, DII selling, silver shortage ending, Wrap; skit 40x, slideshow 30x, talking head 8x.
 
 ## Tuesday 08/12/2026
-- Ran listing-day call auction, Pre-Market, Brent $89.4, gold three-week high, Wrap. Countdown 22x, dense clip 24x.
+- Ran listing-day call auction, Pre-Market, Brent $89.4, gold three-week high, Wrap; countdown 22x, dense clip 24x.
 
 ## Monday 07/12/2026
-- Ran "index flat, market under it", bonds vs the Fed, Wrap. Countdown 18x, dated-event hook 27x.
+- Ran "index flat, market under it", bonds vs the Fed, Wrap; countdown 18x, dated-event hook 27x.
 
 ## Sunday 06/12/2026
-- Ran OFS vs fresh issue, FII December stall, OPEC+ 2027 quotas pushed to June. "Pop the balloon" still untried.
+- Ran OFS vs fresh issue, FII December stall, OPEC+ 2027 quotas pushed to June.
 
 ## Saturday 05/12/2026
 - Ran LFPR, IDFC First preferential issue, gold's payrolls U-turn, tankers off Fujairah.
-
-## Friday 04/12/2026
-- RBI day: 50 bps to 6.00% vs 25 expected, banks rallied, FIIs turned sellers.
