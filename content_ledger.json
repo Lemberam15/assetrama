@@ -2,11 +2,6 @@
  {
   "date": "04/12/2026",
   "series": "event",
-  "topic": "MARKET ALERT: RBI MPC hiked the repo rate 50 bps to 6.00% on 4 Dec 2026 at 10:00 AM IST (64th meeting, 2-4 Dec), second straight hike and 75 bps of tightening since October - larger than the 25 bps most economists polled expected; stance retained at calibrated tightening, SDF 5.75%, MSF and Bank Rate 6.25%; FY27 CPI projected 5.3% with Q3 at 6.3% and Q4 at 6.1% (Oct CPI 6.1%, above the 6% band for the first time in two years), FY27 GDP raised to 7.5% from 7.1% (Q3 7.5%, Q4 7.1%, Q1FY28 7.2%), Q2FY27 GDP 7.9%. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7534483722796941312, IG reel https://www.instagram.com/reel/Dgg7EaNBdDB/ + story https://www.instagram.com/stories/_assetrama/4044492520108595311"
- },
- {
-  "date": "04/12/2026",
-  "series": "event",
   "topic": "MARKET ALERT (10:30 AM monitor): RBI MPC raised the repo rate 50 bps to 6.00% on 04/12/2026 at 10:00 AM IST (Reuters: ~90% of 61 economists polled expected 25 bps) - first 50 bps hike since Sept 2022, second in a row, cycle now 75 bps; stance retained at 'calibrated tightening'; SDF 5.75%, MSF 6.25%; FY27 CPI forecast raised to 5.3% from 5.2%, FY27 GDP forecast 7.5%; Oct CPI 6.09% (from 5.54%) breached the 6% band, food 8.94%; Q2FY27 GDP +7.9%. Market: Sensex fell 400+ pts to a 25,460 Nifty low then rebounded - at 10:20 IST Sensex 83,835.65 (+468.28) and Nifty 25,709.75 (+61.25); Nifty IT +2.34%, Bank +1.02%, Auto -0.65%, Realty -1.68%. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7534485072020738050. Instagram NOT published - ig_deliver.py/ig_publish.py absent from repo and no IG credential in sandbox."
  },
  {
@@ -248,5 +243,10 @@
   "date": "19/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS & MARKETS: cheaper crude has not reached India's books - November petroleum (crude + products) imports $26.82 bn vs $14.11 bn a year earlier (+90.14%); India's crude basket $119.91/bbl in October, $93.28 in November, $84.98 on 15 December (PPAC); record goods trade deficit $49.63 bn, imports $91.71 bn (+45.64%), exports $42.08 bn; crude + gold = $18.38 bn of the $28.74 bn import jump (63.9%); each $10 on crude = ~$15 bn a year on the current account, FY27 CAD ~1.7% of GDP; Brent back near $90 after Basra tanker attacks (18/12 close $90.02, four-month low near $83). Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart. LinkedIn urn:li:ugcPost:7540028585433231360, IG story only 18116873399275826"
+ },
+ {
+  "date": "19/12/2026",
+  "series": "festival",
+  "topic": "FESTIVAL GREETING: Gita Jayanti 20/12/2026 (Mokshada + Vaikuntha Ekadashi, Margashirsha Shukla Ekadashi; date verified across drikpanchang, kundli.life, astrotattwa, hinducalculator, thetelugucalendar) - the Gita's 700 verses in 18 chapters as a karma-yoga rule for a falling market: do the work (the SIP), release the outcome; tone festival, mood festival (studiokolomna-cant-stop-electronic-travel), v2 renderer with festival key 'gitajayanti' (no motif key exists for this festival - saffron rays only, no borrowed diya/tree motif), renderer v2, 60 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, beat = 700 verses. LinkedIn urn:li:ugcPost:7540042277784543232, IG reel DhIagzLh0-2 (17974322559077384), IG story 18039041534948969. Scripts music_lib.py / ig_deliver.py / repo_publish.py are no longer in the repo: bed built with a local music_lib replacement from music/manifest.json, IG published with local REELS + ig_story_only.py."
  }
 ]
