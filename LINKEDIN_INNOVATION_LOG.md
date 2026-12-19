@@ -75,7 +75,7 @@ promotions, no employer mention. Trust IS the product.
 | 28/11/2026 | Instagram 474 (API) / LinkedIn no new report (baseline 1,562) | IG: 7 likes + 0 comments across the last 30 media; 474 followers vs 476 on 07/11 | — | weakest number = Instagram reach/engagement; v70 shipped for it (kinetic hook + hook sound design) |
 | 05/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 18 likes + **0 comments** across the last 30 media; 471 followers = exactly the 27/09/2026 baseline after 10 weeks and 223 posts | — | weakest number = Instagram reach/engagement/follower growth; v14 MUSIC shipped for it (loudness + character + arrangement) |
 | 12/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 30 likes + **0 comments** across the last 30 media; 471 followers, 240 media total | — | weakest number = IG reach + comments; v80 READ-ALONG SPOTLIGHT shipped for it |
-
+| 19/12/2026 | Instagram **468** (API) / LinkedIn no new report (baseline 1,562) | IG: **20 likes + 0 comments** across the last 30 media; 468 followers vs 471 on 27/09/2026 = **-3 across 259 posts** | — | weakest number = IG reach + comments + follower growth; v88 SO-WHAT card + 12-second sendable cut + music v15 energy arc |
 
 ## 27/09/2026 (evening) — MISSION UPGRADE: #1 finance Instagram channel in 2 years
 
@@ -867,3 +867,108 @@ Form (name + WhatsApp) behind it in the IG bio and on the SIP calculator page.
 A 300-person list of people who asked for a SIP checklist is pitchable to a
 newsletter sponsor; 471 followers are not. No spend, no brand contact, nothing
 implemented without Ram's approval.
+
+## 19/12/2026 — v88: SO-WHAT CARD + 12-SECOND SENDABLE CUT (the post stops being a document)
+
+**Growth data (pulled from the APIs first, before choosing anything):**
+- Instagram: **468 followers** (API) — the 27/09/2026 baseline was 471, so the
+  account is **net -3 across 259 published media**. Last 30 media: **20 likes,
+  0 comments** between them (0-1 likes on 26 of the 30).
+- LinkedIn: no new number reported in chat this week — still the 1,562 baseline
+  of 26/09/2026. Update when Ram reports one.
+- **Weakest number: Instagram reach + comments, and follower growth has gone
+  backwards.** Distribution, not follower count, is the bottleneck: 259 posts
+  produced no conversation at all.
+
+**The diagnosis that drove this week.** Eleven weeks of visual work have landed
+on that flat line — beat cuts, count-up, chart build, send card, loop close,
+cold-open hook, kinetic hook, native 9:16, read-along spotlight, a full music
+engine. The picture is not the problem any more. Two things in the 2026
+research picture were never touched:
+1. **Completion is graded relative to length.** A 15 s reel watched to 12 s
+   (80 %) beats a 60 s reel watched to 20 s (33 %); reels under 15 s carry a
+   higher average engagement rate than reels over 30 s. Asset Rama's reels run
+   20-60 s with the slide held for most of it — a document on a surface that
+   grades abandonment.
+2. **Sends per reach are the primary signal (~3-5x a like), saves next (~3x).**
+   The content that gets sent is "this is so you" content. Nobody forwards
+   "FII sold Rs 3,569 crore" to a friend — which is exactly the 0-send,
+   0-comment pattern in the API data.
+
+**What shipped (two new scripts, one new spec field, one music change):**
+1. **`scripts/sowhat_card.py` (NEW) — the SO-WHAT card.** One 1080x1350 card
+   that names the PERSON the post is for, in their own words, as the loudest
+   thing on the frame (bold, auto-fit 104 -> 52 px, max 3 lines, figures in the
+   post's tone accent). New optional spec field:
+   `"sowhat": {"kicker", "line", "label"}`. Same header furniture, kicker
+   tracking, accent rule, chip and mandatory disclaimer as the send card.
+2. **`scripts/short_cut.py` (NEW) — the 12-second sendable cut.** A native
+   9:16 1080x1920 reel built from assets the post already has: HOOK -> SLIDE ->
+   BEAT -> SO-WHAT -> SEND -> 1.2 s dissolve back into frame 0. The timeline
+   re-flows around whichever cards exist, frame 0 is always the hook at full
+   brightness, and frames are piped to ffmpeg as rawvideo (a 12 s 1080x1920
+   reel encodes in ~7 s on a 1-thread pod).
+3. **Music v15 — the ENERGY ARC.** `music_lib.render(..., arc=(a0, a1, a2))`
+   lifts the bed ~1.6 dB into the payoff and settles it ~1.1 dB for the ask,
+   applied BEFORE the loudness loop so the -13.5 LUFS target is untouched.
+   Measured on a 12 s moneystory bed: payoff-minus-early **+1.89 dB with the
+   arc vs +0.72 dB without**, identical -13.7 LUFS and -1.5 dBFS true peak.
+
+**Backwards compatible:** `render_slide.py`, `make_video.py`,
+`reel_916_encode.py`, `reel_916_slide.py`, the 20 s LinkedIn film, the cards,
+the captions, the CTA table, the tone colours, the red-for-negative chart rule
+and every immutable caption rule are unchanged. `arc=None` renders byte-for-byte
+v14. No posting cron touched, nothing posted.
+
+**Post types affected:** all 12 daily slots and the festival/event posts — as the
+SECOND render for Instagram (the 4:5 assets are reused as-is). LinkedIn keeps the
+20 s film. Stories and carousels unaffected.
+
+**QC (measured, both samples):**
+- `SampleA_reel12.mp4` — 12.00 s, 1080x1920, 12 fps, H.264 + AAC,
+  **-13.6 LUFS**, true peak -1.6 dB (bed: finance101 /
+  atlasaudio-motivation-corporate). Beats: hook 0-1.50, slide 1.50-4.66,
+  beat 4.66-6.52, so-what 6.52-8.75, send 8.75-10.80, loop 10.80-12.00.
+- `SampleB_reel12.mp4` — 12.00 s, 1080x1920, 12 fps, **-13.8 LUFS**, true peak
+  -0.4 dB (AAC overshoot; the source WAV measures -1.5 dBFS), bed: moneystory /
+  paulyudin-motivation. No beat card in this post — the timeline re-flowed to
+  hook 0-1.67, slide 1.67-5.55, so-what 5.55-8.29, send 8.29-10.80.
+- Pixel QC on every card (PIL/numpy, sRGB -> linear luminance): worst text
+  contrast **12.38:1** (bar is 3:1 for large text); so-what cards **16.60:1**
+  and **15.37:1**; zero ink inside 6 px of any frame edge; no clipping or
+  overlap (the card is a single auto-fitted block, so overlap is impossible by
+  construction).
+- Cut check by frame diff at every boundary: 21.2 / 17.9 / 9.4 / 11.8 / 13.9
+  (A) and 25.7 / 22.1 / 15.1 / 19.2 (B) — every cut is real. Loop close: last
+  frame vs frame 0 mean |diff| **0.92** (A) and **0.99** (B) — seamless.
+
+**Samples (delivered as downloads):** `SampleA_reel12.mp4` + `SampleA_sowhat.png`
++ `SampleA_filmstrip.png` (FINANCE 101, the Rule of 72: 72 / 12 = about 6 years
+at an ASSUMED 12 % a year — arithmetic illustration, no market claim);
+`SampleB_reel12.mp4` + `SampleB_sowhat.png` + `SampleB_filmstrip.png` (MONEY
+STORY, "the boring middle" — no data claims).
+
+**New backlog ideas (added this week — do not repeat shipped items):**
+1. **De-duplicate the 9:16 reframe header.** Every reel currently shows the
+   brand lockup twice in the first 200 px (once in the reframe's top bar, once
+   in the slide's own header row). Cosmetic, measured, affects every reel.
+2. **Retention instrumentation (still unbuilt from 12/12):** pull Instagram
+   Insights (plays, reach, saved, shares, avg watch time) per media, so the
+   short cut can be tested against completion instead of guessed from likes.
+3. **Read-along spotlight inside the short cut:** band detection works on the
+   4:5 PNG, so the 9:16 slide beat (3 s) has no motion. Make it size-aware.
+4. **Three-card variant for posts with no big number:** three one-line cards at
+   2 s each instead of a slide beat, for the definitional posts.
+5. **Trending-audio hand-off:** write an `audio_note` sidecar naming a trending
+   track to swap on the phone, so one post a week can ride an audio trend the
+   API cannot attach.
+
+**Monetization note (suggestion only, nothing implemented):** at 468 Instagram
+and ~1,562 LinkedIn the account still has nothing to sell, only a list to build
+— and the sharpest next step is narrower than a new post: put the ONE free
+asset the audience already asks for (the SIP / Rule-of-72 one-page PDF) as the
+**single link in the Instagram bio**, with one Google Form behind it (name +
+WhatsApp). A bio link to a named freebie converts far better than a link to the
+website homepage, and 300 names of people who asked for a SIP checklist is
+pitchable to a newsletter sponsor; 468 followers are not. No spend, no brand
+contact, nothing implemented without Ram's approval.
