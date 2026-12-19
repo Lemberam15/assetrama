@@ -225,6 +225,20 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
   panel (22 px rows) keeps its 16 px labels so a bigger label cannot collide
   with the row beneath it. A panel whose labels already fit 86 px computes a
   0 px shift and renders byte-identical (FII/DII, Nov/Oct, Sensex/Nifty).
+- **Muted supporting values (19/12/2026):** v2.16 muted the supporting BARS but
+  left their numbers at full accent, so a 3-bar index panel still shipped one
+  bright bar and three equally bright figures ("+1,057 / +971 / +222"), and a
+  FII/DII panel shipped a full-strength red "-151" beside its key bar - the
+  panel had no single figure to look at, which is the one thing gray-first was
+  meant to give it. A value that prints OUTSIDE a supporting bar now steps back
+  with that bar: `mute_ink()` blends the tone colour toward the plate the value
+  sits on (same hue, so a loss stays red and a gain stays amber/green) and stops
+  at the last step that still clears 3.5:1 against that plate - AA is 3:1 for
+  bold 22-24 px, measured 3.41-3.53 on the rendered plates. The key row keeps
+  the full accent, an inside-bar value keeps the v2.16 on-colour logic, and a
+  single-bar panel (its only row IS the key row) renders byte-identical. Only
+  the ink changes: font, size, x, anchor, every bar, label, row and panel edge
+  stay where they were.
 - Use a chart only when the spread is meaningful, roughly every second or third
   post. Never invent a value to fill a bar.
 
