@@ -1,11 +1,6 @@
 [
  {
   "date": "04/12/2026",
-  "series": "event",
-  "topic": "MARKET ALERT (10:30 AM monitor): RBI MPC raised the repo rate 50 bps to 6.00% on 04/12/2026 at 10:00 AM IST (Reuters: ~90% of 61 economists polled expected 25 bps) - first 50 bps hike since Sept 2022, second in a row, cycle now 75 bps; stance retained at 'calibrated tightening'; SDF 5.75%, MSF 6.25%; FY27 CPI forecast raised to 5.3% from 5.2%, FY27 GDP forecast 7.5%; Oct CPI 6.09% (from 5.54%) breached the 6% band, food 8.94%; Q2FY27 GDP +7.9%. Market: Sensex fell 400+ pts to a 25,460 Nifty low then rebounded - at 10:20 IST Sensex 83,835.65 (+468.28) and Nifty 25,709.75 (+61.25); Nifty IT +2.34%, Bank +1.02%, Auto -0.65%, Realty -1.68%. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7534485072020738050. Instagram NOT published - ig_deliver.py/ig_publish.py absent from repo and no IG credential in sandbox."
- },
- {
-  "date": "04/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: bullion's two-day bounce died on 04/12/2026 while equities rallied - MCX silver Rs 1,52,647/kg (-4.00%, Dec contract) and gold Rs 1,24,531/10g (-2.54%) at 12:01 IST, silver Feb contract Rs 1,55,455 (-5.47%), spot gold $3,688.88 (-1.2%) / silver $44.56 (-3%); Sensex was up 0.62% at 83,884.83 at 12:03 IST; drivers: profit-booking after the bitcoin-scare rally, dollar above 105 on a sixth weekly gain, US nonfarm payrolls tonight and the 9 Dec FOMC. Tone bearish, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5. LinkedIn urn:li:ugcPost:7534511984688685057, IG story 17943220122401733 (story only, no reel per cadence)."
  },
@@ -248,5 +243,10 @@
   "date": "19/12/2026",
   "series": "festival",
   "topic": "FESTIVAL GREETING: Gita Jayanti 20/12/2026 (Mokshada + Vaikuntha Ekadashi, Margashirsha Shukla Ekadashi; date verified across drikpanchang, kundli.life, astrotattwa, hinducalculator, thetelugucalendar) - the Gita's 700 verses in 18 chapters as a karma-yoga rule for a falling market: do the work (the SIP), release the outcome; tone festival, mood festival (studiokolomna-cant-stop-electronic-travel), v2 renderer with festival key 'gitajayanti' (no motif key exists for this festival - saffron rays only, no borrowed diya/tree motif), renderer v2, 60 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, beat = 700 verses. LinkedIn urn:li:ugcPost:7540042277784543232, IG reel DhIagzLh0-2 (17974322559077384), IG story 18039041534948969. Scripts music_lib.py / ig_deliver.py / repo_publish.py are no longer in the repo: bed built with a local music_lib replacement from music/manifest.json, IG published with local REELS + ig_story_only.py."
+ },
+ {
+  "date": "20/12/2026",
+  "series": "finance101",
+  "topic": "FINANCE TERM: EBLR (external benchmark lending rate) - the benchmark that decides how fast an RBI hike reaches a home loan. EBLR = RBI repo + a fixed bank spread, and banks must reset external-benchmark loans at least once every 3 months (EBLR framework introduced 2019); MCLR is an internal benchmark built from the bank's cost of funds, so it moves on its own calendar. News hook: after the RBI's 50 bps hike to 6.00% on 04/12/2026, SBI on 15/12/2026 raised EBLR 8.15% -> 8.65% and RLLR 7.75% -> 8.25% (the full 50 bps) but its 1-year MCLR only 8.85% -> 8.95% (+10 bps, a fifth); HDFC Bank base rate 8.75% and 1-yr MCLR 8.50% from 07/12, BoB BRLLR 8.15% -> 8.65% from 05/12 and MCLR +10 bps from 12/12, Canara MCLR +10 bps from 12/12. Teach: a higher rate does not always mean a higher EMI - the lender can stretch tenure instead. Tone caution, mood tense (geronic-the-punisher), renderer v2, 60 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, no chart, beat card = +50 bps, icons percent/cal-tick/chart. LinkedIn urn:li:ugcPost:7540231735389818880, IG reel https://www.instagram.com/reel/DhJxOx2TPFt/, IG story 4055989934518232152. HQ film videos/201226-finance101-li.mp4 (uploaded to LinkedIn from that public URL, status AVAILABLE)."
  }
 ]
