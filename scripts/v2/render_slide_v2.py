@@ -207,18 +207,76 @@ def _lantern(img, ink, cx=900, cy=560, k=1.5):
 
 
 def _tree(img, ink, cx=810, cy=610, k=1.15):
+    """Christmas fir - a layered watermark, not a flat wedge (v2.20, 20/12/2026).
+
+    The old motif was three stacked triangles at one alpha, so they blended into
+    a single pale grey wedge that read as a placeholder and fought the point
+    cards, with a plain rectangle for a trunk and three specks for stars (one of
+    them landing inside point card 1). It is now drawn the way the diya and
+    gurudwara motifs are: a warm bloom, four fir tiers with a zigzag branch
+    edge, a light string along each tier's own edge, a real five-point star with
+    a halo, a tapered trunk, and a few soft warm bokeh blobs. Everything stays
+    low-alpha and behind the glass cards, and the whole motif ends above
+    y ~1060 so it can never sit behind the disclaimer strip.
+    """
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
-    for i, (w, h) in enumerate(((150, 150), (118, 132), (86, 112))):
-        top = cy + i * 108 * k
-        d.polygon([(cx, top - h * k), (cx - w * k, top), (cx + w * k, top)], fill=ink + (68,))
-    d.rectangle([cx - 16 * k, cy + 240 * k, cx + 16 * k, cy + 330 * k], fill=ink + (70,))
-    for sx, sy, sr in ((cx - 210, cy - 130, 9), (cx - 130, cy - 40, 6), (cx + 150, cy - 150, 7)):
-        d.polygon([(sx, sy - sr * 2), (sx + sr * 0.7, sy - sr * 0.5), (sx + sr * 2, sy - sr * 0.2),
-                   (sx + sr * 0.8, sy + sr * 0.7), (sx + sr * 1.2, sy + sr * 2), (sx, sy + sr * 1.2),
-                   (sx - sr * 1.2, sy + sr * 2), (sx - sr * 0.8, sy + sr * 0.7), (sx - sr * 2, sy - sr * 0.2),
-                   (sx - sr * 0.7, sy - sr * 0.5)], fill=ink + (95,))
-    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(1)))
+    crown = cy - 100 * k
+    gold, warm_red = (255, 205, 105), (255, 124, 104)
+
+    # warm bloom behind the tree, so the silhouette sits in light, not on a plate
+    d.ellipse([cx - 210 * k, crown + 60 * k, cx + 210 * k, crown + 420 * k],
+              fill=(255, 150, 90, 18))
+
+    tiers = [(56, 88), (84, 176), (112, 264), (140, 352)]
+    base_bottom = crown
+    for i, (hw, base_off) in enumerate(tiers):
+        apex = crown + i * 56 * k
+        base = crown + base_off * k
+        base_bottom = base
+        hw_k = hw * k
+        n, m = 8, 7
+        right = [(cx + hw_k * (j / n), apex + (base - apex) * (j / n)) for j in range(1, n + 1)]
+        left = [(2 * cx - x, y) for (x, y) in reversed(right)]
+        bottom = [(cx + hw_k - 2 * hw_k * (j / m), base + (24 * k if j % 2 else 0))
+                  for j in range(m + 1)]
+        d.polygon([(cx, apex)] + right + bottom[1:] + left, fill=ink + (30,))
+        d.line(right, fill=ink + (88,), width=max(2, int(3 * k)))
+        d.line(left, fill=ink + (88,), width=max(2, int(3 * k)))
+        d.line(bottom, fill=ink + (96,), width=max(2, int(3 * k)))
+        # a light string on this tier's own branch tips - the detail that makes
+        # the silhouette read as a Christmas tree at a glance
+        for j in range(0, m + 1, 2):
+            x, y = bottom[j]
+            col = gold if (i + j) % 4 else warm_red
+            d.ellipse([x - 15 * k, y - 15 * k, x + 15 * k, y + 15 * k], fill=col + (34,))
+            r = 5.6 * k
+            d.ellipse([x - r, y - r, x + r, y + r], fill=col + (170,))
+
+    # tapered trunk, kept short so nothing reaches the disclaimer strip
+    tw, th = 14 * k, 58 * k
+    d.polygon([(cx - tw, base_bottom - 6), (cx + tw, base_bottom - 6),
+               (cx + tw * 0.66, base_bottom + th), (cx - tw * 0.66, base_bottom + th)],
+              fill=ink + (58,))
+
+    # five-point star on the crown, with a tight halo
+    sr = 25 * k
+    d.ellipse([cx - sr * 1.9, crown - sr * 1.9, cx + sr * 1.9, crown + sr * 1.3],
+              fill=gold + (42,))
+    star = []
+    for j in range(10):
+        a = math.radians(-90 + 36 * j)
+        rr = sr if j % 2 == 0 else sr * 0.44
+        star.append((cx + rr * math.cos(a), crown - 8 + rr * math.sin(a)))
+    d.polygon(star, fill=gold + (160,))
+
+    # soft warm bokeh, high in the frame - light bloom, never specks on the type
+    rnd = random.Random(11)
+    for _ in range(5):
+        bx, by = rnd.randint(90, W - 90), rnd.randint(150, int(crown) - 40)
+        br = rnd.randint(24, 52)
+        d.ellipse([bx - br, by - br, bx + br, by + br], fill=(255, 190, 130, rnd.randint(10, 18)))
+    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(1.6)))
 
 
 def _holi(img, ink, cx=0, cy=0, k=1.0):
