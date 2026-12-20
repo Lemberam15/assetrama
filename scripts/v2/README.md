@@ -252,7 +252,7 @@ Festival posts use their own imagery, not the generic plate. Set BOTH
 | `gurpurb` | gurudwara dome + side domes + finial, warm rays |
 | `diwali` | three diyas with flames |
 | `eid` | crescent, stars and hanging lanterns |
-| `christmas` | tree, trunk and stars |
+| `christmas` | layered fir: four branch tiers with a light string, five-point star, tapered trunk, warm bokeh |
 | `holi` | soft colour clouds |
 | `ganesh` | diya row (override with a plate) |
 | `newyear` | firework bursts |
@@ -261,6 +261,17 @@ The motif is drawn in code at low alpha BEHIND the glass cards, so it reads as a
 watermark through the glass and never fights the text. A photo plate at
 `assets_v2/plates/<festival>.png` (Ram's ChatGPT Go batch) wins over the drawn
 motif automatically. Never put festival imagery behind the disclaimer strip.
+
+**Christmas fir (v2.20, 20/12/2026):** the `christmas` motif was three stacked
+triangles at ONE alpha plus a plain rectangle trunk and three specks for stars,
+so it blended into a single pale grey wedge that read as a placeholder and
+fought the point cards (one star landed inside point card 1). It is now drawn
+the way the diya and gurudwara motifs are: a warm bloom, four fir tiers whose
+bottom edge zigzags into branch tips, a string of gold/red lights on each tier's
+own edge, a real five-point star with a tight halo, a tapered trunk and a few
+soft bokeh blobs - all low-alpha and behind the glass, ending above y ~1060 so
+it can never reach the disclaimer strip. Nothing else changed: a non-festival
+slide and the diwali / gurpurb / newyear motifs render byte-identical.
 
 ## Instagram 9:16 reel (v2)
 
