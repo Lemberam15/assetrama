@@ -1,10 +1,5 @@
 [
   {
-    "date": "04/12/2026",
-    "series": "finance101",
-    "topic": "MARKET WRAP: Sensex snapped a three-session fall on 04/12/2026 and closed 429.57 pts (+0.52%) at 83,796.94, Nifty 50.40 pts (+0.20%) at 25,698.90, after the RBI's 50 bps repo hike to 6.00% at 10:00 IST - banks led (Nifty Bank +1.33%), Sensex ran up 811 pts to 84,178.36 intraday then gave back about half; FIIs net sold Rs 456.31 cr and DIIs net bought Rs 743.19 cr in the cash market (NSE provisional, 04/12), so net institutional +287 cr. Tone caution, mood tense (the-mountain-simulation-worlds). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, chart = FII/DII bars from zero. LinkedIn urn:li:ugcPost:7534630709609656321, IG reel https://www.instagram.com/reel/Dgh9zm7OEIx/, IG story 4044786511984850678"
-  },
-  {
     "date": "05/12/2026",
     "series": "finance101",
     "topic": "FINANCE 101 - LFPR (labour force participation rate): US November payrolls fell 6,000 vs +86,000 expected (Dow Jones consensus, 90,000 Reuters), September-October revised down 78,000 in total, three-month average just 47,000, yet unemployment fell to 4.0% from 4.1% - lowest since January 2025 - because 178,000 people left the labour force and participation slipped to 61.8% from 61.9% (BLS report, 04/12/2026, 8:30 a.m. ET; verified via CNBC, Reuters, Haver, JEC). Tone neutral, mood finance101 (atlasaudio-motivation-corporate). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook SFX. LinkedIn urn:li:ugcPost:7534796204933529600, IG reel https://www.instagram.com/reel/DgjJE5bhvaO/, IG story 4045117598725182632"
@@ -248,5 +243,10 @@
     "date": "20/12/2026",
     "series": "event",
     "topic": "MARKET ALERT: a Houthi drone struck Khazeen Gas Co, a GASCO LPG unit in Jeddah, on Sunday 20/12/2026 - the Saudi-led coalition (spokesman Maj Gen Turki al-Maliki) said authorities were responding and vowed a firm response; the attack came hours after the Houthis warned they would target Saudi Red Sea ports in retaliation for Saudi strikes on Yemen's Ras Issa port, and a day after Saudi air defences downed a drone and a cruise missile aimed at the Riyadh region. Oil context: February Brent settled $90.01 on Friday 18/12/2026, up about 6% for the week (6.1% Upstox, 6.2% Globe Korea/Google News) after an early-week slide on surplus concerns; WTI Jan $81 (+5.2%). Indian markets were closed on Sunday, so the first price is Monday 21/12 open. Verified via Reuters, Anadolu, Al Arabiya, Arab News, Gulf News, Straits Times, Al Jazeera, CNN Arabic, Asharq Al-Awsat, Upstox. Tone bearish, mood urgent (eduardbykovets-the-destroyer). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook SFX. LinkedIn urn:li:ugcPost:7540343003463364608, IG reel https://www.instagram.com/reel/DhKj8fbohWK/, IG story 18297044485293335. HQ film videos/201226-event-li.mp4."
+  },
+  {
+    "date": "20/12/2026",
+    "series": "geopolitics",
+    "topic": "GEOPOLITICS & MARKETS: India bought $2.83 bn of silver in November 2026, up 163.41% on November 2025 ($1.07 bn), plus $9.68 bn of gold (+140.77% from $4.02 bn) - bullion and crude drove about 70% of the $28.74 bn rise in merchandise imports (petroleum $26.82 bn, +90.14%) and the goods deficit hit a record $49.63 bn (PIB/Commerce Ministry 14/12; Reuters poll was $33.5 bn; October $39.88 bn); silver MCX Rs 1,51,330/kg on Friday 18/12, 63.97% below the 29/01/2026 record of Rs 4,20,048, gold Rs 1,26,030/10g; CBIC notification 107/2026-Customs (NT) cut silver's tariff value 3.05% to $1,398/kg and raised gold's 1.37% to $1,185/10g from 16/12; rupee ~92.3. Tone caution, mood solemn (libertybeats-the-saviour), renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, chart = Nov 2025 vs Nov 2026 bullion imports in $ bn. LinkedIn urn:li:ugcPost:7540389703578099712, IG story only (no reel) 17930419773206053"
   }
 ]
