@@ -59,6 +59,8 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [21/12/2026] news: India's November trade gap exists as three published numbers (goods+services $33.54 bn, merchandise $49.63 bn). Name which measure any card uses.
 - [21/12/2026] news: the results chip has no Indian story until the Q3 FY27 season opens on 13 January. Generate a results-calendar card from exchange board-meeting intimations.
 - [20/12/2026] news: add a `site_qc.py` assertion that no snapshot row repeats an 8-word span (a duplicated fragment shipped on 20/12).
+- [21/12/2026] news: the whole market wrap (300+ words) lives inside one `<h2>`, so the page has no real heading outline above the table; move it to a `<p>`/lede and keep the h2 short.
+- [21/12/2026] news: intraday cards link to publisher live blogs, whose URL later recycles to a different session, so "Read the source" stops matching the card within a day. Prefer settled article URLs, or re-point the card once the session closes.
 
 ## Open — v2 renderer (LinkedIn pipeline, not part of the website review)
 - [02/12]–[21/12] v2.13–v2.21 renderer notes: point-card figures, chart bar direction for negatives, focal-point bars, row-label column measured from its own labels, OUTSIDE-bar value tone, hook underline, Christmas fir and New Year fireworks motifs — all shipped and logged in the renderer commits; keep new motif work documented in `scripts/v2/README.md` rather than here.
