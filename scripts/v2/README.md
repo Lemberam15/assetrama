@@ -273,6 +273,17 @@ soft bokeh blobs - all low-alpha and behind the glass, ending above y ~1060 so
 it can never reach the disclaimer strip. Nothing else changed: a non-festival
 slide and the diwali / gurpurb / newyear motifs render byte-identical.
 
+**New Year fireworks (v2.21, 21/12/2026):** the `newyear` motif was three sets of
+12 straight spokes at ONE alpha each, with no burst head, no core and no trail,
+so it read as three pale wire stars behind the cards - the same placeholder
+problem the Christmas fir had before v2.20. Each burst is now a chrysanthemum:
+its spokes fade along their own length and end in a lit head, a soft bloom sits
+behind it and a bright core at its centre; two rocket trails rise into the frame
+and a few sparks fall between the bursts. Everything stays low-alpha and behind
+the glass, every burst ends above y ~1060 so nothing can reach the disclaimer
+strip, and a non-festival slide plus the diwali / christmas / gurpurb motifs
+render byte-identical.
+
 ## Instagram 9:16 reel (v2)
 
 ```
