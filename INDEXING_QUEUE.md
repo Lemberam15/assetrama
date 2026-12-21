@@ -55,6 +55,11 @@
 - [14/12/2026] site:lemberam15.github.io/assetrama returned 20 indexed URLs on the first page of results, including the home page, news.html, search.html, lessons-linked articles, sip-calculator.html, cagr-calculator.html, emi-calculator.html, ppf-calculator.html and compound-interest-calculator.html. No page found de-indexed; 58 pages were listed in sitemap.xml at the time of the check (60 after this week's two new lessons).
 - [14/12/2026] Key-page spot check: SIP calculator, EMI calculator and the lessons library all appear in search results with their own titles and snippets.
 
+## Requested
+- [21/12/2026] https://lemberam15.github.io/assetrama/income-tax-calculator.html
+- [21/12/2026] https://lemberam15.github.io/assetrama/articles/what-is-pe-ratio.html
+- [21/12/2026] Weekly spot check: 50 URLs surface for `site:lemberam15.github.io/assetrama` (the search backend caps at 50), including all 15 calculators and the lessons library. Not surfacing: what-is-an-etf, what-is-epf, sukanya-samriddhi-yojana, what-is-ppf, xirr-vs-cagr, what-is-a-recurring-deposit, what-is-a-gold-etf — recheck next week now that every page carries a real `dateModified`.
+
 ## Done
 - [28/09/2026] https://lemberam15.github.io/assetrama/compound-interest-calculator.html
 - [28/09/2026] https://lemberam15.github.io/assetrama/articles/what-is-health-insurance.html
