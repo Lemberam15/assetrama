@@ -108,7 +108,7 @@ def check_dup_ids(p):
             fails.append('%s: id="%s" is used %d times' % (p.relative_to(ROOT), k, v))
 
 
-CARD = re.compile(r'<a class="card [^"]*" data-cat="[a-z]+" href="([^"]+)">\s*'
+CARD = re.compile(r'<a class="card[^"]*" data-cat="[a-z]+" href="([^"]+)">\s*'
                   r'<div class="art".*?<h2>(.*?)</h2>', re.S)
 COUNT = re.compile(r'<p class="count" id="count">(\d+)\s+(\w+)</p>')
 ITEMLIST = re.compile(r'<script type="application/ld\+json">(\{"@context": "https://schema.org", '
