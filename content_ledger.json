@@ -1,11 +1,6 @@
 [
  {
   "date": "06/12/2026",
-  "series": "finance101",
-  "topic": "FINANCE TERM: offer for sale vs fresh issue - an all-OFS issue sends zero rupees to the company. Encube Ethicals' Rs 2,830.79 crore IPO is entirely an offer for sale (4.31 crore shares, Rs 625-657, promoter Mehul Madhusudan Shah Rs 1,830 cr + Frontier Investment Holdings Rs 1,000 cr selling their own shares), closes 07/12/2026, lot 22 = Rs 14,454, lists 10/12, post-issue mcap ~Rs 20,034 cr; the company gets none of the proceeds. Tone neutral, mood calm (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook. LinkedIn urn:li:ugcPost:7535158469356855296, IG reel https://www.instagram.com/reel/DgluLatuYT5/, IG story 4045843209220571927"
- },
- {
-  "date": "06/12/2026",
   "series": "moneystory",
   "topic": "MONEY STORY: FII buying stalled the moment December began - cash-market FII net buying was a record Rs 1,35,884 crore in November (20 sessions, NSE/BSE provisional; NSDL total Rs 1.62 trn, highest month on record), but only Rs 340 crore in December's first four sessions through 4/12; last week (30 Nov-4 Dec) they net bought Rs 6,645 crore and Rs 6,305 crore of it landed on Monday 30/11 alone (~95%, Livemint/Upstox 06/12), then net sales of Rs 1,552 crore across Thursday 3/12 and Friday 4/12; Nifty still closed the week +0.3% at 25,698.90, Sensex +0.5% at 83,796.94. Tone caution, mood tense (geronic-the-punisher). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7535234161985642497, IG story only (no reel) media 18101320115672123"
  },
@@ -248,5 +243,10 @@
   "date": "21/12/2026",
   "series": "geopolitics",
   "topic": "GEOPOLITICS & MARKETS: Brent's 6% week is a Rs 1 lakh crore-a-year bill for India - Brent settled $90.02 on Friday 18/12/2026, up 6.19% on the week from $85.86 on 11/12, on Iranian attacks on Gulf tankers and Houthi strikes on Saudi Arabia, and traded $90.39-90.50 on Monday 21/12. India imported 245.8 MMT of crude in FY2025-26 (PPAC) = about 4.94 million barrels a day at 7.33 bbl/t, so every $1 on Brent is about $1.8 bn a year and $6 is about $10.8 bn = roughly Rs 1,00,000 crore at 92.31 (Rs 99,865 crore). The offset: the rupee CLOSED at 92.31 on Friday 18/12, eleven paise STRONGER than 92.42 on 11/12 despite the oil spike, because about $20 bn of foreign money bought Indian equities since early November (record $16.69 bn in November alone, Reuters), with dollar selling by foreign banks on Monday; dollar index 106.29 near a 21-month high after the Fed's 9/12 hike to 4.00-4.25% and more signalled for 2027. Tone caution, mood urgent (eduardbykovets-the-destroyer via music_lib, hook riser + impact). Renderer v2, 60.5 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, no chart, beat card = Rs 1,00,000 cr annualised. LinkedIn urn:li:ugcPost:7540751458552483840, IG story only (no reel) media 18127564075944638. HQ videos/211226-geopolitics-li.mp4"
+ },
+ {
+  "date": "21/12/2026",
+  "series": "finance101",
+  "topic": "MARKET WRAP: Sensex 83,277.82 (-376.58 pts, -0.45%) and Nifty 25,562.55 (-166.00 pts, -0.65%) on 21/12/2026, a one-month closing low for both, with PSU banks and metals leading the fall (2,781 stocks down vs 1,467 up). Flows (NSE provisional cash market): FIIs net SOLD Rs 9,429.67 crore (bought 13,769.35, sold 23,199.02) while DIIs net bought Rs 7,654.64 crore (bought 21,493.93, sold 13,839.29), combined -Rs 1,775 crore. Tone bearish, mood solemn (libertybeats-the-saviour), renderer v2, 60 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx, two-way FII/DII chart (baseline 0, FII marked key). LinkedIn urn:li:ugcPost:7540790455366602753, IG reel https://www.instagram.com/reel/DhNvXGWQzEa/, IG story 4057107480143705993. HQ film videos/211226-finance101-wrap-li.mp4."
  }
 ]
