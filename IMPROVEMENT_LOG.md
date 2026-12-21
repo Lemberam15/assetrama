@@ -38,6 +38,7 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [19/12/2026] articles: keep one dated SBI-card fragment that every lesson and the FD calculator read from, and fail the build when any bank-card rate is older than 30 days.
 - [20/12/2026] articles: capital-gains-tax-mutual-funds and fd-vs-debt-funds state the debt-fund slab rule three times each (body, FAQ, JSON-LD answer) in slightly different wording. Keep one canonical sentence.
 - [20/12/2026] articles: eight lessons quote a live number a reader will act on (PPF 7.1%, SSY 8.2%, the SBI card, EPF 8.25%, worked examples) with no "as of" line beside it. Ship one dated fragment per rate and print the date beside it.
+- [22/12/2026] articles: nothing asserts that every file in `articles/` has a card on lessons.html and a sitemap entry. The area 4 audit only proves the eight pages it opens are structurally sound; an orphan article would sit unpublished and unflagged.
 - [30/11/2026] articles: state the audit order explicitly in a repo note — the hourly "area 4 / area 5" split was read two different ways on 17/12 and 19/12.
 
 ## Open — news page (hourly cycle, needs the generator not a hand edit)
@@ -63,6 +64,7 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [21/12/2026] news: the whole market wrap (300+ words) lives inside one `<h2>`, so the page has no real heading outline above the table; move it to a `<p>`/lede and keep the h2 short.
 - [21/12/2026] news: intraday cards link to publisher live blogs, whose URL later recycles to a different session, so "Read the source" stops matching the card within a day. Prefer settled article URLs, or re-point the card once the session closes.
 
+- [22/12/2026] news: a card's meta date is the date the card was written, not the date of the event it describes, so a 21 December session can be labelled 22 Dec 2026 and the 72-hour sweep cannot tell freshness from labelling. Store the event date separately and sweep on it.
 - [21/12/2026] news: the Nifty snapshot row shipped an intraday low of 25,540.90 against 25,532.85 in NSE's own `ind_close_all_<ddmmyyyy>.csv`. Pull the index levels straight from that NSE file and assert each row equals it.
 - [21/12/2026] 404.html is the only page in the tree with no `rel="canonical"` — correct for a 404, but nothing records that exception, so the area 6 rotation flags it as a defect every cycle. Teach `site_qc.py` to skip 404.html and assert the rest still carry one.
 
