@@ -291,15 +291,70 @@ def _holi(img, ink, cx=0, cy=0, k=1.0):
     img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(30)))
 
 
-def _fireworks(img, ink, cx=800, cy=700, k=1.6):
+def _fireworks(img, ink, cx=800, cy=620, k=1.6):
+    """New Year fireworks - real bursts, not twelve straight spokes (v2.21, 21/12/2026).
+
+    The old motif was three sets of 12 straight spokes at ONE alpha each, with
+    no burst head, no core and no trail, so at 1080 px it read as three pale
+    wire stars - the same placeholder problem the Christmas fir had before
+    v2.20. It is now drawn the way the fir and the diya row are: each burst is
+    a chrysanthemum whose spokes fade along their own length and end in a lit
+    head, with a soft bloom behind it and a bright core; two rocket trails rise
+    into the frame with a spark head; a few sparks fall between the bursts.
+    Everything stays low-alpha and BEHIND the glass cards, and every burst ends
+    above y 1060, so nothing can sit on the disclaimer strip.
+    """
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
-    for ox, oy, r in ((0, 0, 150), (-180, 150, 90), (120, 210, 70)):
-        x, y = cx + ox, cy + oy
-        for i in range(12):
-            a = math.radians(30 * i)
-            d.line([(x, y), (x + r * math.cos(a), y + r * math.sin(a))], fill=ink + (60,), width=3)
-    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(2)))
+    gold, white, ember = (255, 205, 105), (255, 240, 205), (255, 128, 108)
+    s = k / 1.6
+
+    def burst(bx, by, r, col, spokes, spin=0.0, core=1.0):
+        # soft bloom, so the burst sits in its own light instead of on the plate
+        d.ellipse([bx - r * 1.25, by - r * 1.25, bx + r * 1.25, by + r * 1.25],
+                  fill=col + (16,))
+        # chrysanthemum: every spoke fades along its own length, head on the tip
+        for i in range(spokes):
+            a = math.radians(spin + 360.0 * i / spokes)
+            ca, sa = math.cos(a), math.sin(a)
+            for s0, s1, al in ((0.08, 0.52, 68), (0.50, 0.80, 46), (0.78, 1.0, 26)):
+                d.line([(bx + r * s0 * ca, by + r * s0 * sa),
+                        (bx + r * s1 * ca, by + r * s1 * sa)],
+                       fill=col + (al,), width=max(1, int(round(3 * s))))
+            hx, hy = bx + r * ca, by + r * sa
+            hr = max(2.0, 3.2 * s)
+            d.ellipse([hx - hr, hy - hr, hx + hr, hy + hr], fill=col + (150,))
+        cr = r * 0.17 * core
+        d.ellipse([bx - cr, by - cr, bx + cr, by + cr], fill=col + (36,))
+        cw = cr * 0.42
+        d.ellipse([bx - cw, by - cw, bx + cw, by + cw], fill=white + (120,))
+
+    def trail(x0, y0, x1, y1, col):
+        # a rocket on its way up: thin stem, lit head, faint halo
+        d.line([(x0, y0), (x1, y1)], fill=col + (34,), width=max(1, int(round(2 * s))))
+        hr = max(2.0, 3.0 * s)
+        d.ellipse([x1 - hr * 2.6, y1 - hr * 2.6, x1 + hr * 2.6, y1 + hr * 2.6], fill=col + (30,))
+        d.ellipse([x1 - hr, y1 - hr, x1 + hr, y1 + hr], fill=white + (110,))
+
+    # one large burst, a smaller counterweight, a low distant one and two sparks
+    burst(800, 560, 180, gold, 20, spin=8, core=1.0)
+    burst(250, 830, 108, ember, 16, spin=4, core=0.9)
+    burst(560, 905, 58, white, 13, spin=10, core=0.8)
+    burst(995, 700, 52, gold, 12, spin=6, core=0.8)
+    burst(455, 620, 34, ember, 10, spin=3, core=0.7)
+
+    trail(180, 1046, 232, 880, gold)
+    trail(880, 1036, 828, 792, ember)
+
+    # falling sparks, low alpha - light in the air, never specks on the type
+    rnd = random.Random(23)
+    for _ in range(14):
+        sx, sy = rnd.randint(90, W - 90), rnd.randint(420, 1000)
+        sr = rnd.uniform(1.6, 3.0)
+        d.ellipse([sx - sr, sy - sr, sx + sr, sy + sr],
+                  fill=(gold if rnd.random() > 0.4 else white) + (rnd.randint(55, 95),))
+
+    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(1.5)))
 
 
 FESTIVAL_DRAW = {"gurpurb": _gurudwara, "diwali": _diya_row, "eid": _crescent,
