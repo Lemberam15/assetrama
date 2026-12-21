@@ -22,6 +22,7 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [30/11/2026] calculators: the ₹ formatting and input-clamping code is copy-pasted across every calculator. Extract one shared helper.
 - [30/11/2026] articles: add a pre-commit check that every article's internal href resolves to a real file (site_qc already does this — wire it to a pre-commit hook).
 - [09/12/2026] scripts: add a check that every `$('id')` in a page's inline script matches an element in that page.
+- [22/12/2026] index: that check must whitelist null-guarded lookups first — the home page's inline calculator script still references six ids that live only on the calculator pages (`calcChart`, `pbar`, `step`, `stepField`, `stepOut`, `yearBody`) and every one is wrapped in an `if`, so a naive id-vs-DOM check would fail on every audit.
 - [15/12/2026] search: add a `site_qc.py` check that every sitemap URL except search.html has exactly one search card pointing at it.
 
 ## Open — content and SEO
