@@ -1,11 +1,6 @@
 [
  {
   "date": "05/12/2026",
-  "series": "geopolitics",
-  "topic": "GEOPOLITICS: gold's 4 December U-turn - spot gold slid to $3,630 in London, then November payrolls at -6,000 (vs +90,000 expected) pulled the dollar off a 21-month high and bullion closed $3,795, +1.65% on the day and +3.9% on the week, a third weekly rise; MCX February gold fell to a Rs 1,26,050 low then closed Rs 1,30,242 (+0.33%, +Rs 429), a Rs 4,192 rebound, while MCX silver stayed about 5% down; rupee closed 93.00 (-3 paise) after the RBI's 50 bps hike to 6.00%, dollar index 105.23 intraday then 104.95 at the close, 10-year US yield 5.016%, Brent settled $91.63 (-1.41%) on Iran talk of talks; CME FedWatch ~90-95% for a 25 bps hike on 9 Dec. Tone caution, mood solemn (libertybeats-the-saviour). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook SFX. LinkedIn urn:li:ugcPost:7534953759404322816, IG story 4045431961655881308 (story only, no reel per cadence)."
- },
- {
-  "date": "05/12/2026",
   "series": "event",
   "topic": "MARKET ALERT: three tankers hit off Fujairah in 18 hours (4-5/12) - India-flagged VLCC MT Desh Viraat (SCI) struck, all 33 Indian crew safe (shipping ministry); Iran's IRGC says no regional oil exports until the US lifts its blockade of Iranian ports, Trump warns of strikes without a lasting deal; Brent settled $91.63 on 4/12, down $1.31 (-1.41%), week up 0.87%, oil still pricing a 2027 surplus - Iran threat window for Monday's open. Tone caution, mood urgent. LinkedIn urn:li:ugcPost:7535028819070492672, IG reel Dgky0jwteHT, IG story 4045582441631845217"
  },
@@ -248,5 +243,10 @@
   "date": "21/12/2026",
   "series": "finance101",
   "topic": "PRE-MARKET: overnight global cues into 21/12/2026 - Wall Street's third straight up day: Dow 49,574.63 (+600.84, +1.23%), S&P 500 7,301.33 (+104.73, +1.46%), Nasdaq 24,888.18 (+468.00, +1.92%); S&P +5.9% and Nasdaq +7.7% over the three sessions, biggest 3-day gains for each since late April 2025, even as Micron fell 6.2% on a soft demand outlook. Asia followed on Monday: Nikkei +1.3% at 61,236 (prev close 60,482.40), Hang Seng +0.7% at 22,153 (prev 22,006.60), KOSPI +1.0%, Taiex +2.0%. GIFT Nifty ~25,810 at 08:16 IST (25,808.50), flat to mildly positive vs Friday's Nifty close of 25,728.55 (+68.30, +0.27%) and Sensex 83,654.40 (+67.85, +0.08%). Levels: 26,000 is the wall - most Nifty call OI for the 22/12 weekly expiry sits there, most put OI at 25,500; 25,450 is the crucial support, below it 25,300 then 25,000; 25,400-26,150 is the four-week range; VIX 13.39; US PCE due Wednesday 23/12, market shut Friday 25/12. Tone caution, mood calm (mixkit-deep-urban). Renderer v2, 60.5 s film (hook 2.5 + hold 50 + beat 4 + send 3.5), kinetic hook + hook sfx, beat card 26,000, no chart. LinkedIn urn:li:ugcPost:7540611811566510080, Instagram STORY ONLY (pre-market slot, no reel) 18161449924518198 https://www.instagram.com/stories/_assetrama/4056748156653023510 . HQ film videos/211226-finance101-li.mp4, story videos/211226-finance101-story.mp4."
+ },
+ {
+  "date": "21/12/2026",
+  "series": "moneystory",
+  "topic": "MONEY STORY: oil above $90 dragged Monday's session - Brent $90.50 (+0.5%) after a 6% week (first weekly gain in three weeks), as Iran hit tankers in the Gulf and Houthi strikes hit near Saudi's Jazan refinery; at noon Sensex 83,241 (-413, -0.49%), Nifty 25,586 (-142, -0.55%), Nifty PSU Bank -2.98% to 9,289.55 the worst sector, breadth 2,394 down / 1,392 up, India VIX +3.58% to 13.87, rupee 92.30 flat, dollar index 106.29, >80% odds of a January Fed hike. Chart: today's three worst sectors. Tone bearish, mood tense (geronic-the-punisher), renderer v2, 60.5 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7540670350297030656, IG story only (no reel) media 18582691798079978. HQ videos/211226-moneystory-li.mp4"
  }
 ]
