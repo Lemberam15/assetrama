@@ -62,6 +62,9 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [21/12/2026] news: the whole market wrap (300+ words) lives inside one `<h2>`, so the page has no real heading outline above the table; move it to a `<p>`/lede and keep the h2 short.
 - [21/12/2026] news: intraday cards link to publisher live blogs, whose URL later recycles to a different session, so "Read the source" stops matching the card within a day. Prefer settled article URLs, or re-point the card once the session closes.
 
+- [21/12/2026] news: the Nifty snapshot row shipped an intraday low of 25,540.90 against 25,532.85 in NSE's own `ind_close_all_<ddmmyyyy>.csv`. Pull the index levels straight from that NSE file and assert each row equals it.
+- [21/12/2026] 404.html is the only page in the tree with no `rel="canonical"` — correct for a 404, but nothing records that exception, so the area 6 rotation flags it as a defect every cycle. Teach `site_qc.py` to skip 404.html and assert the rest still carry one.
+
 ## Open — v2 renderer (LinkedIn pipeline, not part of the website review)
 - [02/12]–[21/12] v2.13–v2.21 renderer notes: point-card figures, chart bar direction for negatives, focal-point bars, row-label column measured from its own labels, OUTSIDE-bar value tone, hook underline, Christmas fir and New Year fireworks motifs — all shipped and logged in the renderer commits; keep new motif work documented in `scripts/v2/README.md` rather than here.
 - [10/12] pipeline: the kinetic hook is one import away from silently degrading on a fresh sandbox.
