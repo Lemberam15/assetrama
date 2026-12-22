@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://lemberam15.github.io/assetrama'
 CACHE = ROOT / 'scripts' / 'lastmod.json'
 SITEMAP = ROOT / 'sitemap.xml'
-TODAY = '2026-12-21'
+TODAY = __import__('datetime').date.today().isoformat()
 MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 
