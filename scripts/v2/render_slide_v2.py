@@ -925,13 +925,24 @@ def icon_badge(img, cx, cy, kind, pal):
         d.line([(cx, cy - 6), (cx, cy + 3)], fill=acc, width=4)
         d.ellipse([cx - 2, cy + 8, cx + 2, cy + 12], fill=acc)
     elif kind == "up":
-        d.line([(cx - 16, cy + 8), (cx, cy - 12)], fill=wht, width=4)
-        d.line([(cx, cy - 12), (cx + 16, cy + 8)], fill=wht, width=4)
-        d.line([(cx, cy - 12), (cx, cy + 18)], fill=acc, width=4)
+        # v2.22 (22/12/2026): the up/down arrows are the two glyphs v2 ships
+        # most (every gain and every fall), and both drew as a WIDE open
+        # chevron plus a thin accent stick: the wings spanned 32 px against a
+        # 24 px head, the 4 px shaft was drawn in the tone accent, and it met
+        # the chevron at its apex - so the one solid stroke in the glyph landed
+        # exactly where the head joins and SPLIT it. At badge size the mark read
+        # as a "V" with a coloured line stuck in it, not as an arrow, on the two
+        # icons that carry the direction of the whole post. Each is now one
+        # arrow: a 5 px white shaft that runs INTO a filled white triangular
+        # head (22 px wide, 13 px tall - the head-to-shaft ratio of a stock
+        # icon set), all white like the bell and the handset, so the direction
+        # reads at a glance and nothing is split. The accent still owns the
+        # badge ring and its wash; only the glyph itself changed.
+        d.line([(cx, cy + 20), (cx, cy - 8)], fill=wht, width=5)
+        d.polygon([(cx, cy - 21), (cx + 11, cy - 7), (cx - 11, cy - 7)], fill=wht)
     elif kind == "down":
-        d.line([(cx - 16, cy - 8), (cx, cy + 12)], fill=wht, width=4)
-        d.line([(cx, cy + 12), (cx + 16, cy - 8)], fill=wht, width=4)
-        d.line([(cx, cy + 12), (cx, cy - 18)], fill=acc, width=4)
+        d.line([(cx, cy - 20), (cx, cy + 8)], fill=wht, width=5)
+        d.polygon([(cx, cy + 21), (cx + 11, cy + 7), (cx - 11, cy + 7)], fill=wht)
     elif kind == "star":
         for i in range(8):
             a = math.radians(45 * i)

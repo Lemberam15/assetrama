@@ -81,6 +81,20 @@ draw an EMPTY circle.
    says "reopen/resume/opens". The bare word "closed" no longer picks
    `cal-x` - every market close ("Sensex closed 429.57 pts higher") used to
    draw a calendar with a cross - and "rupee"/"paise" now pick `rupee`.
+   **Solid arrows (22/12/2026):** `up` and `down` are the two glyphs v2 ships
+   most - one on every gain, one on every fall - and both drew as a WIDE open
+   chevron (32 px of wings over a 24 px head) plus a 4 px shaft in the tone
+   accent that met the chevron exactly at its apex, so the only solid stroke in
+   the glyph landed where the head joins and split it: at badge size the mark
+   read as a "V" with a coloured line stuck in it, on the icons that carry the
+   direction of the whole post. Each is now one arrow - a 5 px white shaft
+   running into a filled white triangular head (22 x 13 px, the head-to-shaft
+   ratio of a stock icon set), all white like the bell and the handset, so the
+   accent stays on the badge ring and its wash and nothing is split. Measured
+   on a bearish chart slide and a bullish no-chart slide: every changed pixel
+   inside the one badge box (x 191-225 / y 662-703, 0.031 % of the frame), and
+   the hook, beat and send cards byte-identical. A slide using any other icon
+   renders byte-identical.
 5. **Question = the caption's question**, 1-5 words, <= ~55 characters, rendered
    on the marker swipe. Answerable in one line, opinion-based.
 6. **CTA is content-matched and FOLLOW-framed** (see the slot table in SKILL.md).
