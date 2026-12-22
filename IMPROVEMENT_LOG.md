@@ -26,6 +26,7 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [15/12/2026] search: add a `site_qc.py` check that every sitemap URL except search.html has exactly one search card pointing at it.
 
 ## Open — content and SEO
+- [22/12/2026] search: the page is ~197 KB of HTML with all 61 cards painted up front — the same up-front-paint problem already logged for lessons.html, but larger because each card carries inline SVG. Past ~80 cards it should split by category or lazy-load.
 - [16/11/2026] lessons: the ItemList JSON-LD still carries no `dateModified`. Add one from the newest card's date.
 - [27/10] articles: sibling lessons are linked as `../articles/x.html` from inside `articles/` — correct but redundant. Normalise to `x.html` across the library.
 - [15/11/2026] index: FAQPage JSON-LD is still deferred. Add a short visible `.faq` block first, then the schema in the same commit.
@@ -41,6 +42,8 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [22/12/2026] articles: nothing asserts that every file in `articles/` has a card on lessons.html and a sitemap entry. The area 4 audit only proves the eight pages it opens are structurally sound; an orphan article would sit unpublished and unflagged.
 - [30/11/2026] articles: state the audit order explicitly in a repo note — the hourly "area 4 / area 5" split was read two different ways on 17/12 and 19/12.
 
+- [22/12/2026] scripts: `build_dates.py`'s fallback date was a hardcoded `TODAY = '2026-12-21'`, so any page missing from `lastmod.json` was stamped with a stale date — now derived from the real date. The news cron still never runs the script, so `news.html`'s `lastmod` sat a day behind every hourly run; wire `build_dates.py` into the news commit so the sitemap date follows the page.
+- [22/12/2026] 404.html (area 6 audit): confirmed clean — `noindex` present, no canonical needed, no broken links. The 21/12 entry asking `site_qc.py` to record that exception is still open, so this cycle re-confirmed it by hand instead of asserting it.
 ## Open — news page (hourly cycle, needs the generator not a hand edit)
 - [20/10] news: build-time checks that each card's outlet label matches its href domain and that no card href 404s.
 - [28/11/2026] news: snapshot rows have quoted a rounded "about 3%" against sources printing an exact move. Assert each row against its citation.
