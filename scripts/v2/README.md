@@ -158,6 +158,27 @@ draw an EMPTY circle.
    send cards byte-identical. The headline, beat figure, send card and every
    number keep their exact colours.
 
+12. **A point never ends on a stub line (23/12/2026).** The three point cards
+   are the largest text block on the slide after the headline and were the one
+   block still wrapped GREEDILY: a two-line point broke wherever the last word
+   landed, so a single 29 px word sat alone on line 2 - measured on shipped
+   shapes, "Gold Rs 1,23,698 per 10 g, down Rs 889 on the / day." (63 px tail
+   against a 649 px line), "Silver Rs 1,47,008 a kg, its third straight
+   record / close." (84 vs 660) and "Bullion funds took in Rs 2,140 crore in
+   the last four / weeks." (98 vs 712) - on cards the viewer reads for 50 s.
+   The same defect was fixed for the beat label, the send line and the
+   subheadline in v2.10 and for the headline in v2.15; the point cards never
+   got it. They now re-break through `wrap_balanced()`: only when the tail is
+   narrower than 55 % of the widest line, only at a legal currency/figure/unit
+   boundary, and only when both lines still fit - and only when nothing is
+   being cut, so a point that overruns its allowed lines keeps the exact greedy
+   text and the same CUT warning. Same font, size, start y and line COUNT: only
+   the break point moves, so no card can move and no line can start being cut
+   differently. Measured on a bullish no-chart slide: every changed pixel inside
+   x 288-998 / y 481-834 (the point-card text only), 1.65 % of the frame, hook,
+   beat and send cards byte-identical. A chart slide (one-line points) and a
+   slide whose point is CUT render byte-identical.
+
 ## Charts
 
 `"chart": {"title": ..., "baseline": <optional>, "bars": [{"label","value","display"}]}`
