@@ -1275,6 +1275,29 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
                   % (i + 1, len(_lines), _room,
                      " (chart present: points must be ONE line ~45 chars)" if has_chart else "",
                      " ".join(_lines[_room:])), file=sys.stderr)
+        else:
+            # v2.22 (23/12/2026): a point never ends on a stub line. The three
+            # point cards are the largest text block on the slide after the
+            # headline and they were the one block still wrapped GREEDILY, so a
+            # two-line point broke wherever the last word landed and left a
+            # one-word tail - measured on shipped shapes, "Gold Rs 1,23,698 per
+            # 10 g, down Rs 889 on the / day." (63 px tail against a 649 px
+            # line), "Silver Rs 1,47,008 a kg, its third straight record /
+            # close." (84 vs 660) and "Bullion funds took in Rs 2,140 crore in
+            # the last four / weeks." (98 vs 712) - a single 29 px word alone on
+            # line 2, on three cards the viewer reads for 50 s. The same defect
+            # was fixed for the beat label, the send line and the subheadline in
+            # v2.10 and for the headline in v2.15; the point cards never got it.
+            # They now re-break through wrap_balanced(): only when the tail is
+            # narrower than 55 % of the widest line, only at a legal
+            # currency/figure/unit boundary, and only when both lines still fit
+            # - and only when nothing is being cut, so a point that overruns its
+            # allowed lines keeps the exact greedy text and the same CUT warning.
+            # Same font, same size, same start y, same line COUNT: only the break
+            # point moves, so no card can move and no line can start being cut
+            # differently. A one-line point (every chart slide) is returned
+            # untouched, so those slides render byte-identical.
+            _lines = wrap_balanced(pt, pf, CW - 240)
         # v2.5 (01/12/2026): the hero figure now carries WEIGHT as well as
         # colour. 2026 finance-card practice is "the number in the bold face,
         # the change in the accent" - hierarchy from type weight, not colour
