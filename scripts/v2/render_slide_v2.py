@@ -642,7 +642,7 @@ def chart_panel(img, chart, pal, top, height=188):
         # and white on the loss red (3.64:1, AA for 24 px bold large text).
         # Bar geometry, label column, row pitch and the
         # outside-the-bar position are untouched, so no bar or row can move.
-        _vtxt = str(b.get("display", "")).replace("-", "\u2212")
+        _vtxt = numdash(str(b.get("display", "")))
         _vmax = (W - M) - 26
         _vcap = 24 if row >= 34 else 22
         _vin = False
@@ -1045,6 +1045,36 @@ def pick_icon(text, default="star"):
     return best
 
 
+def numdash(s):
+    """A hyphen BETWEEN two figures is a RANGE (en dash); one that LEADS a
+    figure is a MINUS (U+2212). v2.23 (24/12/2026).
+
+    Every numeric token used to take the real minus sign for any hyphen, so
+    "25,100-25,000" and "4.00-4.25%" (the Fed's target range, on the
+    geopolitics card) printed as "25,100\u221225,000" and "4.00\u22124.25%" -
+    a subtraction, not a range, and the wider minus glyph made the two numbers
+    look like one signed figure. The rule now follows the typography: a dash
+    with a digit on BOTH sides is a range (U+2013, the same width as a minus
+    on Poppins Medium 29 px: measured 20.53 vs 16.97 for the hyphen), anything
+    else keeps the true minus (negative figures, "-2,000" in a chart, the beat
+    card's sign). Widths only: the en dash is 3.6 px wider than the hyphen at
+    29 px and the point card keeps 14 px of right-hand slack, the chart value
+    is positioned from its own bbox, and the hero-bump fit test measures the
+    transformed word - so no line can reflow or leave its card.
+    """
+    if "-" not in s:
+        return s
+    out = []
+    for i, ch in enumerate(s):
+        if ch != "-":
+            out.append(ch)
+            continue
+        prev_d = i > 0 and s[i - 1].isdigit()
+        next_d = i + 1 < len(s) and s[i + 1].isdigit()
+        out.append("\u2013" if (prev_d and next_d) else "\u2212")
+    return "".join(out)
+
+
 def lit_text(img, xy, word, font, acc, deep, ramp=0.45, halo_a=0.26):
     """Draw one word as a LIT figure: tone gradient + a very soft halo.
 
@@ -1324,7 +1354,7 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
         for line in _lines[:_room]:
             row = []
             for word in line.split():
-                w = word.replace("-", "\u2212") if any(c.isdigit() for c in word) else word
+                w = numdash(word) if any(c.isdigit() for c in word) else word
                 fig = any(c.isdigit() for c in w) or "\u20b9" in w or "%" in w
                 if fig:
                     row.append((w, acc if fig_seen == 0 else acc2, fig_seen == 0))
@@ -1620,8 +1650,8 @@ def beat_card(spec, out, show_header=True):
     # "% 1.45") and a negative uses a real minus sign (v56 rule, 17/11/2026).
     _m = re.match(r"^(\D*?)([\d.,]+)(.*)$", val)
     prefix, digits, suffix = (_m.group(1), _m.group(2), _m.group(3).strip()) if _m else ("", val, "")
-    prefix = prefix.replace("-", "\u2212").strip()
-    suffix = suffix.replace("-", "\u2212")
+    prefix = numdash(prefix).strip()
+    suffix = numdash(suffix)
     # v2.2 (28/11/2026): the SIGN belongs to the figure, not to the label row.
     # A negative beat used to draw its real minus in WHITE at 0.4x, so it read
     # as a stray white dash floating beside the accent number (worst on the
