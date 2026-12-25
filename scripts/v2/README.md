@@ -229,6 +229,16 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
   the bar when the bar can hold the type, otherwise just outside that tip -
   right of a positive bar, left of a negative one). On a 4-6 bar panel the rows
   are too short for type inside a bar, so those values stay outside the tip.
+  **A value that lands on its own bar (25/12/2026):** on a 4-bar two-way panel
+  the key bar fills its whole half of the track, so there is no room outside
+  its tip - the outside slot clamped to the label column's right edge and the
+  value was drawn 4 px INSIDE the bar in the bar's own colour ("-1.9%" red on
+  red, unreadable). A value whose outside slot does not exist now takes the
+  normal inside-the-bar treatment (14 px inset, on-bar ink) when the bar can
+  hold the type and the row is at least 28 px tall; a 5-6 bar panel (22 px rows,
+  12 px bars) keeps its shipped position and only swaps to the on-bar ink when
+  the text lands on the bar. Every row with room outside, and every 2-3 bar,
+  one-way and baseline panel, renders byte-identical.
   A one-way panel (all positive, or all negative - every index-close chart)
   keeps the shipped geometry and renders byte-identical, and so does a panel
   with a non-zero `baseline`. Nothing to set in a spec: write the signs.

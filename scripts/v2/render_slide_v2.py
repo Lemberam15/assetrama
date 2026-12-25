@@ -664,6 +664,38 @@ def chart_panel(img, chart, pal, top, height=188):
             while _vf.size > 17 and (_bx1 + 12) + _vf.getbbox(_vtxt)[2] > _vmax:
                 _vf = F("Bold", _vf.size - 1)
         _vw = _vf.getbbox(_vtxt)[2]
+        # v2.24 (25/12/2026): a two-way panel whose longest bar fills its whole
+        # half of the track has NO room outside its tip. The v2.14 placement
+        # clamped the outside slot to the label column's right edge (M + 124)
+        # and kept the semantic ink, so on a 4-bar mixed panel the key row's
+        # value landed 4 px INSIDE its own bar in the bar's own red - measured
+        # on the 4-bar sector panel, "-1.9%" printed at 186 px over a bar that
+        # starts at 182 px, red on red, unreadable. The value now takes the
+        # documented inside-the-bar treatment (14 px inset, on-bar ink) when the
+        # outside slot does not exist AND the bar can hold the type AND the row
+        # is tall enough for it (bar height >= cap height) - so a 6-bar panel,
+        # whose 12 px bars sit under an 18 px value, keeps the shipped outside
+        # position untouched, and every row that has room outside is unchanged.
+        if (not _vin) and _mixed:
+            _out_x = (_bx0 - 12 - _vw) if _dl[_bi] < 0 else (_bx1 + 12)
+            if ((_out_x < M + 124 + _shift or _out_x + _vw > _vmax)
+                    and row >= 28                       # a 5-6 bar panel keeps v2.16's outside value
+                    and (_bx1 - _bx0) >= _vw + 24
+                    and (row - 10) >= int(_vf.size * 0.72)):
+                _vin = True
+        # v2.16: a muted supporting bar is darker than the accent, so the tone's
+        # `on` colour (built for the full accent) can fall under 3:1 on it. The
+        # key bar keeps the shipped colour; a supporting bar takes whichever of
+        # the two reads better on its own fill. Font, size and x are untouched
+        # - only the ink colour can change. (Computed once here because the
+        # v2.24 fallback below needs the same ink.)
+        if _bi == _key_i:
+            _onbar = (255, 255, 255, 255) if v < 0 else on + (255,)
+        else:
+            _mid = lerp(_bcol, _bdeep, 0.225)
+            _onbar = ((255, 255, 255, 255)
+                      if _contrast((255, 255, 255), _mid) >= _contrast(on, _mid)
+                      else on + (255,))
         if _vin:
             # the inside value sits at its documented 14 px inset from the bar's
             # own end (the shipped arithmetic used M+132, i.e. 2 px past the
@@ -671,18 +703,7 @@ def chart_panel(img, chart, pal, top, height=188):
             # the inset the v2.11 note already promised - the bar, row and label
             # column do not move)
             _vx = (_bx0 + 14) if (_mixed and _dl[_bi] < 0) else (_bx1 - _vw - 14)
-            # v2.16: a muted supporting bar is darker than the accent, so the
-            # tone's `on` colour (built for the full accent) can fall under 3:1
-            # on it. The key bar keeps the shipped colour; a supporting bar
-            # takes whichever of the two reads better on its own fill. Font,
-            # size and x are untouched - only the ink colour can change.
-            if _bi == _key_i:
-                _vcol = (255, 255, 255, 255) if v < 0 else on + (255,)
-            else:
-                _mid = lerp(_bcol, _bdeep, 0.225)
-                _vcol = ((255, 255, 255, 255)
-                         if _contrast((255, 255, 255), _mid) >= _contrast(on, _mid)
-                         else on + (255,))
+            _vcol = _onbar
         else:
             if _mixed and _dl[_bi] < 0:
                 _vx = max(_bx0 - 12 - _vw, M + 124 + _shift)
@@ -690,6 +711,12 @@ def chart_panel(img, chart, pal, top, height=188):
                 _vx = min(_bx1 + 12, _vmax - _vw)
             # v2.19: a supporting row's outside value steps back with its bar.
             _vcol = (col if _bi == _key_i else mute_ink(col)) + (255,)
+            # v2.24: on a 5-6 bar two-way panel the value is too tall for its
+            # 12 px bar, so it keeps the shipped outside position - but when
+            # that position clamps onto the bar itself, the semantic ink is
+            # the bar's own colour. The ink alone changes (nothing moves).
+            if _mixed and _vx < _bx1 and _vx + _vw > _bx0:
+                _vcol = _onbar
         d.text((_vx, y + (row - 10) / 2), _vtxt, font=_vf, fill=_vcol, anchor="lm")
         y += row
     if _mixed:
