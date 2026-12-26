@@ -1384,7 +1384,7 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
                 w = numdash(word) if any(c.isdigit() for c in word) else word
                 fig = any(c.isdigit() for c in w) or "\u20b9" in w or "%" in w
                 if fig:
-                    row.append((w, acc if fig_seen == 0 else acc2, fig_seen == 0))
+                    row.append((w, acc if fig_seen == 0 else acc2, fig_seen == 0, None))
                     fig_seen += 1
                 else:
                     # v2.17 (17/12/2026): the point's BODY words are soft white,
@@ -1404,17 +1404,41 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
                     # floor, so nothing becomes hard to read. Colour only: same
                     # font, size, baseline and advance width, so no line can
                     # reflow and no block can move.
-                    row.append((w, (230, 234, 242), False))
+                    row.append((w, (230, 234, 242), False, None))
+            # v2.25 (26/12/2026): a hero figure's own CURRENCY and UNIT step
+            # down so the digits are the thing that is big. On the beat card
+            # the currency word and the unit have been drawn at 0.4x white
+            # since v2.2 ("Rs" small, "10,766" huge, "crore" small); on the
+            # point cards the same figure shipped at one size, so "Rs 10,766
+            # crore" read as three equal words and only the colour separated
+            # the number. Short-form data-card guidance is the same: set the
+            # units, labels and sources smaller so they support the figure
+            # rather than compete with it. ONLY the hero figure's own prefix
+            # (a currency token) and suffix (a unit token) are affected - a
+            # supporting figure keeps its full-size prefix and unit, and a
+            # point with no unit word renders byte-identical. Smaller type is
+            # NARROWER, and the line breaks were already decided at 29 px, so
+            # no line can reflow, no line count can change and no card can
+            # move.
+            for _j, (_w, _c, _h, _r) in enumerate(row):
+                if not _h:
+                    continue
+                if _j and row[_j - 1][0] in CURRENCY_TOK:
+                    row[_j - 1] = (row[_j - 1][0], (184, 192, 206), False, "cur")
+                if _j + 1 < len(row) and row[_j + 1][0] in UNIT_TOK:
+                    row[_j + 1] = (row[_j + 1][0], (184, 192, 206), False, "unit")
             _plan.append(row)
         _asc = pf.getmetrics()[0]
+        _uf = F("SemiBold", 22)   # the hero figure's own currency / unit (v2.25)
         for row in _plan:
             _bump = False
-            if any(h for _, _, h in row):
-                _bump = sum((pfh.getbbox(w + " ")[2] if h else pf.getbbox(w + " ")[2])
-                            for w, _, h in row) <= CW - 240
+            if any(h for _, _, h, _ in row):
+                _bump = sum((pfh.getbbox(w + " ")[2] if h else
+                             (_uf.getbbox(w + " ")[2] if r else pf.getbbox(w + " ")[2]))
+                            for w, _, h, r in row) <= CW - 240
             x = M + 226
-            for w, col, h in row:
-                f = pfh if (h and _bump) else pf
+            for w, col, h, r in row:
+                f = pfh if (h and _bump) else (_uf if r else pf)
                 # v2.9 (05/12/2026): the hero figure is drawn LIT (tone ramp +
                 # quiet halo) instead of a flat accent fill, the same treatment
                 # the beat card's figure has carried since v2.3. Same xy, same

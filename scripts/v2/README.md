@@ -68,6 +68,17 @@ python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed.wav \
    Negative figures in the points and
    in the chart's `display` now use the true minus (U+2212), matching the beat
    card.
+   **Small currency, small unit (26/12/2026, v2.25):** the hero figure's own
+   currency token (`Rs`, `$`) and its own unit (`crore`, `lakh`, `bps`, ...)
+   now step down to 22 px SemiBold in a quiet grey, so the digits are the big
+   thing - the same relationship the beat card has drawn since v2.2 (currency
+   and unit at 0.4x white beside a huge figure). Before this, "Rs 10,766
+   crore" shipped as three equal 29 px words and only the colour separated the
+   number. Only the HERO's prefix and suffix are affected: a supporting figure
+   keeps its full-size prefix and unit, and a point with no unit word renders
+   byte-identical. Smaller type is narrower and the line breaks are already
+   fixed at 29 px, so no line can reflow, no line count can change and no card
+   can move.
 4. **Icons are chosen from the point's own words** (chart, cal-x,
    cal-tick, up, down, rupee, percent, shield, piggy, coins, bank, warn).
    Override with `"icons": ["chart","shield","percent"]` when the words mislead.
