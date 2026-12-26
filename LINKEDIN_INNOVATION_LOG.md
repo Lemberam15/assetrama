@@ -76,6 +76,7 @@ promotions, no employer mention. Trust IS the product.
 | 05/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 18 likes + **0 comments** across the last 30 media; 471 followers = exactly the 27/09/2026 baseline after 10 weeks and 223 posts | — | weakest number = Instagram reach/engagement/follower growth; v14 MUSIC shipped for it (loudness + character + arrangement) |
 | 12/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 30 likes + **0 comments** across the last 30 media; 471 followers, 240 media total | — | weakest number = IG reach + comments; v80 READ-ALONG SPOTLIGHT shipped for it |
 | 19/12/2026 | Instagram **468** (API) / LinkedIn no new report (baseline 1,562) | IG: **20 likes + 0 comments** across the last 30 media; 468 followers vs 471 on 27/09/2026 = **-3 across 259 posts** | — | weakest number = IG reach + comments + follower growth; v88 SO-WHAT card + 12-second sendable cut + music v15 energy arc |
+| 26/12/2026 | Instagram **469** (API) / LinkedIn no new report (baseline 1,562) | IG: **15 likes + 0 comments** across the last 30 media (15 of the 30 got zero likes); 469 followers vs 471 on 27/09/2026 = **net -2** | — | weakest number = IG reach + comments + follower growth; v96 CHAT CARD (the conversation beat) + music v16 message pop |
 
 ## 27/09/2026 (evening) — MISSION UPGRADE: #1 finance Instagram channel in 2 years
 
@@ -971,4 +972,111 @@ asset the audience already asks for (the SIP / Rule-of-72 one-page PDF) as the
 WhatsApp). A bio link to a named freebie converts far better than a link to the
 website homepage, and 300 names of people who asked for a SIP checklist is
 pitchable to a newsletter sponsor; 468 followers are not. No spend, no brand
+contact, nothing implemented without Ram's approval.
+
+
+## 26/12/2026 — v96: CHAT CARD — the conversation beat (+ music v16 message pop)
+
+**Growth data (pulled from the APIs first, before choosing anything):**
+- Instagram: **469 followers** (API, 26/12/2026) — the 27/09/2026 baseline was
+  471, so the account is **net -2**. Last 30 media: **15 likes, 0 comments**;
+  15 of those 30 posts got zero likes.
+- LinkedIn: no new number reported in chat this week — still the 1,562 baseline
+  of 26/09/2026. Update when Ram reports one.
+- **Weakest number: Instagram reach + comments + follower growth**, third week
+  running.
+
+**The diagnosis that drove this week.** Twelve weeks of work on the LOOK of one
+slide has not moved the line: beat cuts, count-up, chart build, send card,
+loop close, cold-open hook, kinetic hook, native 9:16, read-along spotlight, a
+music engine, a so-what card and a 12-second cut. So this week changed the
+SHAPE of the post, not its skin. The 2026 cross-domain research (outside
+finance): text-message threads are one of the year's biggest formats — 167
+breakouts in one library — with consistent craft rules: open on the odd
+message, name both speakers in the first second, reveal the replies ONE AT A
+TIME, give each bubble the time to read it twice, keep it mid-frame, one small
+sound per bubble. 76% of those breakouts start with no speech and 94% have
+text on screen in the opening — exactly this pipeline's no-voice, no-face
+constraint (faceless videos reached 2.76x their account's usual views vs
+1.69x typical). And finance reels that travel answer a question the viewer
+already has a private answer to — a two-person thread is the cheapest way to
+put that question in the viewer's own words.
+
+**What shipped (one new script, two patched, one new spec field):**
+1. **`scripts/chat_card.py` (NEW)** — a 1080x1350 card that tells the post's
+   idea as a message thread between YOU and ASSET RAMA: 3-5 bubbles, one idea
+   each, `you` bubbles accent-filled with dark text, `them` bubbles dark with
+   white text, 44 -> 26 px auto-fit, same header furniture, tone accent and
+   mandatory disclaimer as the other cards. New optional spec field:
+   `"chat": {"kicker", "you", "them", "lines": [{"from": "you"|"them", "text"}]}`.
+   `states_dir` also writes `state_01..NN.png` (bubble 1, then 1-2, ...).
+2. **`scripts/short_cut.py`** — optional 10th argument = the post's SPEC JSON.
+   The CHAT beat then replaces the slide beat in the 12-second cut (weight
+   0.40) and steps through the states one bubble at a time. Any chat error is
+   caught (`chat: skipped`) so the cut renders exactly as before. No 10th arg =
+   byte-for-byte v88 timeline.
+3. **`scripts/music_lib.py` v16 — the MESSAGE POP.** `cue_layer(...,
+   pops=[t...])`: a 60 ms upward chirp (420 -> 760 Hz) with a light octave at
+   ~2% gain at each bubble, applied before the loudness loop. Measured on a
+   12 s bed: **-13.50 LUFS with and without** (finance101), -13.57
+   (moneystory), peak unchanged; pop peak ~0.013-0.024 against a bed RMS of
+   ~0.17. `pops=None` is byte-for-byte v15.
+
+**Backward compatible:** pure addition. `render_slide.py`, `make_video.py`,
+`reel_916_encode.py`, `reel_916_slide.py`, the 4:5 slide, the 20 s LinkedIn
+film, the captions, the CTA table, the tone colours and the red-for-negative
+chart rule are unchanged. No posting cron touched, nothing posted.
+
+**Post types affected:** all 12 daily slots + festival/event posts, as the
+Instagram edition (same assets, 12 s cut).
+
+**QC (measured, both samples):**
+- `SampleA_chat_reel.mp4` — 12.00 s, 1080x1920, 12 fps, H.264 + AAC,
+  **-13.6 LUFS**, true peak -1.7 dBFS (bed: finance101 /
+  atlasaudio-motivation-corporate). Beats: hook 0-2.00, chat 2.00-5.32
+  (bubble steps at 2.83 / 3.67 / 4.50 s), beat 5.32-6.98, so-what 6.98-8.97,
+  send 8.97-10.80. Loop close: last frame vs frame 0 mean |diff| 0.28.
+- `SampleB_chat_reel.mp4` — 12.00 s, 1080x1920, 12 fps, **-13.7 LUFS**, true
+  peak -0.8 dBFS (bed: moneystory / paulyudin-motivation). Beats: hook
+  0-1.50, chat 1.50-5.01, beat 5.01-6.76, so-what 6.76-8.87, send 8.87-10.80.
+- Pixel QC (PIL/numpy, sRGB -> linear luminance): worst bubble text contrast
+  **7.50:1** (A, dark on the blue accent) and **12.45:1** (B, on gold);
+  white-on-dark bubbles 14.43:1. 0 overlaps, every box inside the margins,
+  0 bright pixels in the outer 6 px.
+- Cut check by frame diff: 19.71 / 19.03 / 10.45 / 13.15 (A) and 20.33 /
+  18.56 / 9.48 / 14.34 (B) — every cut is real.
+
+**Samples (delivered as downloads):**
+- `SampleA_chat_reel.mp4` + `SampleA_chat_card.png` +
+  `SampleA_chat_916_frame.png` + `SampleA_filmstrip.png` — FINANCE 101, why a
+  SIP buys more units when the NAV falls (definitional; the Rs 5,000 / 100
+  units beat is labelled illustrative).
+- `SampleB_chat_reel.mp4` + `SampleB_chat_card.png` + `SampleB_filmstrip.png`
+  — MONEY STORY, the 50/30/20 split (a framework, no market claim).
+
+**New backlog ideas (added this week — do not repeat shipped items):**
+1. **Chat beat in the 20-second LinkedIn film too:** the chat card currently
+   only plays in the 12 s Instagram cut; a 4:5 chat beat between the slide and
+   the beat card would give LinkedIn the same conversation shape.
+2. **"Typing…" first state:** open the chat beat on a typing indicator for
+   0.5 s before bubble 1, so the first bubble reads as a reply.
+3. **Comment-reply thread card:** turn a real comment (with permission, no
+   names) into the next week's chat card — the thread is then literally the
+   audience's own words.
+4. **Read-along spotlight inside the chat beat:** each bubble could light its
+   own line instead of appearing whole.
+5. **Retention instrumentation (still unbuilt from 12/12):** pull Instagram
+   Insights (plays, reach, saved, shares, avg watch time) per media, so the
+   chat beat can be tested against completion and sends, not guessed from
+   likes.
+6. **De-duplicate the 9:16 reframe header (still unbuilt from 19/12):** every
+   reel still shows the brand lockup twice in the first 200 px.
+
+**Monetization note (suggestion only, nothing implemented):** at 469 Instagram
+and ~1,562 LinkedIn the account still has nothing to sell, only a list to
+build. The sharpest next step is the same one from last week, made concrete:
+put ONE free asset behind ONE link in the Instagram bio — a one-page
+"50/30/20 + SIP" PDF — collected through a single Google Form (name +
+WhatsApp). A 300-person list of people who asked for a budget checklist is
+pitchable to a newsletter sponsor; 469 followers are not. No spend, no brand
 contact, nothing implemented without Ram's approval.
