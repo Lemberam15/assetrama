@@ -1,11 +1,6 @@
 [
   {
     "date": "16/12/2026",
-    "series": "geopolitics",
-    "topic": "GEOPOLITICS & MARKETS: a central bank sold half its gold - the RBA sold ~36 tonnes (a little under half its holdings) for A$7.2 billion at an average US$4,140/oz, its first gold sale since 1997, and set a new 10% benchmark for gold in its unhedged reserves, so it will now buy AND sell to rebalance (not a call on price). Counterweight: PBOC bought a 19.9 t 25th straight month in November (2,455.3 t total); central banks net +321 t in Q3, +42% YoY, 675 t in 9M. Spot gold US$3,659/oz on 16/12/2026, 34% below the 28/01/2026 record US$5,589.38, as the dollar index hit 106.2 (highest since March 2025) and the Fed hiked to 4.00-4.25% on 9/12 with ~50bp more pencilled for 2027. MCX Feb gold Rs 1,25,500/10g (-1.3%), rupee 92.11/$. Tone caution, mood geopolitics (mixkit-deep-urban). Renderer v2, 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538940908164214784, IG story only (no reel, per cadence rule)."
-  },
-  {
-    "date": "16/12/2026",
     "series": "finance101",
     "topic": "MARKET WRAP: Sensex 83,537.32 (-922.59 pts, -1.09%) and Nifty 25,666.70 (-233.90 pts, -0.90%) on 16/12/2026, a second straight fall led by Nifty PSU Bank 9,231.45 (-3.75%) and Nifty IT 32,949.80 (-2.71%), with Nifty FMCG the only sector green (+0.28%); DIIs net sold Rs 426.36 crore (bought 16,890.94, sold 17,317.30) while FIIs net bought Rs 1,984.41 crore (bought 15,165.96, sold 13,181.55) - a third straight session of FII buying into a falling market; both from NSE provisional cash-market data. Tone bearish, mood tense (geronic-the-punisher). Renderer v2 with a two-way FII/DII chart (baseline 0), 60 s film, hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook + hook sfx. LinkedIn urn:li:ugcPost:7538977847948754945, IG reel https://www.instagram.com/reel/DhA2mx4v68k/, IG story 18120890276520473"
   },
@@ -248,5 +243,10 @@
     "date": "26/12/2026",
     "series": "finance101",
     "topic": "FINANCE TERM: the Base Expense Ratio (BER) - the one part of a mutual fund's cost that SEBI caps. SEBI (Mutual Funds) Regulations, 2026 (effective 1 April 2026) split TER into BER + brokerage + transaction costs + statutory levies; BER covers investment and advisory fees, recurring expenses and distribution charges. Index fund/ETF BER cap 0.90% (was 1.00% incl. levies); equity-oriented slabs 2.10% on the first Rs 500 crore down to 0.95% on the balance, other-than-equity 1.85% down to 0.70%; brokerage up to 0.06% cash / 0.02% derivatives. Tone neutral, mood finance101 (atlasaudio-motivation-corporate via music_lib + hook_sfx), renderer v2, 60.5 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, no chart, beat card = 0.90%. LinkedIn urn:li:ugcPost:7542407354755997696, IG reel https://www.instagram.com/reel/DhZOMtut-ih/, IG story 4060339313004517032. HQ videos/261226-finance101-li.mp4."
+  },
+  {
+    "date": "26/12/2026",
+    "series": "moneystory",
+    "topic": "MONEY STORY: FIIs net sold Rs 13,805 crore of Indian shares in the four sessions 21-24/12/2026 - Rs 9,430 crore of it on Monday 21/12 alone - while DIIs bought Rs 13,357 crore and absorbed 97% of the selling, leaving combined institutional flow just Rs 447 crore out. The Nifty fell 1.74% to 25,280.40 and the Sensex 1.76% to 82,179.20 on 24/12, the sharpest weekly fall in two months (Midcap 100 -2.55%, Smallcap 100 -1.31%, India VIX 12.66). In index futures FIIs' net short rose to 1,11,257 contracts on 24/12 from 90,204 on 2/12 (long-short 23.4%), and FII net long in stock futures fell from 9.46 lakh on 9/12 to 7.20 lakh on 24/12 - positioning, not a forecast. Published 26/12 (FE Weekend Brew 06:00 IST, Ahmedabad Mirror, marketcalls weekly roundup 10:02 IST). Tone bearish, mood solemn (libertybeats-the-saviour via music_lib, hook riser + impact). Renderer v2, 60.5 s film hook 2.5 + hold 50 + beat 4 + send 3.5, kinetic hook, two-way FII/DII chart (-13,805 / +13,357), beat card Rs 13,805 crore, CTA FOLLOW THE MONEY, DAILY, question 'FIIs or DIIs - who is right?'. LinkedIn urn:li:ugcPost:7542481210665631744, IG reel https://www.instagram.com/reel/DhZv1iShLUt/ + story 4060487455290522764. HQ film videos/261226-moneystory-li.mp4, story videos/261226-moneystory-story.mp4. Website link tested live 26/12."
   }
 ]
