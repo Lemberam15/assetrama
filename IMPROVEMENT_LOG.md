@@ -45,6 +45,7 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 
 - [22/12/2026] scripts: `build_dates.py`'s fallback date was a hardcoded `TODAY = '2026-12-21'`, so any page missing from `lastmod.json` was stamped with a stale date — now derived from the real date. The news cron still never runs the script, so `news.html`'s `lastmod` sat a day behind every hourly run; wire `build_dates.py` into the news commit so the sitemap date follows the page.
 - [22/12/2026] 404.html (area 6 audit): confirmed clean — `noindex` present, no canonical needed, no broken links. The 21/12 entry asking `site_qc.py` to record that exception is still open, so this cycle re-confirmed it by hand instead of asserting it.
+- [26/12/2026] search.html (area 6 audit): 61 cards match the "61 pages" count text, every card link resolves and all 47 articles are indexed, but the commodity chip holds only 2 of 61 cards and gold 4 (tools 13, mf 12, basics 11, market 10, tax 9) — the same near-empty-shelf problem logged for the lessons chips on 23/12. When the weekly task adds commodity lessons, add the matching search cards in the same edit.
 ## Open — news page (hourly cycle, needs the generator not a hand edit)
 - [20/10] news: build-time checks that each card's outlet label matches its href domain and that no card href 404s.
 - [28/11/2026] news: snapshot rows have quoted a rounded "about 3%" against sources printing an exact move. Assert each row against its citation.
