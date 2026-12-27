@@ -1569,10 +1569,16 @@ def header_static(img, d, pal, tag):
     return img, d
 
 
-def footer(img, d):
+def footer(img, d, disc=None):
+    # v2.27 (27/12/2026): the hook, beat and send cards printed the module
+    # DISC and ignored the spec's own disclaimer, so every run that sets a
+    # different disclaimer in the spec (e.g. the no-employer-line version)
+    # had to patch DISC locally. The card now draws spec["disclaimer"] when
+    # the spec carries one; with no spec disclaimer the text is DISC, so the
+    # output is byte-identical.
     df = F("Regular", 19)
     dy = H - 62
-    for line in wrap(DISC, df, W - 120)[:2]:
+    for line in wrap(disc or DISC, df, W - 120)[:2]:
         d.text((W / 2, dy), line, font=df, fill=(148, 156, 170, 235), anchor="ma")
         dy += 24
 
@@ -1683,7 +1689,7 @@ def hook_card(spec, out, show_header=True):
                   % (len(_lines), _sf.size, spec["hook"]["sub"]), file=sys.stderr)
         for _i, _ln in enumerate(_lines[:2]):
             d.text((66, y + 44 + _i * 54), _ln, font=_sf, fill=(184, 192, 206, 255))
-    footer(img, d)
+    footer(img, d, spec.get("disclaimer"))
     img.convert("RGB").save(out, quality=95)
 
 
@@ -1790,7 +1796,7 @@ def beat_card(spec, out, show_header=True):
     yy = 840
     for line in wrap_balanced(b.get("label", ""), lf, W - 220)[:2]:
         d.text((W / 2, yy), line, font=lf, fill=(196, 204, 216, 255), anchor="ma"); yy += 50
-    footer(img, d)
+    footer(img, d, spec.get("disclaimer"))
     img.convert("RGB").save(out, quality=95)
 
 
@@ -1824,7 +1830,7 @@ def send_card(spec, out, show_header=True):
     img.alpha_composite(lay); d = ImageDraw.Draw(img)
     d.text((x + w1 / 2, 846), a, font=cf, fill=on, anchor="mm")
     d.text((x + w1 + gap + w2 / 2, 846), b2, font=cf, fill=acc + (255,), anchor="mm")
-    footer(img, d)
+    footer(img, d, spec.get("disclaimer"))
     img.convert("RGB").save(out, quality=95)
 
 
