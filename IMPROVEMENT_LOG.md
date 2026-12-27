@@ -6,7 +6,6 @@ nothing to fix" notes belong in the weekly report, not here — they were remove
 on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 
 ## Done — implemented and closed
-- [17/11/2026] sitemap: `lastmod` values were hand-typed and kept drifting. DONE 21/12 — `scripts/build_dates.py` reads one date per page from `scripts/lastmod.json` (refreshed from git), rewrites every `lastmod`, and appends any page missing from the sitemap.
 - [18/12/2026] articles: `dateModified` always equalled `datePublished` and no article showed a review date. DONE 21/12 — same script stamps `dateModified` from the page's last-change date and prints "Updated D Mon YYYY" under the byline when it is later than the publish date (46 articles stamped; 2 new pages carry publish = modified = 21/12).
 - [04/12/2026] calculators: WebApplication `dateModified` was hand-written and drifted. DONE 21/12 — refreshed by `scripts/build_dates.py` on the three pages that carry the key.
 - [14/12/2026] calculators: there was no income tax calculator. DONE 21/12 — `income-tax-calculator.html` built on the emi-calculator shell: FY 2026-27 new vs old regime, section 156 rebate, marginal relief, surcharge, 4% cess, slab tables, a worked example and a dated assumptions line. Linked from old-vs-new-tax-regime.html, lessons.html, search.html, the sitemap and the footer Explore list on 58 pages; the home page has no calculator tile grid (only the SIP panel), so no tile was added.
@@ -26,6 +25,7 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [15/12/2026] search: add a `site_qc.py` check that every sitemap URL except search.html has exactly one search card pointing at it.
 
 ## Open — content and SEO
+- [27/12/2026] lessons.html (area 1 audit): all checks pass (47 cards = "47 lessons" count = ItemList numberOfItems 47, positions 1-47, every card href and JSON-LD URL resolves to a real article, the 6 chips map to real categories, tags balance, inline JS passes node --check), but a chip click never writes the URL hash - the page only reads location.hash on load - so a filtered view such as lessons.html#gold cannot be bookmarked or shared. Set the hash with history.replaceState in the chip handler.
 - [22/12/2026] search: the page is ~197 KB of HTML with all 61 cards painted up front — the same up-front-paint problem already logged for lessons.html, but larger because each card carries inline SVG. Past ~80 cards it should split by category or lazy-load.
 - [16/11/2026] lessons: the ItemList JSON-LD still carries no `dateModified`. Add one from the newest card's date.
 - [27/10] articles: sibling lessons are linked as `../articles/x.html` from inside `articles/` — correct but redundant. Normalise to `x.html` across the library.
