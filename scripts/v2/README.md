@@ -79,6 +79,19 @@ python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed.wav \
    byte-identical. Smaller type is narrower and the line breaks are already
    fixed at 29 px, so no line can reflow, no line count can change and no card
    can move.
+   **Quiet currency, quiet unit on the beat card too (27/12/2026, v2.26):** the
+   beat card's own currency word and unit word were the last pure `#FFFFFF`
+   text left on it, so on the one card whose whole job is a single number the
+   two words that are NOT the number were the brightest things on it - measured
+   on the shipped card, "Rs" at 19.6:1 and "crore" at 19.2:1 against the plate,
+   while the lit accent digits they belong to measure 5.1-6.5:1 (bearish). Same
+   defect v2.17 fixed for the point body copy and v2.25 fixed for the point
+   hero's currency and unit. Both words now take the template's quiet grey
+   (184, 192, 206) - the exact token v2.25 gives the point hero's prefix and
+   suffix - measured 10.2-10.7:1 on the plate, far above AA. Colour only: same
+   font, size, x, y and advance width, so nothing on the card can move. A beat
+   figure with no currency and no unit (`13,805`) renders byte-identical, and
+   the slide, hook and send cards are untouched (md5-identical).
 4. **Icons are chosen from the point's own words** (chart, cal-x,
    cal-tick, up, down, rupee, percent, shield, piggy, coins, bank, warn).
    Override with `"icons": ["chart","shield","percent"]` when the words mislead.
