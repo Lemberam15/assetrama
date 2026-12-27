@@ -1741,8 +1741,22 @@ def beat_card(spec, out, show_header=True):
     if sign:
         _sb = f_sign.getbbox(sign)
         d.text((x0, _cy - (_sb[1] + _sb[3]) / 2.0), sign, font=f_sign, fill=acc + (255,))
+    # v2.26 (27/12/2026): the beat card's own CURRENCY word and UNIT word step
+    # back to the template's quiet grey. They were drawn at pure #FFFFFF, so on
+    # the one card whose whole job is a single number the two words that are NOT
+    # the number were the brightest things on it: measured on the shipped card,
+    # "Rs" sat at 19.6:1 and "crore" at 19.2:1 against the plate while the lit
+    # accent digits they belong to measure 5.1-6.5:1 (bearish) - the same defect
+    # v2.17 fixed for the point body copy and v2.25 fixed for the point hero's
+    # currency and unit. 2026 dark-theme practice is to reserve the brightest
+    # treatment for the one figure you want remembered. The ink is now
+    # (184, 192, 206) - the exact grey v2.25 gives the point hero's currency and
+    # unit and the subheadline has carried since v2 - measured 10.2-10.7:1 on
+    # the plate, far above AA. Colour only: same font, size, x, y and advance
+    # width, so nothing on the card can move.
+    _uink = (184, 192, 206, 255)
     if word:
-        d.text((x0 + tw_sg, val_top + 90), word, font=f_small, fill=(255, 255, 255, 255))
+        d.text((x0 + tw_sg, val_top + 90), word, font=f_small, fill=_uink)
     # v2.3 (29/11/2026): the hero figure gets depth. It used to be one flat
     # accent fill, which on a dark plate reads as a sticker rather than a lit
     # figure (2026 dashboard practice: gradient numerals + a faint glow). The
@@ -1768,7 +1782,7 @@ def beat_card(spec, out, show_header=True):
     d = ImageDraw.Draw(img)
     if suffix:
         d.text((x0 + tw_sg + tw_wd + tw_b + 12, val_top + 90), suffix, font=f_small,
-               fill=(255, 255, 255, 255))
+               fill=_uink)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(lay).rounded_rectangle([x0, 790, x0 + total, 802], 6, fill=acc + (235,))
     img.alpha_composite(lay); d = ImageDraw.Draw(img)
