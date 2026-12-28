@@ -308,6 +308,22 @@ ONE line each (~45 chars) when a chart is present, so the fonts never shrink.
   single-bar panel (its only row IS the key row) renders byte-identical. Only
   the ink changes: font, size, x, anchor, every bar, label, row and panel edge
   stay where they were.
+- **Chart source note (28/12/2026, v2.28):** the panel now draws an optional
+  `chart["note"]` — the source + date, e.g. `"note": "Source: NSDL,
+  27/12/2026"` — as one quiet line at the foot of the same panel, left-aligned
+  with the title, 17 px in the baseline caption's grey (168,176,190, measured
+  7.2:1 on the panel plate). v9's chart has carried this since v40 and 2026
+  data-slide guidance calls the small on-screen source line the credibility
+  cue; the v2 glass panel never drew it. The note appears only when the panel
+  has room: a 2-3 bar panel (or a one-way 4-bar) tightens its rows to make
+  space (never below 24 px, which keeps the 20 px label tier, and never below
+  28 px on a two-way panel, where the value-placement thresholds live); a
+  two-way 4-bar, a 5-6 bar panel or a panel the stack fit has already
+  shortened keeps its shipped rows and prints
+  `WARN: chart note not drawn (no room on a N-bar panel)` on stderr — shorten
+  the note or use 3 bars. A chart with no `note` key renders byte-identical,
+  and the hook, beat and send cards are untouched. Use it on every chart:
+  name the source and the date the figure is as of.
 - Use a chart only when the spread is meaningful, roughly every second or third
   post. Never invent a value to fill a bar.
 
