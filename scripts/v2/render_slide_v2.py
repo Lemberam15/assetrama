@@ -508,6 +508,41 @@ def chart_panel(img, chart, pal, top, height=188):
     mx = max(vals)
     y = top + 56
     row = max(22, int((height - 74) / max(1, len(bars))))
+    # v2.28 (28/12/2026): the chart's SOURCE NOTE is back. v9's chart has
+    # carried `chart["note"]` (the source + date, e.g. "Source: NSDL,
+    # 27/12/2026") since v40 - 2026 data-slide guidance calls that small
+    # on-screen line the credibility cue, the thing that lets a viewer check
+    # the number - but the v2 glass panel never drew it, so every v2 chart
+    # shipped its bars with no source at all. The note now draws once, in the
+    # same quiet grey the baseline caption uses (168,176,190 - measured 7.2:1
+    # on the panel plate, far above the 4.5:1 small-text floor), at the foot
+    # of the SAME panel. Only when the panel has room: a 2-3 bar panel (and a
+    # one-way 4-bar) tightens its rows - never below 24 px, which keeps the
+    # 20 px label tier, and never below 28 px on a two-way panel, where the
+    # value-placement thresholds live - while a two-way 4-bar, a 5-6 bar
+    # panel or a panel the stack fit has already shortened keeps its shipped
+    # rows and the note is skipped with a WARN instead of colliding with the
+    # last row. A chart with no `note` key renders byte-identical.
+    _note = str(chart.get("note") or "").strip()
+    _note_y, _note_f = None, None
+    if _note:
+        _note_f = F("Medium", 17)
+        _room_note = (W - M - 26) - (M + 26)
+        while _note_f.size > 13 and _note_f.getbbox(_note)[2] > _room_note:
+            _note_f = F("Medium", _note_f.size - 1)
+        _bs0 = float(base) if base is not None else 0.0
+        _dl0s = [float(_b.get("value", 0)) - _bs0 for _b in bars]
+        _mixed0 = (not _bs0 and any(x < 0 for x in _dl0s) and any(x > 0 for x in _dl0s))
+        _nrow = max(28 if _mixed0 else 24,
+                    min(row, (height - 74 - 24) // max(1, len(bars))))
+        if (len(bars) <= 4 and 56 + _nrow * len(bars) <= height - 34
+                and _note_f.getbbox(_note)[2] <= _room_note):
+            row = _nrow
+            _note_y = top + height - 30
+        else:
+            print("WARN: chart note not drawn (no room on a %d-bar panel) - "
+                  "shorten the note or use 3 bars" % len(bars), file=sys.stderr)
+            _note_f = None
     # v2.4 (30/11/2026): the bars now sit on a scale you can see. Each bar used
     # to be a lone accent slab floating in the glass, so three near-equal values
     # read as three equally heavy bricks and the eye had no rail to judge a
@@ -731,6 +766,10 @@ def chart_panel(img, chart, pal, top, height=188):
                                   (_zero_x, top + 56 + row * len(bars) - 6)],
                                  fill=(255, 255, 255, 92), width=2)
         img.alpha_composite(lay); d = ImageDraw.Draw(img)
+    if _note_y is not None and _note_f is not None:
+        # v2.28: the source note sits on the panel's own foot, left-aligned
+        # with the chart title, in the baseline caption's quiet grey.
+        d.text((M + 26, _note_y), _note, font=_note_f, fill=(168, 176, 190, 255))
     return img
 
 
