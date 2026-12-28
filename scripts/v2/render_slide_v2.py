@@ -1647,6 +1647,9 @@ def hook_plan(spec, hf=None):
         else:
             lines.append(cur); cur = list(g)
     lines.append(cur)
+    if len(lines) > 2:
+        print("WARN: hook needs %d lines, 2 fit at 118 px - shorten it: %r"
+              % (len(lines), spec["hook"]["line"]), file=sys.stderr)
     plan, y = [], 470
     for line in lines[:3]:
         x = 66
