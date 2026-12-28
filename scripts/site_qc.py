@@ -182,6 +182,32 @@ def check_sitemap(all_pages):
     notes.append('sitemap: %d urls, %d pages on disk' % (len(locs), len(all_pages)))
 
 
+def check_coverage(all_pages):
+    """Every article has exactly one card on lessons.html and one on search.html,
+    and every sitemap URL except search.html has exactly one search card."""
+    lessons = CARD.findall((ROOT / 'lessons.html').read_text())
+    search = CARD.findall((ROOT / 'search.html').read_text())
+    lh = [h for h, _ in lessons]
+    sh = [h for h, _ in search]
+    for p in sorted((ROOT / 'articles').glob('*.html')):
+        rel = p.relative_to(ROOT).as_posix()
+        if lh.count(rel) != 1:
+            fails.append('lessons.html: %s has %d cards (want 1)' % (rel, lh.count(rel)))
+        if sh.count(rel) != 1:
+            fails.append('search.html: %s has %d cards (want 1)' % (rel, sh.count(rel)))
+    for h in set(lh):
+        if lh.count(h) > 1:
+            fails.append('lessons.html: %s has %d cards' % (h, lh.count(h)))
+    for h in set(sh):
+        if sh.count(h) > 1:
+            fails.append('search.html: %s has %d cards' % (h, sh.count(h)))
+    for loc in re.findall(r'<loc>([^<]+)</loc>', (ROOT / 'sitemap.xml').read_text()):
+        rel = loc.replace(SITE, '').lstrip('/') or 'index.html'
+        if rel != 'search.html' and sh.count(rel) != 1:
+            fails.append('search.html: sitemap URL %s has %d cards (want 1)' % (rel, sh.count(rel)))
+    notes.append('coverage: %d article cards on lessons.html, %d on search.html' % (len(lh), len(sh)))
+
+
 def check_robots():
     rb = ROOT / 'robots.txt'
     if not rb.exists():
@@ -234,6 +260,7 @@ def main():
     check_index('lessons.html', with_itemlist=True)
     check_index('search.html')
     check_sitemap(all_pages)
+    check_coverage(all_pages)
     check_robots()
 
     notes.insert(0, 'pages checked: %d' % len(all_pages))
