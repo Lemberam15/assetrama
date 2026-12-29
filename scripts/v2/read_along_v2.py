@@ -231,6 +231,7 @@ def _cli():
     R.render(spec, slide, bands=bands)
     pal = R.TONES[spec.get("tone", "neutral")]
     sp = Spotlight(slide, bands)
+    accent = pal["accent"]
     if not sp.ok:
         print("read-along v2 DISABLED:", sp.reason)
         return 2
@@ -238,7 +239,7 @@ def _cli():
     dbg = sp._img.copy()
     dd = ImageDraw.Draw(dbg)
     for i, b in enumerate(sp.bands):
-        dd.rectangle([4, b["top"], sp.W - 5, b["bottom"]], outline=sp.accent, width=3)
+        dd.rectangle([4, b["top"], sp.W - 5, b["bottom"]], outline=accent, width=3)
         dd.text((10, max(2, b["top"] - 16)), "%d %s" % (i + 1, b.get("label", "")),
                 fill=(255, 255, 255))
     dbg.save(os.path.join(outdir, "ra2_bands.png"))
