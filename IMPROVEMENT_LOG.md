@@ -29,6 +29,7 @@ on 30/11/2026 and pruned again on 07/12, 14/12 and 21/12/2026.
 - [22/12/2026] search: the page is ~210 KB of HTML with all 63 cards painted up front — the same up-front-paint problem already logged for lessons.html, but larger because each card carries inline SVG. Past ~80 cards it should split by category or lazy-load.
 - [27/10] articles: sibling lessons are linked as `../articles/x.html` from inside `articles/` — correct but redundant. Normalise to `x.html` across the library.
 - [15/11/2026] index: FAQPage JSON-LD is still deferred. Add a short visible `.faq` block first, then the schema in the same commit.
+- [30/12/2026] index: the home page JSON-LD `@graph` holds WebSite, Organization and Person but no WebPage node, so the page itself has no structured-data entry with its own dateModified and isPartOf link. Add a WebPage node pointing at #site.
 - [10/11] index: the home-page lesson cards carry `data-cat="basics"` and `data-cat="market"`, which are not in the category set lessons.html and news.html filter on.
 - [16/11/2026] index: the three featured lesson cards are fixed evergreen starters, so the home page never surfaces the newest lesson. Add a fourth "latest lesson" card driven from `content_ledger.json`.
 - [12/11] lessons: the library is lopsided — 14 Mutual Funds cards against 5 Gold & Silver and 3 Commodities, so two filter chips open a thin shelf. Commission commodity and gold lessons before more MF pieces.
