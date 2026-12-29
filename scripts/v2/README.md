@@ -395,6 +395,43 @@ SAME 60 s film as LinkedIn (Ram's rule, 24/11/2026: hook 2.5 + slide 50 + beat 4
 Do not use the old `reel_916_slide.py` on a v2 card - it stamps the series
 accent (blue) and a duplicate header.
 
+## Read-along spotlight for the hold (proposal 29/12/2026 - awaiting Ram's approval)
+
+The 50 s slide hold is one frozen frame under the animated header. v80 built a
+read-along for the v9 film on 12/12/2026 (`scripts/read_along.py`) and v2 - live
+since 24/11/2026 - never got it.
+
+`read_along_v2.py` is the v2 edition. The v9 module finds text bands from a row
+ink profile; on a v2 slide the glass cards, their icon badges and their borders
+connect every row of type into one ink block (measured: the v9 detector returned
+4 bands - headline+subheadline, all three points, the chart, question+CTA), so
+the v2 edition takes the band boxes from the renderer itself:
+`render_slide_v2.render(spec, out, bands=log)` appends one `{label, top, bottom}`
+box per block it draws (headline, subheadline, point 1-3, chart panel, question
+chip).
+
+```
+python scripts/v2/build_film_v2.py spec.json post.mp4 --music bed_sfx.wav \
+    --hook 2.5 --hold 50 --beat 4 --send 3.5 --kinetic kin/ --spotlight
+```
+
+- One band at a time sits at full brightness; the rest of the body steps back to
+  a MEASURED dim - the search starts at the darkest candidate (0.50) and takes
+  the first dim that still keeps the dimmed text >= 3.5:1 against its own plate
+  (measured on the sample: dim 0.54, lit 10.30:1 / dim 3.61:1).
+- The header, CTA pill, contact boxes and disclaimer are NEVER dimmed.
+- The pass starts 1.0 s after the slide appears (frame 0 is the full-brightness
+  slide - thumbnail rule) and CYCLES with a 1.5 s all-lit breath, so a 50 s hold
+  keeps reading (sample: 7 bands, pass 14.5 s, cycle 16.0 s).
+- The lit band wipes in left -> right over 0.28 s.
+- Works for `--size 9:16` too (band boxes are offset by the card's own y).
+
+Guardrails: `--spotlight` is OFF by default, `render()` draws the exact same
+pixels when `bands` is None (md5-identical slide before and after the change),
+and a `Spotlight(...).ok == False` (fewer than 2 bands, no safe dim) leaves the
+film exactly as it is today. Sample: `Sample_readalong_v2.mp4` (28.5 s, hook
+2.5 + hold 20 + beat 3 + send 2.5, 1080x1350, -13.6 LUFS, peak -2.0 dBFS).
+
 ## What still needs a human eye
 
 - Icon meaning: auto-pick is keyword scoring, so check each slide once.

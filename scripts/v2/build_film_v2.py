@@ -122,6 +122,9 @@ def main():
                          "concat the slices with -c copy afterwards")
     ap.add_argument("--kinetic", default="",
                     help="directory of kinetic-hook frames (kinetic_hook.py) - v70")
+    ap.add_argument("--spotlight", action="store_true",
+                    help="read-along spotlight through the slide hold "
+                         "(read_along_v2.py, 29/12/2026) - off by default")
     ap.add_argument("--work", default=".")
     a = ap.parse_args()
 
@@ -132,7 +135,9 @@ def main():
     w = a.work
     os.makedirs(w, exist_ok=True)
 
-    R.render(spec, os.path.join(w, "base_slide.png"), show_header=False)
+    slide_bands = []
+    R.render(spec, os.path.join(w, "base_slide.png"), show_header=False,
+             bands=slide_bands if a.spotlight else None)
     R.hook_card(spec, os.path.join(w, "base_hook.png"), show_header=False)
     R.beat_card(spec, os.path.join(w, "base_beat.png"), show_header=False)
     R.send_card(spec, os.path.join(w, "base_send.png"), show_header=False)
@@ -170,6 +175,18 @@ def main():
         hook_bases = [("base_hook_916.png" if a.size == "9:16" else "base_hook.png", a.hook)]
     bases = hook_bases + tail
     total = sum(d for _, d in bases)
+
+    # ---- read-along spotlight (29/12/2026, off unless --spotlight) ----
+    sp = None
+    if a.spotlight and slide_bands:
+        import read_along_v2 as RA
+        off = OFF_Y if a.size == "9:16" else 0
+        sb = [{"label": b["label"], "top": b["top"] + off,
+               "bottom": b["bottom"] + off} for b in slide_bands]
+        sp = RA.Spotlight(os.path.join(w, "base_slide_916.png" if a.size == "9:16"
+                                       else "base_slide.png"), sb)
+        print("spotlight:", sp.describe() if sp.ok else "DISABLED: " + sp.reason)
+    slide_t0 = a.hook
     frames = int(total * a.fps)
     imgs = [Image.open(os.path.join(w, f)).convert("RGBA") for f, _ in bases]
     bounds, acc = [], 0.0
@@ -200,6 +217,8 @@ def main():
         while idx < len(bounds) - 1 and t >= bounds[idx]:
             idx += 1
         frame = imgs[idx].copy()
+        if sp is not None and sp.ok and slide_t0 <= t < slide_t0 + a.hold:
+            frame = sp.apply(frame.convert("RGB"), t - slide_t0).convert("RGBA")
         frame.alpha_composite(header_tile(t, pal, spec["tag"], shaded), (OX, OY + OFF_Y))
         p.stdin.write(frame.convert("RGB").tobytes())
     p.stdin.close(); p.wait()

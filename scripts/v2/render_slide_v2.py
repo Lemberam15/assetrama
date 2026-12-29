@@ -1182,7 +1182,13 @@ def lit_text(img, xy, word, font, acc, deep, ramp=0.45, halo_a=0.26):
     return ImageDraw.Draw(img)
 
 
-def render(spec, out, reveal=3, show_cta=True, show_header=True):
+def render(spec, out, reveal=3, show_cta=True, show_header=True, bands=None):
+    # `bands` (29/12/2026): optional list - render() appends one
+    # {"label", "top", "bottom"} box per text block it draws (headline,
+    # subheadline, each point card, the chart panel, the question chip),
+    # which is what read_along_v2.py spotlights through the 50 s hold.
+    # Nothing is drawn differently and a caller that passes None gets the
+    # exact same pixels.
     pal = TONES[spec.get("tone", "neutral")]
     acc, deep, on = pal["accent"], pal["deep"], pal["on"]
     # supporting figures: a quiet neutral, so ONE figure per point owns the
@@ -1327,12 +1333,20 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
         if run is not None:
             _swipe(run)
         y += int(size * 1.16)
+    if bands is not None:
+        _lt = y - int(size * 1.16)
+        bands.append({"label": "headline", "top": 178 - 10,
+                      "bottom": _lt + int(size * 1.02) + 8})
 
     # ---- subheadline
     sf = F("Medium", 30)
     sy = y + 26
+    _sy0 = sy
     for line in wrap_balanced(spec["subheadline"], sf, CW)[:2]:
         d.text((M, sy), line, font=sf, fill=(184, 192, 206, 255)); sy += 42
+    if bands is not None:
+        bands.append({"label": "subheadline", "top": _sy0 - 6,
+                      "bottom": sy - 42 + 42})
 
     # ---- three glass point cards
     cy = sy + 30
@@ -1346,6 +1360,9 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
             cy += ch + gap
             continue
         box = (M, cy, W - M, cy + ch)
+        if bands is not None:
+            bands.append({"label": "point %d" % (i + 1), "top": cy,
+                          "bottom": cy + ch})
         img = glass(img, box); d = ImageDraw.Draw(img)
         chip(img, (M + 22, cy + (ch - 56) // 2, M + 22 + 56, cy + (ch - 56) // 2 + 56), "0%d" % (i + 1), nf, pal)
         d = ImageDraw.Draw(img)
@@ -1526,9 +1543,14 @@ def render(spec, out, reveal=3, show_cta=True, show_header=True):
         print("WARN: slide furniture overruns the frame by %d px - shorten the subheadline" % _lift)
     if has_chart:
         img = chart_panel(img, spec["chart"], pal, cy + 6, _chart_h)
+        if bands is not None:
+            bands.append({"label": "chart", "top": cy + 6,
+                          "bottom": cy + 6 + _chart_h})
         cy += 6 + _chart_h
     # fixed furniture: contacts + disclaimer sit at the same spot in every frame
     qy = cy + 14
+    if bands is not None:
+        bands.append({"label": "question", "top": qy - 18, "bottom": qy + 96})
     by = qy + 78 + _gap_qc
     ky, kh = by + 92 + _gap_cc, 104
     img = glass(img, (M, ky, W / 2 - 12, ky + kh)); d = ImageDraw.Draw(img)
