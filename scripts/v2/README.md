@@ -462,3 +462,8 @@ No `--kinetic` and no `--slice` gives byte-for-byte the pre-v70 film.
 stays continuous across the cut) so a 60 s film, or the slower 9:16 reel, can be
 built in two commands and concatenated with `-c copy`. Only the last slice carries
 the fade-out.
+
+- 29/12/2026: `kinetic_hook.py` now passes `spec["disclaimer"]` to `R.footer`,
+  so the 2.5 s kinetic hook frames carry the same no-employer disclaimer as the
+  still hook / beat / send cards (v2.27 fixed the still cards; the kinetic
+  frames still drew the module DISC).
