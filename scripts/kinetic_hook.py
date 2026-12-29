@@ -189,7 +189,7 @@ def render_frames(spec, outdir, fps=12, dur=2.5):
             img.alpha_composite(sub)
             d = ImageDraw.Draw(img)
 
-        R.footer(img, d)
+        R.footer(img, d, spec.get("disclaimer"))
         name = "hook_%03d.png" % i
         img.convert("RGB").save(os.path.join(outdir, name), quality=95)
         names.append(name)
