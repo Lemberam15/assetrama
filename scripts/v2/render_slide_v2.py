@@ -1652,7 +1652,23 @@ def hook_plan(spec, hf=None):
     (line_top_y, word, x, is_accent)."""
     hf = hf or F("Bold", 118)
     words = spec["hook"]["line"].split()
-    acc_set = set(spec["hook"].get("accent", "").split())
+    # v2.29 (30/12/2026): the accent match ignores TRAILING PUNCTUATION, the way
+    # the slide headline's highlight match has since v2. The headline compares
+    # `w.strip(".,:;?!")` against its highlight set; the hook compared the bare
+    # token, so on a NUMBER-LED hook - the shape the baseline (v63) requires -
+    # a spec that names the figure as its accent ("0.80x") while the line reads
+    # "0.80x: biggest IPO still unfilled" matched NOTHING: the whole hook card
+    # drew in plain white with no accent phrase at all, and hook_marker() fell
+    # back to its nameless 300 px rule (the exact defect v2.8 fixed for the
+    # split-accent case) - on frame 0, the cover of both the film and the reel.
+    # Shipped evidence: 29/12/2026 money story, frame 0 of
+    # videos/291226-moneystory.mp4 is entirely white. Both sides are normalised
+    # here, so a spec that wrote the accent WITH the colon matches too. A hook
+    # whose accent already matched renders byte-identical (the normalised set
+    # is the same set), and kinetic_hook.py imports this function, so the
+    # kinetic settle stays pixel-identical with the still.
+    _hacc = lambda t: t.strip(".,:;?!")
+    acc_set = {_hacc(a) for a in spec["hook"].get("accent", "").split()} - {""}
     # v2.12 (12/12/2026): the hook is number-led by rule, so it is the frame
     # most likely to hold "Rs 1,35,884 crore" - it wraps through the same
     # currency/figure/unit groups the slide does, so a 3-7 word hook can never
@@ -1676,7 +1692,7 @@ def hook_plan(spec, hf=None):
     for line in lines[:3]:
         x = 66
         for w in line:
-            plan.append((y, w, x, w in acc_set))
+            plan.append((y, w, x, _hacc(w) in acc_set))
             x += hf.getbbox(w + " ")[2]
         y += 128
     return plan, y, hf
