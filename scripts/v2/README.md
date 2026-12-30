@@ -203,6 +203,23 @@ draw an EMPTY circle.
    beat and send cards byte-identical. A chart slide (one-line points) and a
    slide whose point is CUT render byte-identical.
 
+13. **The hook's accent match ignores trailing punctuation (v2.29, 30/12/2026).**
+   The slide headline has always matched its `highlight` after stripping
+   `.,:;?!` from each word; `hook_plan()` compared the bare token, so on a
+   NUMBER-LED hook - the shape the baseline (v63) requires - a spec whose
+   accent names the figure ("0.80x") while the line reads "0.80x: biggest IPO
+   still unfilled" matched NOTHING: the whole hook card drew plain white with
+   no accent phrase, and `hook_marker()` fell back to its nameless 300 px rule
+   (the defect v2.8 fixed for the split-accent case) on frame 0, which is the
+   cover of both the film and the reel. Shipped evidence: frame 0 of
+   `videos/291226-moneystory.mp4` is entirely white. Both sides are now
+   normalised, so a spec that wrote the accent WITH the colon matches too.
+   Colour only: no word, font, wrap, line or marker geometry moves, a hook
+   whose accent already matched renders byte-identical (md5-checked on the
+   29/12 wrap hook), and `kinetic_hook.py` imports `hook_plan`, so the kinetic
+   settle stays pixel-identical with the still. Slide, beat and send cards are
+   byte-identical (md5-checked on three specs).
+
 ## Charts
 
 `"chart": {"title": ..., "baseline": <optional>, "bars": [{"label","value","display"}]}`
