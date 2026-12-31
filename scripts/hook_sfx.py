@@ -92,12 +92,38 @@ def cue(sr, impact_at=0.50, total=1.9):
     return out
 
 
+def beat_cue(sr, total=1.3):
+    """Beat-card accent (v2.30, 31/12/2026): a low impact as the film cuts
+    from the 50 s slide hold to the beat card (hook 2.5 + hold 50 = 52.5 s).
+
+    2026 short-form sound practice is a low pulse under the bed with a deeper
+    hit on the big move. The film already marked the hook with a riser + impact,
+    but the beat card - the one frame whose whole job is a single number -
+    arrived in silence. IMPACT ONLY, no riser: the hook owns the only riser in
+    the film. Same 52 Hz thump family as the hook impact, with a shorter and
+    quieter crack, so it reads as the number landing rather than a second
+    intro. Mono float, same length contract as cue().
+    """
+    n = int(total * sr)
+    t = np.arange(n) / sr
+    out = np.zeros(n, dtype=np.float32)
+    rng = np.random.default_rng(11)
+    thump = np.sin(2 * np.pi * 50 * t) * np.exp(-t / 0.12)
+    crack = rng.standard_normal(n).astype(np.float32) * np.exp(-t / 0.030)
+    out += 0.55 * thump.astype(np.float32) + 0.07 * crack
+    out *= np.exp(-np.maximum(0.0, t - 0.02) / 0.75)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("bed")
     ap.add_argument("out")
     ap.add_argument("--impact", type=float, default=0.50, help="seconds into the film")
     ap.add_argument("--gain", type=float, default=1.0)
+    ap.add_argument("--beat-at", type=float, default=52.5,
+                    help="seconds into the film where the beat card cuts in "
+                         "(hook 2.5 + hold 50 = 52.5); 0 disables the beat accent")
     a = ap.parse_args()
 
     bed, sr = read_wav(a.bed)
@@ -112,6 +138,19 @@ def main():
 
     out = bed.copy()
     out += c[:, None]
+
+    # ---- beat-card accent (v2.30, 31/12/2026) ----
+    bc, bi0 = None, 0
+    dur = bed.shape[0] / float(sr)
+    if a.beat_at and a.beat_at > 0 and a.beat_at + 0.2 < dur:
+        bc = beat_cue(sr) * a.gain
+        bc *= 0.14 / (float(np.max(np.abs(bc))) or 1.0)   # ~-17 dBFS peak: ~3 dB under the hook cue
+        bi0 = int(a.beat_at * sr)
+        m = min(bc.shape[0], out.shape[0] - bi0)
+        if m > 0:
+            out[bi0:bi0 + m] += bc[:m, None]
+        else:
+            bc = None
     if float(np.max(np.abs(out))) > 0.985:
         s = 0.985 / float(np.max(np.abs(out)))
         out *= s
@@ -125,6 +164,14 @@ def main():
     print("open  first 2.0 s: bed %6.2f -> out %6.2f dBFS  (%+.2f dB, target under +3 dB)"
           % (db(bo), db(oo), db(oo) - db(bo)))
     print("cue   peak %6.2f dBFS" % db(np.max(np.abs(c))))
+    if bc is not None:
+        wb = min(int(1.5 * sr), out.shape[0] - bi0)
+        bb = float(np.sqrt(np.mean(bed[bi0:bi0 + wb] ** 2)))
+        ob = float(np.sqrt(np.mean(out[bi0:bi0 + wb] ** 2)))
+        print("beat  %.2fs: bed %6.2f -> out %6.2f dBFS (%+.2f dB, target under +1.5 dB), cue peak %6.2f dBFS"
+              % (a.beat_at, db(bb), db(ob), db(ob) - db(bb), db(np.max(np.abs(bc)))))
+    else:
+        print("beat  accent skipped (no room at %.2fs in a %.2fs bed)" % (a.beat_at, dur))
     write_wav(a.out, out, sr)
     print("wrote", a.out)
 
