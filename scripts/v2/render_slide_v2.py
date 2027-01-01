@@ -1182,6 +1182,94 @@ def lit_text(img, xy, word, font, acc, deep, ramp=0.45, halo_a=0.26):
     return ImageDraw.Draw(img)
 
 
+def lit_words(img, words, font, acc, deep, ramp=0.45, halo_a=0.26, anchor="la"):
+    """Draw a GROUP of accent words as LIT figures: one soft halo + a tone ramp.
+
+    v2.31 (01/01/2027): the hook card is the COVER (frame 0 of the film, the
+    LinkedIn thumbnail and the Reel cover) and it is number-led by rule (v63),
+    but its accent phrase - usually the figure the whole post is about - was
+    the last flat accent fill left in the template. The beat card's figure has
+    been a lit numeral since v2.3 (accent at the top ramping 45 % toward the
+    tone's deep shade, faint accent halo behind it) and the point-card hero
+    since v2.9, so the SAME number looked lit on the slide and on the beat and
+    flat on the cover. It now carries the same ramp at the same 45 % stop with
+    the same quiet 0.26 halo, so one figure treatment runs through all three
+    cards.
+
+    `words` is a list of (x, y, text) in the card's own drawing anchor
+    (default "la" = the anchor hook_card has always used). The halo is built
+    from ONE mask over the whole accent phrase - not one per word - so two
+    adjacent accent words cannot double up their glow, and the ramp restarts
+    per line so a two-line accent phrase does not darken on line 2. Same
+    font, same size, same xy, same advance width as the flat fill it replaces:
+    no word can move and no line can reflow.
+    """
+    W_, H_ = img.size
+    mask = Image.new("L", (W_, H_), 0)
+    md = ImageDraw.Draw(mask)
+    for x, y, t in words:
+        md.text((x, y), t, font=font, fill=255, anchor=anchor)
+    if mask.getbbox() is None:
+        return ImageDraw.Draw(img)
+    # halo + ramp are built on their OWN transparent layer and composited in
+    # one go, so the result does not depend on whether img is the opaque card
+    # (hook_card) or the transparent text layer kinetic_hook.py composites
+    # later: the still and the kinetic settle stay pixel-identical.
+    lit = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
+    halo = Image.new("RGBA", (W_, H_), acc + (255,))
+    halo.putalpha(mask.filter(ImageFilter.GaussianBlur(max(6, int(font.size * 0.30))))
+                  .point(lambda v: int(v * halo_a)))
+    lit.alpha_composite(halo)
+    end = lerp(acc, deep, ramp)
+    grad = Image.new("RGBA", (W_, H_), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(grad)
+    for y0 in sorted({y for _, y, _ in words}):
+        lm = Image.new("L", (W_, H_), 0)
+        ld = ImageDraw.Draw(lm)
+        for x, y, t in words:
+            if y == y0:
+                ld.text((x, y), t, font=font, fill=255, anchor=anchor)
+        b = lm.getbbox()
+        if b is None:
+            continue
+        for yy in range(b[1], b[3] + 1):
+            gd.line([(0, yy), (W_, yy)],
+                    fill=lerp(acc, end, (yy - b[1]) / max(1, b[3] - b[1])) + (255,))
+    grad.putalpha(mask)
+    lit.alpha_composite(grad)
+    img.alpha_composite(lit)
+    return ImageDraw.Draw(img)
+
+
+def draw_hook_words(img, plan, hf, acc, deep, sweep_x=None):
+    """Draw the hook line onto `img` (RGBA): white words flat, accent words lit.
+
+    Shared by hook_card() (the still cover) and scripts/kinetic_hook.py (the
+    film's opening frames) so the settle still lands on exactly the still -
+    the v2.8/v70 rule. `plan` is hook_plan()'s list of
+    (line_top_y, word, x, is_accent). `sweep_x` (kinetic only) keeps the
+    colour sweep working: an accent word whose centre is still to the right of
+    the sweep stays white until the band crosses it.
+    """
+    accw, whites = [], []
+    for ly, w, x, is_acc in plan:
+        if is_acc and (sweep_x is None or sweep_x >= x + hf.getbbox(w)[2] / 2):
+            accw.append((x, ly, w))
+        else:
+            whites.append((x, ly, w))
+    # the whole line is built on ONE transparent layer and composited once, so
+    # the still (drawn on the opaque card) and the kinetic frame (drawn on a
+    # transparent layer that is composited later) land on the same pixels.
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    if accw:
+        d = lit_words(lay, accw, hf, acc, deep)
+    for x, ly, w in whites:
+        d.text((x, ly), w, font=hf, fill=(255, 255, 255, 255))
+    img.alpha_composite(lay)
+    return ImageDraw.Draw(img)
+
+
 def render(spec, out, reveal=3, show_cta=True, show_header=True, bands=None):
     # `bands` (29/12/2026): optional list - render() appends one
     # {"label", "top", "bottom"} box per text block it draws (headline,
@@ -1760,8 +1848,12 @@ def hook_card(spec, out, show_header=True):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(lay).rounded_rectangle([mx0, my0, mx1, my1], 7, fill=acc + (235,))
     img.alpha_composite(lay); d = ImageDraw.Draw(img)
-    for ly, w, x, is_acc in plan:
-        d.text((x, ly), w, font=hf, fill=(acc if is_acc else (255, 255, 255)) + (255,))
+    # v2.31 (01/01/2027): the accent phrase is drawn LIT (tone ramp + soft
+    # halo) through draw_hook_words, the same treatment the slide hero figure
+    # (v2.9) and the beat figure (v2.3) carry - the hook is the cover and it
+    # is number-led, so its figure is the one thing on it that must read as the
+    # hero. White words, geometry, wrap and marker are untouched.
+    d = draw_hook_words(img, plan, hf, acc, pal["deep"])
     if spec["hook"].get("sub"):
         _sf, _lines = hook_sub_plan(spec["hook"]["sub"])
         if len(_lines) > 2:
