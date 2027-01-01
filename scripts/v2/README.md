@@ -484,3 +484,15 @@ the fade-out.
   so the 2.5 s kinetic hook frames carry the same no-employer disclaimer as the
   still hook / beat / send cards (v2.27 fixed the still cards; the kinetic
   frames still drew the module DISC).
+
+- 01/01/2027 (v2.31): the hook card's accent phrase - usually the figure the
+  whole post is about - was the last FLAT accent fill in the template, while
+  the beat figure (v2.3) and the point-card hero (v2.9) are LIT (tone ramp to
+  45 % of deep + quiet 0.26 halo). The cover's number now carries the same
+  treatment: `render_slide_v2.lit_words()` / `draw_hook_words()` draw the
+  accent words lit (one halo for the whole phrase, ramp restarting per line),
+  and `scripts/kinetic_hook.py` calls the SAME helper so the settle still
+  lands on exactly the still cover (measured: 0 px differ in the text area).
+  Same font, size, xy and advance - a hook whose accent already matched
+  renders byte-identical except the accent glyphs, and a hook with NO accent
+  match is md5-identical to before. Slide, beat and send cards unchanged.
