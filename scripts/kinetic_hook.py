@@ -96,19 +96,24 @@ def _marker_layer(spec, width_k=1.0):
 
 
 def _text_layer(spec, sweep_x=None, dim_acc=False):
-    """Transparent 1080x1350 layer holding the hook words only."""
+    """Transparent 1080x1350 layer holding the hook words only.
+
+    v2.31 (01/01/2027): the accent phrase is drawn LIT through
+    render_slide_v2.draw_hook_words - the same tone ramp + soft halo the still
+    hook_card now uses (and the beat and point-hero figures have carried since
+    v2.3/v2.9). Sharing the one helper is what keeps the kinetic settle on
+    exactly the still cover; the colour sweep still runs word by word because
+    an accent word right of sweep_x is drawn white until the band reaches it.
+    """
     pal = R.TONES[spec.get("tone", "neutral")]
-    acc = pal["accent"]
+    acc, deep = pal["accent"], pal["deep"]
     if dim_acc:  # accent word starts lit-down and comes to full on the sweep
         acc = tuple(int(c * 0.62) for c in acc)
+        deep = tuple(int(c * 0.62) for c in deep)
     placed, y_end, hf = _layout(spec)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(lay)
-    for w, x, y, is_acc in placed:
-        col = (255, 255, 255)
-        if is_acc and sweep_x is not None and sweep_x >= x + hf.getbbox(w)[2] / 2:
-            col = acc
-        d.text((x, y), w, font=hf, fill=col + (255,))
+    R.draw_hook_words(lay, [(ly, w, x, ia) for (w, x, ly, ia) in placed],
+                      hf, acc, deep, sweep_x=sweep_x)
     return lay, y_end, hf
 
 
