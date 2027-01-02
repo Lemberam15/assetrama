@@ -496,3 +496,19 @@ the fade-out.
   Same font, size, xy and advance - a hook whose accent already matched
   renders byte-identical except the accent glyphs, and a hook with NO accent
   match is md5-identical to before. Slide, beat and send cards unchanged.
+
+- 02/01/2027 (v2.32): the HEADLINE's accent phrase - the largest type on the
+  slide and usually the figure the post is about - was the last flat accent
+  fill in the template. The beat figure (v2.3), the point-card hero (v2.9)
+  and the hook accent (v2.31) are all lit, so on the 01/01 caution slide the
+  same "$126 billion" read lit on the cover and flat on the slide. The accent
+  words are now collected and drawn in ONE `lit_words()` call (same ramp to
+  45 % of deep, same quiet 0.26 halo, one halo for the whole phrase, ramp
+  restarting per line). Colour only: same font, size, (x, y) and advance
+  width, so no word can move and no line can reflow. Measured on 5 tone
+  shapes: every changed pixel inside the headline band (max 4.7 % of the
+  frame), hook/beat/send cards md5-identical, a headline with no accent match
+  md5-identical; ramp-end contrast vs the local background 8.05 (caution),
+  7.79 (bullish), 4.68 (bearish), 5.70 (neutral), 6.34 (festival) - all above
+  AA at 68 px Bold (3:1). Full film 60.5 s, -14.1 LUFS, peak -2.6 dBFS, 9:16
+  + spotlight path builds.
