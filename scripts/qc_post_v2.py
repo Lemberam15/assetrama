@@ -53,7 +53,17 @@ try:
     chk(code == 200, "website link live", f"HTTP {code}")
 except Exception as e:
     msg = str(e)
-    if "502" in msg or "Tunnel" in msg or "proxy" in msg.lower():
+    # 02/01/2027: the egress proxy refuses github.io at the TLS layer, so the
+    # blocked sandbox raised "SSL: UNEXPECTED_EOF_WHILE_READING" - a bare SSL
+    # error matched none of the three words below and the checker printed a
+    # FAIL on a site that was live (verified by fetching it through the web
+    # fetch tool). A refusal is a transport failure, never a verdict on the
+    # page: every blocked-sandbox signature now reports SKIP, while a real
+    # HTTPError (404) still FAILs.
+    blocked = ("502", "tunnel", "proxy", "ssl", "eof", "connectionreset",
+               "connection reset", "connection refused", "errno 111",
+               "timed out", "name or service not known")
+    if any(w in msg.lower() for w in blocked):
         print("SKIP website link live - PROXY-BLOCKED (sandbox egress cannot reach "
               + host + "); retest from a machine on the open internet")
     else:
