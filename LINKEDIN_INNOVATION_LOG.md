@@ -77,6 +77,7 @@ promotions, no employer mention. Trust IS the product.
 | 12/12/2026 | Instagram **471** (API) / LinkedIn no new report (baseline 1,562) | IG: 30 likes + **0 comments** across the last 30 media; 471 followers, 240 media total | — | weakest number = IG reach + comments; v80 READ-ALONG SPOTLIGHT shipped for it |
 | 19/12/2026 | Instagram **468** (API) / LinkedIn no new report (baseline 1,562) | IG: **20 likes + 0 comments** across the last 30 media; 468 followers vs 471 on 27/09/2026 = **-3 across 259 posts** | — | weakest number = IG reach + comments + follower growth; v88 SO-WHAT card + 12-second sendable cut + music v15 energy arc |
 | 26/12/2026 | Instagram **469** (API) / LinkedIn no new report (baseline 1,562) | IG: **15 likes + 0 comments** across the last 30 media (15 of the 30 got zero likes); 469 followers vs 471 on 27/09/2026 = **net -2** | — | weakest number = IG reach + comments + follower growth; v96 CHAT CARD (the conversation beat) + music v16 message pop |
+| 02/01/2027 | Instagram **470** (API) / LinkedIn no new report (baseline 1,562) | IG: **11 likes + 0 comments** across the last 30 media (19 of the 30 got zero likes); 470 followers vs 471 on 27/09/2026 = **net -1** | — | weakest number = IG reach + comments + follower growth; v104 PATH CARD (same start, two paths comparison beat) + qc_path_card.py |
 
 ## 27/09/2026 (evening) — MISSION UPGRADE: #1 finance Instagram channel in 2 years
 
@@ -1080,3 +1081,121 @@ put ONE free asset behind ONE link in the Instagram bio — a one-page
 WhatsApp). A 300-person list of people who asked for a budget checklist is
 pitchable to a newsletter sponsor; 469 followers are not. No spend, no brand
 contact, nothing implemented without Ram's approval.
+
+## 02/01/2027 — v104: PATH CARD — the "same start, two paths" comparison beat
+
+**Growth data (pulled from the APIs first, before choosing anything):**
+- Instagram: **470 followers** (API, 02/01/2027) — baseline 471 on 27/09/2026,
+  so **net -1** after 13 weeks. Last 30 media: **11 likes, 0 comments**; 19 of
+  the 30 posts got zero likes.
+- LinkedIn: no new number reported in chat — still the 1,562 baseline of
+  26/09/2026. Update when Ram reports one.
+- **Weakest number: Instagram reach + comments + follower growth**, fourth
+  week running.
+
+**The research that drove the choice (Jan-2027 outlier data, all domains):**
+- the top personal-finance outliers of the week are COMPARISONS, not
+  statements — "Same $10K. Two very different lives." (pathlightvisuals, 34x
+  its usual views) and "Same street, same house... who owns the building 10
+  years later?" (moneyin60ok, 18M views);
+- "text overlay only" is the week's best-performing personal-finance format
+  (median **79x** the creator's usual views) — no face, no voice, plain type:
+  exactly this pipeline's constraint;
+- the rest of the money-format list is the same idea in other clothes —
+  "forbid the standard advice, then prove it" (12x), "countdown that saves the
+  best for last" (37x), "find your own rank on a benchmark ladder" (6x);
+- LinkedIn 2027 format data: saves and comments go to documents/frameworks and
+  comments over 15 words carry ~2-2.5x the algorithmic weight.
+
+**What shipped (one new card script, one new QC script, one patched encoder,
+one new spec field):**
+1. **`scripts/path_card.py` (NEW)** — a 1080x1350 card with a shared START
+   panel, PATH A and PATH B drawn IDENTICALLY (same panel, same type — the
+   design never hints which is right), THE GAP line in the accent and the note.
+   New optional spec field:
+   `"paths": {"kicker", "start_label", "start", "a": {label,title,value},
+   "b": {...}, "gap": {label,value}, "note"}`. `states_dir` writes
+   `state_01..03.png`: 1 = start + PATH A (PATH B is a "?" door), 2 = + PATH B,
+   3 = + THE GAP. Figures in the accent (v47 idiom); the path VALUE prefers
+   one line (64 -> 44 px), 34 px two-line fallback.
+2. **`scripts/qc_path_card.py` (NEW)** — pixel QC from the `_paths.json`
+   sidecar: contrast per text box (floor 3:1), ink inside its own box, no
+   block overlap, 24 px safe margin, clean outer 6 px.
+3. **`scripts/short_cut.py`** — optional 11th argument = the post's SPEC JSON.
+   The PATH beat then takes the BEAT slot (weight 0.30) and steps through the
+   three states one at a time, with one soft pop per step in the music
+   (`music_lib` `pops=`). A post with both `chat` (10th arg) and `paths` (11th
+   arg) gets both beats. Any path error is caught (`paths: skipped`). No 11th
+   arg = byte-for-byte v96 timeline. The 20 s LinkedIn film needs NO change:
+   the path card PNG is passed as the existing `beat` image argument.
+4. **SKILL.md** — new "PATH CARD" section (spec, usage, writing rules, QC).
+
+**Backward compatible:** pure addition. render_slide.py, make_video.py,
+reel_916_encode.py, reel_916_slide.py, music_lib.py, the chat / so-what / send
+/ guess / hook / beat cards, the 4:5 slide, the 20 s LinkedIn film, the
+captions, the CTA table, the tone colours and the red-for-negative chart rule
+are unchanged. No posting cron touched, nothing posted.
+
+**Post types affected:** all 12 daily slots + festival/event posts, as the
+Instagram edition (12 s cut) and, via the existing `beat` argument, the 20 s
+LinkedIn film. Best fit: SIP / compounding / "start early" money posts, term
+posts that are naturally a before/after, and wrap-and-flow posts (FII vs DII,
+Sensex vs Nifty).
+
+**QC (measured, both samples):**
+- `SampleA_path_reel.mp4` — 12.00 s, 1080x1920, 12 fps, H.264 + AAC,
+  **-13.7 LUFS** (bed: moneystory / paulyudin-motivation). Beats: hook
+  0-2.20, slide 2.20-4.86, paths 4.86-7.20 (states at 4.86 / 5.64 / 6.42 s),
+  so-what 7.20-9.08, send 9.08-10.80; loop close 1.05 mean |diff| vs frame 0.
+- `SampleB_path_reel.mp4` — 12.00 s, 1080x1920, 12 fps, **-13.6 LUFS**, true
+  peak -1.9 dBFS (bed: finance101 / atlasaudio-motivation-corporate); same
+  timeline; loop close 1.02.
+- Cut check by frame diff: 21.2 / 17.3 / 15.0 / 12.2 (A) and 21.1 / 18.2 / 14.6
+  / 12.4 (B) — every cut is real.
+- Pixel QC (`qc_path_card.py`, PIL/numpy, sRGB -> linear luminance): worst
+  text contrast **5.19:1** (A) and **5.74:1** (B); white body text 15.15:1,
+  accent figures 8.07:1 (A) / 6.57:1 (B); 0 overlaps, 0 clipped boxes, clean
+  outer 6 px.
+- KNOWN PRE-EXISTING ISSUE (not caused by this version): the moneystory bed on
+  this window reports a true peak of **+1.8 dBFS** at -13.7 LUFS with OR
+  without the path beat (a 12 s render of the same assets without the 11th arg
+  gives the same +1.8) — a property of that track window. Logged as backlog.
+
+**Samples (delivered as downloads):**
+- `SampleA_path_reel.mp4` + `SampleA_path_card.png` +
+  `SampleA_path_916_frame.png` + `SampleA_filmstrip.png` — MONEY STORY,
+  caution tone: Rs 10,000 a month at an assumed 12% a year, started at 25
+  (Rs 3.53 crore) vs at 30 (Rs 1.90 crore), gap Rs 1.63 crore (clearly
+  ILLUSTRATIVE).
+- `SampleB_path_reel.mp4` + `SampleB_path_card.png` + `SampleB_filmstrip.png` —
+  FINANCE 101: the same Rs 10,000 a month for 20 years — spend it (Rs 24 lakh
+  spent) vs SIP it at an assumed 12% (Rs 99.91 lakh), gap Rs 75.91 lakh
+  (clearly ILLUSTRATIVE; the 24 lakh is exact arithmetic: 10,000 x 240).
+
+**New backlog ideas (added this week — do not repeat shipped items):**
+1. **True-peak guard in music_lib:** after the loudness loop, measure the true
+   peak and if it is above -1 dBFS scale the bed down a hair (or pick the
+   neighbouring window), so a loud track window can never ship a positive true
+   peak (measured +1.8 dBFS on moneystory this week).
+2. **Path card as a first-class beat in the 20 s LinkedIn film:** today it
+   rides the `beat` image argument, so LinkedIn gets the finished card but not
+   the three-step reveal or the read-along spotlight.
+3. **RANK LADDER card:** "The 4 levels of [X] — which are you?" — the other
+   comparison shape from this week's outlier list (6x); a 4-step ladder the
+   viewer places themselves on (a comment driver).
+4. **COUNTDOWN card:** "3 … 2 … 1 … the one that matters most" — the
+   countdown-that-saves-the-best-for-last format (37x) built as a stepping beat.
+5. **Gap count-up:** animate the GAP figure counting up as PATH B lands (reuse
+   the count-up beat machinery) so the reveal has a payoff motion, not a cut.
+6. **Retention instrumentation (still unbuilt from 12/12):** pull Instagram
+   Insights (plays, reach, saved, shares, avg watch time) per media.
+7. **De-duplicate the 9:16 reframe header (still unbuilt from 19/12).**
+
+**Monetization note (suggestion only, nothing implemented):** at 470 Instagram
+and ~1,562 LinkedIn the account still has nothing to sell, only a list to
+build. The sharpest next step is unchanged and now three weeks old: put ONE
+free asset behind ONE link in the Instagram bio — a one-page "50/30/20 + SIP"
+PDF — collected through a single Google Form (name + WhatsApp). A 300-person
+list of people who asked for a budget checklist is pitchable to a newsletter
+sponsor; 470 followers are not. No spend, no brand contact, nothing implemented
+without Ram's approval.
